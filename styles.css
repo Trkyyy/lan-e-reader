@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  color: #27382f;
+  background: #f5f3eb;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible + .switch { outline: 3px solid #d38b57; outline-offset: 3px; }
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; padding: 0 7%; border-bottom: 1px solid #dedfd4; background: #f9f8f2; }
+.brand { display: flex; gap: 11px; align-items: center; color: #263d30; text-decoration: none; font-family: Georgia, serif; font-weight: bold; font-size: 19px; line-height: 1; }
+.brand-mark { display: grid; place-items: center; background: #d3a466; color: #fffaf0; width: 35px; height: 35px; border-radius: 50%; font-size: 23px; }
+.brand small { display: block; font: 600 8px "Segoe UI", sans-serif; letter-spacing: .18em; margin-top: 5px; }
+.top-note, .reading-topline, .eyebrow, .guide-label, .aside-footer, .book-meta, .control-title, .reader-footer, .dialog-header, .lookup-tag, .panel-label, .dialog-footer { font-size: 10px; font-weight: 700; letter-spacing: .14em; }
+.top-note { color: #79867a; font-size: 9px; }
+.status-dot { display: inline-block; background: #9bae91; width: 6px; height: 6px; border-radius: 50%; margin-right: 7px; vertical-align: middle; }
+.layout { max-width: 1440px; margin: auto; display: grid; grid-template-columns: minmax(270px, 36%) minmax(0, 1fr); min-height: calc(100vh - 78px); }
+.intro { padding: 94px 15% 50px 19%; border-right: 1px solid #dedfd4; }
+.eyebrow { color: #a5774c; white-space: nowrap; }
+.spark { font-size: 17px; vertical-align: -1px; margin-right: 6px; }
+h1 { margin: 29px 0 22px; font: 400 clamp(36px, 3.4vw, 52px)/1.13 Georgia, serif; letter-spacing: -.045em; }
+h1 em { font-weight: 400; color: #809479; }
+.intro > p { color: #7a887d; font-size: 14px; line-height: 1.9; max-width: 280px; }
+.intro-rule { width: 42px; height: 1px; background: #c89b72; margin: 42px 0; }
+.guide-label { color: #a0a99b; font-size: 9px; margin-bottom: 22px; }
+.guide { display: flex; gap: 16px; align-items: baseline; color: #78877b; font-size: 12px; }
+.guide span { color: #c1956d; font: italic 14px Georgia, serif; }
+.guide p { margin: 0 0 18px; }
+.aside-footer { color: #b1b8aa; font-size: 8px; margin-top: 100px; }
+.aside-footer span { color: #c4a27c; margin-left: 8px; }
+.reading-area { padding: 46px clamp(24px, 8%, 100px) 65px; min-width: 0; }
+.reading-topline, .reader-footer { display: flex; justify-content: space-between; gap: 12px; color: #9ba799; font-size: 9px; margin: 0 auto 17px; max-width: 700px; }
+.book { max-width: 700px; margin: auto; background: #fffefa; border: 1px solid #e8e7dc; box-shadow: 0 15px 40px #5e6c5810; }
+.book-heading { padding: 52px 11% 37px; }
+.book-meta { display: flex; gap: 10px; color: #a07a58; font-size: 9px; }
+.meta-dot { color: #d5c6b3; }
+.title-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.title-row h2 { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif; font-weight: 500; font-size: clamp(32px, 4vw, 46px); letter-spacing: .06em; margin: 26px 0 6px; }
+.subtitle { font: italic 19px Georgia, serif; color: #8fa089; margin: 0; }
+.sun { display: grid; place-items: center; flex: 0 0 78px; width: 78px; height: 78px; border-radius: 50%; background: #f5e8ce; color: #d29d58; font-size: 42px; }
+.book-description { color: #92a092; font-size: 12px; line-height: 1.8; margin: 24px 0 0; }
+.reading-controls { border-top: 1px solid #eceee5; border-bottom: 1px solid #eceee5; padding: 19px 11%; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.control-title { color: #718274; font-size: 9px; }
+.control-hint { display: block; color: #a5b0a2; font-size: 11px; margin-top: 5px; }
+.pinyin-control { display: flex; align-items: center; gap: 10px; color: #768778; font-size: 12px; cursor: pointer; }
+.pinyin-control input { position: absolute; opacity: 0; }
+.switch { width: 37px; height: 21px; border-radius: 20px; background: #d9e0d5; position: relative; transition: background .2s; }
+.switch::after { content: ""; position: absolute; width: 15px; height: 15px; top: 3px; left: 3px; background: white; border-radius: 50%; transition: transform .2s; }
+input:checked + .switch { background: #79947a; }
+input:checked + .switch::after { transform: translateX(16px); }
+.story { padding: 42px 11% 15px; }
+.story-line { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0 0 22px; line-height: 1.6; }
+.story-word, .punctuation { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif; font-size: clamp(25px, 3vw, 32px); font-weight: 500; color: #344b3b; }
+.story-word { border: 0; background: transparent; padding: 0 1px; border-radius: 4px; }
+.story-word:hover { color: #9d6943; background: #f8efe2; }
+.story-word rt { display: none; font: 11px "Segoe UI", sans-serif; color: #b08768; letter-spacing: 0; }
+.show-pinyin .story-word rt { display: ruby-text; }
+.show-pinyin .story-line { margin-bottom: 27px; }
+.end-mark { display: flex; align-items: center; justify-content: center; gap: 12px; color: #d1b08a; font-size: 13px; padding: 12px 0 30px; }
+.end-mark span { width: 26px; height: 1px; background: #e6e5d9; }
+.book-end { margin: 0 11%; padding: 22px 0 30px; border-top: 1px solid #eceee5; display: flex; justify-content: space-between; gap: 15px; align-items: center; }
+.book-end strong { font-family: "Songti SC", SimSun, serif; font-weight: 500; font-size: 19px; }
+.book-end span { color: #a1ab9f; font-size: 11px; }
+.text-button { padding: 8px 0; border: 0; background: none; color: #9b765a; font-size: 11px; }
+.reader-footer { margin-top: 18px; }
+.storage-warning { max-width: 700px; margin: 15px auto; color: #9d533f; font-size: 12px; }
+dialog { width: min(460px, calc(100% - 32px)); max-height: min(80vh, 700px); border: 1px solid #e8e7dc; background: #fffefa; color: #344b3b; padding: 0; box-shadow: 0 20px 70px #28382f33; }
+dialog::backdrop { background: #26382fb3; }
+.dialog-header, .dialog-footer { display: flex; align-items: center; justify-content: space-between; color: #a5ae9f; padding: 20px 26px; font-size: 9px; }
+.dialog-header button { border: 0; background: transparent; font-size: 26px; line-height: 1; color: #718274; padding: 2px 6px; }
+.lookup-heading { padding: 8px 32px 22px; display: flex; justify-content: space-between; align-items: end; }
+.lookup-heading h2 { font: 500 43px "Songti SC", SimSun, serif; margin: 0; }
+.lookup-heading p { color: #b08768; margin: 5px 0 0; font-size: 14px; }
+.lookup-tag { color: #a7b3a5; font-size: 8px; padding: 6px 9px; border: 1px solid #e4e9e0; }
+.tabs { display: flex; padding: 0 32px; border-bottom: 1px solid #e8ebe2; gap: 24px; }
+.tabs button { background: transparent; border: 0; border-bottom: 2px solid transparent; color: #9ba99b; padding: 12px 0; font-size: 12px; }
+.tabs button[aria-selected="true"] { border-color: #b3845c; color: #405947; }
+[role="tabpanel"] { padding: 26px 32px 30px; min-height: 150px; }
+[role="tabpanel"][hidden] { display: none; }
+.panel-label { color: #b49b7e; font-size: 9px; margin: 0 0 16px; }
+.meaning { font: 25px Georgia, serif; margin: 0; }
+.panel-note { font-size: 12px; color: #a1aca0; line-height: 1.6; margin-top: 17px; }
+.sentence-original { font: 24px/1.6 "Songti SC", SimSun, serif; margin: 0 0 10px; }
+.sentence-translation { color: #7d8f80; font: italic 16px/1.5 Georgia, serif; margin: 0; }
+.character-row { display: flex; gap: 18px; padding: 10px 0; border-bottom: 1px solid #f0f1eb; }
+.character-row strong { font: 30px "Songti SC", SimSun, serif; }
+.character-row p { margin: 0; }
+.character-pinyin { color: #ae8262; font-size: 12px; }
+.character-meaning { color: #788a7b; font-size: 13px; margin-top: 4px !important; }
+.dialog-footer { border-top: 1px solid #eceee5; }
+.dialog-footer span { color: #c9a477; font-size: 15px; }
+@media (max-width: 760px) {
+  .topbar { height: 65px; padding: 0 6%; }
+  .top-note { display: none; }
+  .layout { display: block; }
+  .intro { padding: 39px 7% 28px; border-right: 0; }
+  h1 { font-size: 36px; margin: 18px 0 12px; }
+  .intro > p { margin: 0; max-width: 410px; line-height: 1.7; }
+  .intro-rule, .guide-label, .guide, .aside-footer { display: none; }
+  .reading-area { padding: 10px 5% 45px; }
+  .book-heading { padding: 34px 8% 28px; }
+  .reading-controls { padding: 16px 8%; }
+  .story { padding: 38px 8% 10px; }
+  .book-end { margin: 0 8%; }
+  .sun { flex-basis: 60px; width: 60px; height: 60px; font-size: 32px; }
+  .title-row h2 { font-size: 32px; }
+  .reader-footer { font-size: 8px; letter-spacing: .08em; }
+}
+@media (max-width: 380px) {
+  .book-meta { font-size: 8px; letter-spacing: .08em; }
+  .book-end { align-items: flex-start; flex-direction: column; }
+  .desktop-break { display: none; }
+}

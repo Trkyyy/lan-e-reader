@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="description" content="A gentle Mandarin reader for beginners.">
+  <title>Little Lantern — Mandarin reader</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Little Lantern home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>little lantern <small>LANGUAGE READER</small></span>
+    </a>
+    <span class="top-note"><span class="status-dot"></span> A LITTLE EVERY DAY</span>
+  </header>
+
+  <main class="layout">
+    <aside class="intro">
+      <div class="eyebrow"><span class="spark">✳</span> YOUR READING SPACE</div>
+      <h1>A little story.<br><em>A lot to discover.</em></h1>
+      <p>Make yourself comfortable. Tap any word to explore its meaning, one small step at a time.</p>
+      <div class="intro-rule"></div>
+      <div class="guide-label">HOW TO READ</div>
+      <div class="guide"><span>01</span><p>Read at your own pace.</p></div>
+      <div class="guide"><span>02</span><p>Tap a word when you're curious.</p></div>
+      <div class="guide"><span>03</span><p>Come back right where you left off.</p></div>
+      <div class="aside-footer">MADE FOR CURIOUS MINDS <span>✳</span></div>
+    </aside>
+
+    <section class="reading-area" aria-label="Story reader">
+      <div class="reading-topline"><span>THE READING ROOM</span><span>STORY 01 / 01</span></div>
+      <article class="book">
+        <div class="book-heading">
+          <div class="book-meta"><span>MANDARIN CHINESE</span><span class="meta-dot">•</span><span>BEGINNER · A0–A1</span></div>
+          <div class="title-row">
+            <div>
+              <h2 lang="zh-Hans">小猫和太阳</h2>
+              <p class="subtitle">The little cat and the sun</p>
+            </div>
+            <div class="sun" aria-hidden="true">☀</div>
+          </div>
+          <p class="book-description">A quiet morning, a warm patch of sunshine,<br class="desktop-break"> and a little cat who finds a friend.</p>
+        </div>
+        <div class="reading-controls">
+          <div><span class="control-title">THE STORY</span><span class="control-hint">Tap a word to explore</span></div>
+          <label class="pinyin-control" for="pinyin-toggle">
+            <span>Pinyin</span>
+            <input id="pinyin-toggle" type="checkbox" role="switch">
+            <span class="switch" aria-hidden="true"></span>
+          </label>
+        </div>
+        <div id="story" class="story" lang="zh-Hans"></div>
+        <div class="end-mark" aria-hidden="true"><span></span> ✳ <span></span></div>
+        <div class="book-end"><div><strong>慢慢来。</strong><br><span>Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
+      </article>
+      <footer class="reader-footer">
+        <span>YOUR PLACE IS SAVED ON THIS DEVICE</span>
+        <span id="progress" aria-live="polite"></span>
+      </footer>
+      <p id="storage-warning" class="storage-warning" hidden>Browser storage is unavailable, so your place and preferences may not be saved.</p>
+    </section>
+  </main>
+
+  <dialog id="lookup" aria-labelledby="lookup-title">
+    <div class="dialog-header"><span>YOUR WORD NOTEBOOK <span aria-hidden="true">✳</span></span><button id="close-lookup" type="button" aria-label="Close word details">×</button></div>
+    <div class="lookup-heading"><div><h2 id="lookup-title" lang="zh-Hans"></h2><p id="lookup-pinyin"></p></div><span class="lookup-tag">WORD NOTES</span></div>
+    <div class="tabs" role="tablist" aria-label="Word details">
+      <button id="tab-word" type="button" role="tab" aria-selected="true" aria-controls="panel-word" tabindex="0">Word</button>
+      <button id="tab-sentence" type="button" role="tab" aria-selected="false" aria-controls="panel-sentence" tabindex="-1">Sentence</button>
+      <button id="tab-characters" type="button" role="tab" aria-selected="false" aria-controls="panel-characters" tabindex="-1">Characters</button>
+    </div>
+    <div id="panel-word" role="tabpanel" aria-labelledby="tab-word"></div>
+    <div id="panel-sentence" role="tabpanel" aria-labelledby="tab-sentence" hidden></div>
+    <div id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" hidden></div>
+    <div class="dialog-footer">A LITTLE CURIOSITY GOES A LONG WAY <span>✳</span></div>
+  </dialog>
+</body>
+</html>
