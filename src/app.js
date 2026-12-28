@@ -1,11 +1,13 @@
-import { story as mandarin } from '../content/mandarin.js';
-import { story as irish } from '../content/irish.js';
 import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords } from './core.js';
+import { loadBook, loadCatalog } from './library.js';
 
 const $ = selector => document.querySelector(selector);
-const stories = [mandarin, irish];
+const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const storyElement = $('#story');
 const languageSelect = $('#language-select');
+const libraryStatus = $('#library-status');
+const libraryError = $('#library-error');
+const libraryRetry = $('#library-retry');
 const toggle = $('#pinyin-toggle');
 const progress = $('#progress');
 const warning = $('#storage-warning');
@@ -21,18 +23,20 @@ try {
 } catch {
   storage = null;
 }
-let story = readSelectedStory(storage, stories);
-const state = readState(storage, story);
-const positions = new Map(stories.map(item => [item.id, readState(storage, item).lineId]));
-let currentLine = state.lineId;
-let currentPage = pageForLine(story, currentLine);
-let pageCount = Math.ceil(story.lines.length / LINES_PER_PAGE);
+let catalog = null;
+let story = null;
+const cache = new Map();
+const positions = new Map();
+let currentLine = null;
+let currentPage = 0;
+let pageCount = 0;
 let lines = [];
 let scrollFrame = 0;
 let restorePending = false;
 let restoreToken = 0;
 let lookupScrollPending = false;
 let lookupScrollTimer;
+let retryAction = null;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 function persist() {
@@ -148,6 +152,9 @@ function renderStory() {
   $('#story-title').lang = story.language;
   $('#story-subtitle').textContent = story.englishTitle;
   $('#story-description').textContent = story.description;
+  $('#book-source').textContent = story.provenance.source;
+  $('#book-license').textContent = story.provenance.license;
+  $('#book-review').textContent = story.provenance.review;
   $('#end-message').textContent = story.endMessage;
   $('#end-message').lang = story.language;
   $('#end-translation').textContent = story.endTranslation;
@@ -213,10 +220,6 @@ function moveToPage(page) {
   storyElement.scrollIntoView({ block: 'start' });
 }
 
-toggle.checked = state.pinyin;
-warning.hidden = state.available;
-renderStory();
-
 toggle.addEventListener('change', () => {
   storyElement.classList.toggle('show-pinyin', story.hasPinyin && toggle.checked);
   const reading = $('#panel-sentence .sentence-pinyin');
@@ -224,20 +227,8 @@ toggle.addEventListener('change', () => {
   persist();
 });
 languageSelect.addEventListener('change', () => {
-  const nextStory = stories.find(item => item.id === languageSelect.value);
-  if (!nextStory || nextStory === story) return;
-  persist();
-  if (selectedWord) closeLookup();
-  restoreToken++;
-  restorePending = false;
-  story = nextStory;
-  currentLine = positions.get(story.id);
-  currentPage = pageForLine(story, currentLine);
-  pageCount = Math.ceil(story.lines.length / LINES_PER_PAGE);
-  renderStory();
-  persist();
-  holdScrollTracking();
-  if (currentLine !== story.lines[0].id) restorePosition();
+  const entry = catalog.books.find(item => item.id === languageSelect.value);
+  if (entry && entry.id !== story?.id) chooseBook(entry);
 });
 previousPage.addEventListener('click', () => {
   moveToPage(currentPage - 1);
@@ -272,7 +263,7 @@ tabs.forEach(tab => {
 
 function recordVisibleLine() {
   scrollFrame = 0;
-  if (restorePending || lookupScrollPending) return;
+  if (!story || restorePending || lookupScrollPending) return;
   const visibleLines = lines.filter(line => !line.hidden);
   const positions = visibleLines.map(line => line.getBoundingClientRect().top + window.scrollY);
   const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
@@ -308,4 +299,83 @@ function restorePosition() {
     setTimeout(() => { if (token === restoreToken) restorePending = false; }, 250);
   });
 }
-if (currentLine !== story.lines[0].id) restorePosition();
+function startLoading(message) {
+  languageSelect.disabled = true;
+  libraryStatus.hidden = false;
+  libraryStatus.textContent = message;
+  libraryError.hidden = true;
+  libraryRetry.hidden = true;
+}
+
+function showLibraryError(error, retry) {
+  console.error(error);
+  libraryStatus.hidden = true;
+  libraryError.hidden = false;
+  libraryError.textContent = `${error.message}${story ? ' The current book is unchanged.' : ''}`;
+  libraryRetry.hidden = false;
+  retryAction = retry;
+  languageSelect.disabled = !catalog;
+  if (story) languageSelect.value = story.id;
+}
+
+async function chooseBook(entry) {
+  languageSelect.value = entry.id;
+  startLoading(`Loading ${entry.englishTitle}…`);
+  let nextStory = cache.get(entry.id);
+  try {
+    if (!nextStory) {
+      nextStory = await loadBook(catalogUrl, entry);
+      cache.set(entry.id, nextStory);
+    }
+  } catch (error) {
+    showLibraryError(error, () => chooseBook(entry));
+    return;
+  }
+  const first = !story;
+  if (story) persist();
+  const state = readState(storage, nextStory);
+  if (first) {
+    toggle.checked = state.pinyin;
+    warning.hidden = state.available;
+  }
+  if (selectedWord) closeLookup();
+  restoreToken++;
+  restorePending = false;
+  holdScrollTracking();
+  story = nextStory;
+  currentLine = positions.get(story.id) || state.lineId;
+  currentPage = pageForLine(story, currentLine);
+  pageCount = Math.ceil(story.lines.length / LINES_PER_PAGE);
+  renderStory();
+  $('#book-content').hidden = false;
+  $('#reader-footer').hidden = false;
+  languageSelect.disabled = false;
+  libraryStatus.hidden = true;
+  libraryError.hidden = true;
+  libraryRetry.hidden = true;
+  if (!first) persist();
+  if (currentLine !== story.lines[0].id) restorePosition();
+}
+
+async function initializeLibrary() {
+  startLoading('Loading the library…');
+  try {
+    catalog = await loadCatalog(catalogUrl);
+    languageSelect.replaceChildren();
+    for (const entry of catalog.books) {
+      const option = document.createElement('option');
+      option.value = entry.id;
+      option.textContent = `${entry.languageLabel} · ${entry.englishTitle}`;
+      languageSelect.append(option);
+    }
+  } catch (error) {
+    showLibraryError(error, initializeLibrary);
+    return;
+  }
+  await chooseBook(readSelectedStory(storage, catalog.books));
+}
+
+libraryRetry.addEventListener('click', () => {
+  if (retryAction) retryAction();
+});
+initializeLibrary();

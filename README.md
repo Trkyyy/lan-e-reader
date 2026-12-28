@@ -14,23 +14,39 @@ Serve this directory with any static web server, for example:
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000/`. A server is required because the reader uses
-JavaScript modules. Run the content and persistence checks with `node --test`.
+Open `http://localhost:8000/`. A server is required to load the catalog and
+books. Run `npm run validate` to validate all book versions and `npm test` for
+the reader and library checks.
 
 ## Deploy
 
-The GitHub Actions workflow deploys the repository's static files to GitHub
-Pages on pushes to `main`. In the repository's **Settings → Pages**, select
-**GitHub Actions** as the build and deployment source. Asset paths are relative,
-so the site also works under a repository path such as `/lan-e-reader/`.
+The GitHub Actions workflow validates the catalog and all book files, runs the
+tests, and deploys the static files to GitHub Pages on pushes to `main`. In
+**Settings → Pages**, select **GitHub Actions** as the source. Asset and book
+URLs are relative, so the site also works under `/lan-e-reader/`.
 
 ## Content and storage
 
-`content/mandarin.js` and `content/irish.js` contain original stories with
-curated English translations and word boundaries. The Mandarin story also
-includes contextual pinyin and character explanations. No external dictionary
-data or Irish pronunciation guide is included. Independent linguistic review
-of the stories and annotations is still needed.
+`content/catalog.v1.json` is the versioned public catalog. Each entry points to
+one active file under `content/books/<book-id>/v<version>.json`. The browser
+loads and validates the catalog, then fetches only the selected book; network,
+JSON and validation errors are shown in the reader.
+
+Each book stores its language, title, source, license and linguistic review
+status alongside lines with stable IDs, translations and word annotations.
+The Mandarin book also contains contextual pinyin and character explanations.
+Irish words have explicit spacing and no pronunciation guide. Both stories and
+their annotations were created for Little Lantern; **no license is specified**
+for them, and neither has had independent linguistic review. No external
+dictionary data is included. Do not treat the absence of a license as
+permission to reuse content, and verify rights before adding external material.
+
+To publish a revision, add a new versioned book file and update its catalog
+entry. Preserve existing book and line IDs so saved positions continue to work;
+changing or removing IDs requires an explicit migration. Keep historical
+versions as separate files. `npm run validate` checks the catalog and every
+book file, including historical versions, but cannot establish linguistic
+accuracy or licensing rights.
 
 The selected language, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device

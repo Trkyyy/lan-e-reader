@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "little-cat-and-sun",
+      "version": "1.0.0",
+      "file": "books/little-cat-and-sun/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Mandarin Chinese",
+      "title": "小猫和太阳",
+      "englishTitle": "The little cat and the sun"
+    },
+    {
+      "id": "niamh-and-the-cat",
+      "version": "1.0.0",
+      "file": "books/niamh-and-the-cat/v1.0.0.json",
+      "language": "ga",
+      "languageLabel": "Irish",
+      "title": "Niamh agus an cat",
+      "englishTitle": "Niamh and the cat"
+    }
+  ]
+}

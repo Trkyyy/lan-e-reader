@@ -1,8 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { story } from '../content/mandarin.js';
-import { story as irish } from '../content/irish.js';
+import { readFileSync } from 'node:fs';
 import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY } from '../src/core.js';
+
+const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
+const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
+const book = id => JSON.parse(readFileSync(new URL(catalog.books.find(entry => entry.id === id).file, catalogUrl), 'utf8'));
+const story = book('little-cat-and-sun');
+const irish = book('niamh-and-the-cat');
 
 function storage(initial = {}) {
   const values = { ...initial };

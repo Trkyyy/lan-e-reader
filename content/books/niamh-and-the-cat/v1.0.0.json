@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "niamh-and-the-cat",
+  "language": "ga",
+  "languageLabel": "Irish",
+  "hasPinyin": false,
+  "title": "Niamh agus an cat",
+  "englishTitle": "Niamh and the cat",
+  "description": "Niamh and her little cat spend a pleasant day in the garden.",
+  "endMessage": "Maith thú!",
+  "endTranslation": "Well done! Keep going.",
+  "lines": [
+    {
+      "id": "niamh",
+      "translation": "My name is Niamh.",
+      "words": [
+        {
+          "text": "Is",
+          "meaning": "is; used here to introduce oneself",
+          "prefix": ""
+        },
+        {
+          "text": "mise",
+          "meaning": "I; me (emphatic)",
+          "prefix": " "
+        },
+        {
+          "text": "Niamh",
+          "meaning": "Niamh (a name)",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "has-cat",
+      "translation": "I have a cat.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is; there is",
+          "prefix": ""
+        },
+        {
+          "text": "cat",
+          "meaning": "cat",
+          "prefix": " "
+        },
+        {
+          "text": "agam",
+          "meaning": "at me; used here to say “I have”",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "small-cat",
+      "translation": "He is a small cat.",
+      "words": [
+        {
+          "text": "Is",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "cat",
+          "meaning": "cat",
+          "prefix": " "
+        },
+        {
+          "text": "beag",
+          "meaning": "small",
+          "prefix": " "
+        },
+        {
+          "text": "é",
+          "meaning": "he; him",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "black-cat",
+      "translation": "He is black.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "sé",
+          "meaning": "he",
+          "prefix": " "
+        },
+        {
+          "text": "dubh",
+          "meaning": "black",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "translation": "He is in the house.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "sé",
+          "meaning": "he",
+          "prefix": " "
+        },
+        {
+          "text": "sa",
+          "meaning": "in the",
+          "prefix": " "
+        },
+        {
+          "text": "teach",
+          "meaning": "house",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "nice-day",
+      "translation": "It is a nice day.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "lá",
+          "meaning": "day",
+          "prefix": " "
+        },
+        {
+          "text": "go deas",
+          "meaning": "nice; pleasant",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "translation": "The sun is in the sky.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "ghrian",
+          "meaning": "sun (after “an”)",
+          "prefix": " "
+        },
+        {
+          "text": "sa",
+          "meaning": "in the",
+          "prefix": " "
+        },
+        {
+          "text": "spéir",
+          "meaning": "sky",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "translation": "I go outside.",
+      "words": [
+        {
+          "text": "Téim",
+          "meaning": "I go",
+          "prefix": ""
+        },
+        {
+          "text": "amach",
+          "meaning": "outside",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "translation": "The cat comes with me.",
+      "words": [
+        {
+          "text": "Tagann",
+          "meaning": "comes",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "cat",
+          "meaning": "cat",
+          "prefix": " "
+        },
+        {
+          "text": "liom",
+          "meaning": "with me",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "translation": "I see a big tree.",
+      "words": [
+        {
+          "text": "Feicim",
+          "meaning": "I see",
+          "prefix": ""
+        },
+        {
+          "text": "crann",
+          "meaning": "tree",
+          "prefix": " "
+        },
+        {
+          "text": "mór",
+          "meaning": "big",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "flowers",
+      "translation": "There are flowers in the garden.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "there are",
+          "prefix": ""
+        },
+        {
+          "text": "bláthanna",
+          "meaning": "flowers",
+          "prefix": " "
+        },
+        {
+          "text": "sa",
+          "meaning": "in the",
+          "prefix": " "
+        },
+        {
+          "text": "ghairdín",
+          "meaning": "garden (after “sa”)",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "colours",
+      "translation": "They are red and white.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "are",
+          "prefix": ""
+        },
+        {
+          "text": "siad",
+          "meaning": "they",
+          "prefix": " "
+        },
+        {
+          "text": "dearg",
+          "meaning": "red",
+          "prefix": " "
+        },
+        {
+          "text": "agus",
+          "meaning": "and",
+          "prefix": " "
+        },
+        {
+          "text": "bán",
+          "meaning": "white",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "translation": "I see a small bird.",
+      "words": [
+        {
+          "text": "Feicim",
+          "meaning": "I see",
+          "prefix": ""
+        },
+        {
+          "text": "éan",
+          "meaning": "bird",
+          "prefix": " "
+        },
+        {
+          "text": "beag",
+          "meaning": "small",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "bird-tree",
+      "translation": "The bird is in the tree.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "t-éan",
+          "meaning": "bird (after “an”)",
+          "prefix": " "
+        },
+        {
+          "text": "sa",
+          "meaning": "in the",
+          "prefix": " "
+        },
+        {
+          "text": "chrann",
+          "meaning": "tree (after “sa”)",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "singing",
+      "translation": "The bird sings.",
+      "words": [
+        {
+          "text": "Canann",
+          "meaning": "sings",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "t-éan",
+          "meaning": "bird (after “an”)",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "translation": "The cat listens.",
+      "words": [
+        {
+          "text": "Éisteann",
+          "meaning": "listens",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "cat",
+          "meaning": "cat",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "translation": "I am happy.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "áthas",
+          "meaning": "joy; happiness",
+          "prefix": " "
+        },
+        {
+          "text": "orm",
+          "meaning": "on me; used here to say “I am happy”",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "translation": "We go home.",
+      "words": [
+        {
+          "text": "Téimid",
+          "meaning": "we go",
+          "prefix": ""
+        },
+        {
+          "text": "abhaile",
+          "meaning": "home; homeward",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "cat-happy",
+      "translation": "The cat is happy.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "is",
+          "prefix": ""
+        },
+        {
+          "text": "an",
+          "meaning": "the",
+          "prefix": " "
+        },
+        {
+          "text": "cat",
+          "meaning": "cat",
+          "prefix": " "
+        },
+        {
+          "text": "sásta",
+          "meaning": "happy; content",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    },
+    {
+      "id": "also-happy",
+      "translation": "I am happy too.",
+      "words": [
+        {
+          "text": "Tá",
+          "meaning": "am",
+          "prefix": ""
+        },
+        {
+          "text": "mé",
+          "meaning": "I",
+          "prefix": " "
+        },
+        {
+          "text": "sásta",
+          "meaning": "happy; content",
+          "prefix": " "
+        },
+        {
+          "text": "freisin",
+          "meaning": "also; too",
+          "prefix": " "
+        },
+        {
+          "text": ".",
+          "prefix": ""
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "source": "Original story and annotations created for Little Lantern.",
+    "license": "No license specified.",
+    "review": "Not independently linguistically reviewed."
+  }
+}
