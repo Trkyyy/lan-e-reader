@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { story } from '../content/mandarin.js';
-import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readState, saveState, sentenceReading, sentenceWords, STORAGE_KEY } from '../src/core.js';
+import { story as irish } from '../content/irish.js';
+import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY } from '../src/core.js';
 
 function storage(initial = {}) {
   const values = { ...initial };
@@ -54,6 +55,38 @@ test('sentence pinyin uses contextual readings across split story lines', () => 
   assert.equal(sentenceReading(words), '“wǒ bú huì chàng gē， dàn shì wǒ xǐ huan tīng。”');
   assert.deepEqual(sentenceWords(story, second), words);
   assert.equal(sentenceReading(sentenceWords(story, story.lines[0])), 'xiǎo māo， zǎo shang hǎo！');
+});
+
+test('Irish story keeps its spelling, word boundaries and translations without invented pronunciations', () => {
+  assert.equal(irish.language, 'ga');
+  assert.equal(irish.hasPinyin, false);
+  assert.ok(irish.lines.length > LINES_PER_PAGE);
+  assert.equal(new Set(irish.lines.map(line => line.id)).size, irish.lines.length);
+  for (const line of irish.lines) {
+    assert.ok(line.translation, line.id);
+    for (const word of line.words) {
+      if (word.text === '.') continue;
+      assert.ok(word.meaning, `${line.id}: ${word.text}`);
+      assert.equal(word.pinyin, undefined);
+    }
+  }
+  assert.equal(sentenceText(irish.lines[0].words), 'Is mise Niamh.');
+  assert.equal(sentenceText(irish.lines[10].words), 'Tá bláthanna sa ghairdín.');
+});
+
+test('language switching migrates the existing position and keeps separate story positions and pinyin', () => {
+  const device = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: 'sunset', pinyin: true }) });
+  assert.equal(readState(device, story).lineId, 'sunset');
+  assert.equal(readState(device, irish).lineId, irish.lines[0].id);
+  assert.equal(saveState(device, irish.id, 'bird-tree', true), true);
+  assert.equal(readSelectedStory(device, [story, irish]).id, irish.id);
+  assert.equal(readState(device, story).lineId, 'sunset');
+  assert.equal(readState(device, irish).lineId, 'bird-tree');
+  assert.equal(readState(device, irish).pinyin, true);
+  assert.equal(saveState(device, story.id, 'happy', false), true);
+  assert.equal(readSelectedStory(device, [story, irish]).id, story.id);
+  assert.equal(readState(device, irish).lineId, 'bird-tree');
+  assert.equal(readState(device, story).pinyin, false);
 });
 
 test('reading position and preference survive a new reader instance', () => {

@@ -31,8 +31,13 @@ const w = (text, pinyin, meaning) => ({ text, pinyin, meaning });
 export const story = {
   id: 'little-cat-and-sun',
   language: 'zh-Hans',
+  languageLabel: 'Mandarin Chinese',
+  hasPinyin: true,
   title: '小猫和太阳',
   englishTitle: 'The little cat and the sun',
+  description: 'A quiet morning, a warm patch of sunshine, and a little cat who finds a friend.',
+  endMessage: '慢慢来。',
+  endTranslation: "Take your time. You're doing great.",
   characters,
   lines: [
     { id: 'morning', translation: 'Good morning, little cat!', words: [w('小猫', 'xiǎo māo', 'little cat'), w('，', '', ''), w('早上好', 'zǎo shang hǎo', 'good morning'), w('！', '', '')] },

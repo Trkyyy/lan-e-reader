@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3eb">
-  <meta name="description" content="A gentle Mandarin reader for beginners.">
-  <title>Little Lantern — Mandarin reader</title>
+  <meta name="description" content="A gentle language reader for beginners.">
+  <title>Little Lantern — language reader</title>
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./src/app.js"></script>
 </head>
@@ -32,22 +32,29 @@
     </aside>
 
     <section class="reading-area" aria-label="Story reader">
-      <div class="reading-topline"><span>THE READING ROOM</span><span>STORY 01 / 01</span></div>
+      <div class="reading-topline"><span>THE READING ROOM</span><span>BEGINNER STORIES</span></div>
       <article class="book">
+        <div class="language-choice">
+          <label for="language-select">READ IN</label>
+          <select id="language-select">
+            <option value="little-cat-and-sun">Mandarin Chinese</option>
+            <option value="niamh-and-the-cat">Irish</option>
+          </select>
+        </div>
         <div class="book-heading">
-          <div class="book-meta"><span>MANDARIN CHINESE</span><span class="meta-dot">•</span><span>BEGINNER · A0–A1</span></div>
+          <div class="book-meta"><span id="story-language">MANDARIN CHINESE</span><span class="meta-dot">•</span><span>BEGINNER · A0–A1</span></div>
           <div class="title-row">
             <div>
-              <h2 lang="zh-Hans">小猫和太阳</h2>
-              <p class="subtitle">The little cat and the sun</p>
+              <h2 id="story-title" lang="zh-Hans">小猫和太阳</h2>
+              <p id="story-subtitle" class="subtitle">The little cat and the sun</p>
             </div>
             <div class="sun" aria-hidden="true">☀</div>
           </div>
-          <p class="book-description">A quiet morning, a warm patch of sunshine,<br class="desktop-break"> and a little cat who finds a friend.</p>
+          <p id="story-description" class="book-description">A quiet morning, a warm patch of sunshine, and a little cat who finds a friend.</p>
         </div>
         <div class="reading-controls">
           <div><span class="control-title">THE STORY</span><span class="control-hint">Tap a word to explore</span></div>
-          <label class="pinyin-control" for="pinyin-toggle">
+          <label id="pinyin-control" class="pinyin-control" for="pinyin-toggle">
             <span>Pinyin</span>
             <input id="pinyin-toggle" type="checkbox" role="switch">
             <span class="switch" aria-hidden="true"></span>
@@ -60,7 +67,7 @@
           <button id="next-page" type="button">Next →</button>
         </nav>
         <div id="end-mark" class="end-mark" aria-hidden="true" hidden><span></span> ✳ <span></span></div>
-        <div id="book-end" class="book-end" hidden><div><strong>慢慢来。</strong><br><span>Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
+        <div id="book-end" class="book-end" hidden><div><strong id="end-message" lang="zh-Hans">慢慢来。</strong><br><span id="end-translation">Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
       </article>
       <footer class="reader-footer">
         <span>YOUR PLACE IS SAVED ON THIS DEVICE</span>

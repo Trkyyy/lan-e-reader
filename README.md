@@ -1,10 +1,10 @@
 # Little Lantern
 
-A small, mobile-friendly Mandarin reader for complete beginners. Read an original
-short story, tap a word for inline meaning, sentence translation and character
-details without leaving the story, and optionally show pinyin in both the
-story and sentence notes. Use the page controls to move through the story;
-your saved line determines which page opens when you return.
+A small, mobile-friendly Mandarin and Irish reader for complete beginners.
+Choose a language and read an original short story, tapping words for inline
+meanings and sentence translations. Mandarin also offers character details
+and optional pinyin in the story and sentence notes. Use the page controls to
+move through a story; your saved line determines which page opens when you return.
 
 ## Run locally
 
@@ -26,13 +26,14 @@ so the site also works under a repository path such as `/lan-e-reader/`.
 
 ## Content and storage
 
-`content/mandarin.js` contains the original story and its curated English
-translations, word boundaries, contextual pinyin and character explanations.
-No external dictionary data is included. The content model identifies the
-language and keeps per-word annotations separate from the reader UI so other
-languages can be added later; the current interface supports Mandarin only.
+`content/mandarin.js` and `content/irish.js` contain original stories with
+curated English translations and word boundaries. The Mandarin story also
+includes contextual pinyin and character explanations. No external dictionary
+data or Irish pronunciation guide is included. Independent linguistic review
+of the stories and annotations is still needed.
 
-Reading position and the pinyin preference are stored in the browser's
-`localStorage` on the current device and browser. Private browsing or blocked
-storage may prevent them from persisting. The site needs a network connection;
-it does not provide offline support or cross-device sync.
+The selected language, each story's reading position and the Mandarin pinyin
+preference are stored in the browser's `localStorage` on the current device
+and browser. Private browsing or blocked storage may prevent them from
+persisting. The site needs a network connection; it does not provide offline
+support or cross-device sync.

@@ -20,19 +20,32 @@ export function sentenceWords(story, line) {
   });
 }
 
+export function sentenceText(words) {
+  return words.map(word => (word.prefix || '') + word.text).join('');
+}
+
 export function sentenceReading(words) {
   return words.map(word => word.pinyin || word.text).join(' ')
     .replace(/\s+([，。！？、；：”])/gu, '$1')
     .replace(/“\s+/gu, '“');
 }
 
+export function readSelectedStory(storage, stories) {
+  try {
+    const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
+    return stories.find(story => story.id === saved.storyId) || stories[0];
+  } catch {
+    return stories[0];
+  }
+}
+
 export function readState(storage, story) {
   try {
     const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
+    const position = saved.positions?.[story.id] || (saved.storyId === story.id ? saved.lineId : null);
     return {
       pinyin: saved.pinyin === true,
-      lineId: saved.storyId === story.id && story.lines.some(line => line.id === saved.lineId)
-        ? saved.lineId : story.lines[0].id,
+      lineId: story.lines.some(line => line.id === position) ? position : story.lines[0].id,
       available: true
     };
   } catch {
@@ -42,7 +55,14 @@ export function readState(storage, story) {
 
 export function saveState(storage, storyId, lineId, pinyin) {
   try {
-    storage.setItem(STORAGE_KEY, JSON.stringify({ storyId, lineId, pinyin }));
+    const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
+    const positions = saved.positions && typeof saved.positions === 'object' && !Array.isArray(saved.positions)
+      ? { ...saved.positions } : {};
+    if (typeof saved.storyId === 'string' && typeof saved.lineId === 'string' && !positions[saved.storyId]) {
+      positions[saved.storyId] = saved.lineId;
+    }
+    positions[storyId] = lineId;
+    storage.setItem(STORAGE_KEY, JSON.stringify({ storyId, lineId, pinyin, positions }));
     return true;
   } catch {
     return false;
