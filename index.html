@@ -54,8 +54,13 @@
           </label>
         </div>
         <div id="story" class="story" lang="zh-Hans"></div>
-        <div class="end-mark" aria-hidden="true"><span></span> ✳ <span></span></div>
-        <div class="book-end"><div><strong>慢慢来。</strong><br><span>Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
+        <nav class="page-nav" aria-label="Story pages">
+          <button id="previous-page" type="button">← Previous</button>
+          <span id="page-status" aria-live="polite"></span>
+          <button id="next-page" type="button">Next →</button>
+        </nav>
+        <div id="end-mark" class="end-mark" aria-hidden="true" hidden><span></span> ✳ <span></span></div>
+        <div id="book-end" class="book-end" hidden><div><strong>慢慢来。</strong><br><span>Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
       </article>
       <footer class="reader-footer">
         <span>YOUR PLACE IS SAVED ON THIS DEVICE</span>

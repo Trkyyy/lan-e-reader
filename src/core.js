@@ -1,4 +1,30 @@
 export const STORAGE_KEY = 'little-lantern:reader:v1';
+export const LINES_PER_PAGE = 6;
+
+export function pageForLine(story, lineId) {
+  const index = story.lines.findIndex(line => line.id === lineId);
+  return Math.floor(Math.max(index, 0) / LINES_PER_PAGE);
+}
+
+export function linesOnPage(story, page) {
+  const start = page * LINES_PER_PAGE;
+  return story.lines.slice(start, start + LINES_PER_PAGE);
+}
+
+export function sentenceWords(story, line) {
+  if (!line.sentenceLineIds) return line.words;
+  return line.sentenceLineIds.flatMap(id => {
+    const part = story.lines.find(item => item.id === id);
+    if (!part) throw new Error(`Unknown sentence line: ${id}`);
+    return part.words;
+  });
+}
+
+export function sentenceReading(words) {
+  return words.map(word => word.pinyin || word.text).join(' ')
+    .replace(/\s+([，。！？、；：”])/gu, '$1')
+    .replace(/“\s+/gu, '“');
+}
 
 export function readState(storage, story) {
   try {

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { story } from '../content/mandarin.js';
-import { lineAtPosition, readState, saveState, STORAGE_KEY } from '../src/core.js';
+import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readState, saveState, sentenceReading, sentenceWords, STORAGE_KEY } from '../src/core.js';
 
 function storage(initial = {}) {
   const values = { ...initial };
@@ -16,6 +16,10 @@ test('every story word has a meaning, contextual pinyin and character details', 
   assert.equal(new Set(story.lines.map(line => line.id)).size, story.lines.length);
   for (const line of story.lines) {
     assert.ok(line.translation, line.id);
+    if (line.sentenceLineIds) {
+      assert.ok(line.sentenceLineIds.includes(line.id), line.id);
+      assert.ok(line.sentenceLineIds.every(id => story.lines.some(part => part.id === id)), line.id);
+    }
     for (const word of line.words) {
       if (!word.meaning) {
         assert.match(word.text, /^[，。！？“”]+$/u);
@@ -27,6 +31,29 @@ test('every story word has a meaning, contextual pinyin and character details', 
       }
     }
   }
+});
+
+test('pagination covers the extended story once and restores the page of a saved line', () => {
+  const count = Math.ceil(story.lines.length / LINES_PER_PAGE);
+  assert.ok(count >= 3);
+  const pages = Array.from({ length: count }, (_, page) => linesOnPage(story, page));
+  assert.deepEqual(pages.flat(), story.lines);
+  assert.ok(pages.every(page => page.length > 0 && page.length <= LINES_PER_PAGE));
+  const device = storage();
+  const last = story.lines.at(-1);
+  saveState(device, story.id, last.id, true);
+  assert.equal(pageForLine(story, readState(device, story).lineId), count - 1);
+  assert.equal(pageForLine(story, 'missing'), 0);
+});
+
+test('sentence pinyin uses contextual readings across split story lines', () => {
+  const first = story.lines.find(line => line.id === 'cannot');
+  const second = story.lines.find(line => line.id === 'listen');
+  const words = sentenceWords(story, first);
+  assert.equal(words.map(word => word.text).join(''), '“我不会唱歌，但是我喜欢听。”');
+  assert.equal(sentenceReading(words), '“wǒ bú huì chàng gē， dàn shì wǒ xǐ huan tīng。”');
+  assert.deepEqual(sentenceWords(story, second), words);
+  assert.equal(sentenceReading(sentenceWords(story, story.lines[0])), 'xiǎo māo， zǎo shang hǎo！');
 });
 
 test('reading position and preference survive a new reader instance', () => {

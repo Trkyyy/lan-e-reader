@@ -1,5 +1,5 @@
 import { story } from '../content/mandarin.js';
-import { lineAtPosition, readState, saveState } from './core.js';
+import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readState, saveState, sentenceReading, sentenceWords } from './core.js';
 
 const $ = selector => document.querySelector(selector);
 const storyElement = $('#story');
@@ -8,6 +8,8 @@ const progress = $('#progress');
 const warning = $('#storage-warning');
 const lookup = $('#lookup');
 const lookupStatus = $('#lookup-status');
+const previousPage = $('#previous-page');
+const nextPage = $('#next-page');
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 let selectedWord = null;
 let storage;
@@ -18,6 +20,8 @@ try {
 }
 const state = readState(storage, story);
 let currentLine = state.lineId;
+let currentPage = pageForLine(story, currentLine);
+const pageCount = Math.ceil(story.lines.length / LINES_PER_PAGE);
 let scrollFrame = 0;
 let restorePending = currentLine !== story.lines[0].id;
 let lookupScrollPending = false;
@@ -59,6 +63,12 @@ function closeLookup(restoreFocus = false) {
   if (restoreFocus && previous) previous.focus();
 }
 
+function holdScrollTracking() {
+  lookupScrollPending = true;
+  clearTimeout(lookupScrollTimer);
+  lookupScrollTimer = setTimeout(() => { lookupScrollPending = false; }, 250);
+}
+
 function openLookup(word, line, button, lineElement) {
   if (button === selectedWord) {
     closeLookup();
@@ -79,11 +89,16 @@ function openLookup(word, line, button, lineElement) {
     paragraph('meaning', word.meaning)
   );
   const sentencePanel = $('#panel-sentence');
-  const chinese = paragraph('sentence-original', line.sentence || line.words.map(part => part.text).join(''));
+  const words = sentenceWords(story, line);
+  const chinese = paragraph('sentence-original', words.map(part => part.text).join(''));
   chinese.lang = story.language;
+  const pinyin = paragraph('sentence-pinyin', sentenceReading(words));
+  pinyin.lang = 'zh-Latn-pinyin';
+  pinyin.hidden = !toggle.checked;
   sentencePanel.replaceChildren(
     paragraph('panel-label', 'FROM THE STORY'),
     chinese,
+    pinyin,
     paragraph('sentence-translation', line.translation)
   );
 
@@ -105,9 +120,7 @@ function openLookup(word, line, button, lineElement) {
   lineElement.after(lookup);
   lookup.hidden = false;
   lookupStatus.textContent = `${word.text}: ${word.meaning}. Word details opened below this line.`;
-  lookupScrollPending = true;
-  clearTimeout(lookupScrollTimer);
-  lookupScrollTimer = setTimeout(() => { lookupScrollPending = false; }, 250);
+  holdScrollTracking();
   const top = lookup.getBoundingClientRect().top;
   if (top > window.innerHeight - 160) window.scrollBy(0, top - window.innerHeight + 160);
 }
@@ -143,14 +156,46 @@ for (const line of story.lines) {
 }
 
 const lines = [...document.querySelectorAll('.story-line')];
+function showPage() {
+  const ids = new Set(linesOnPage(story, currentPage).map(line => line.id));
+  for (const line of lines) line.hidden = !ids.has(line.dataset.lineId);
+  previousPage.disabled = currentPage === 0;
+  nextPage.disabled = currentPage === pageCount - 1;
+  $('#page-status').textContent = `Page ${currentPage + 1} of ${pageCount}`;
+  $('#end-mark').hidden = currentPage !== pageCount - 1;
+  $('#book-end').hidden = currentPage !== pageCount - 1;
+  updateProgress();
+}
+
+function moveToPage(page) {
+  if (page < 0 || page >= pageCount) return;
+  if (selectedWord) closeLookup();
+  currentPage = page;
+  currentLine = linesOnPage(story, currentPage)[0].id;
+  showPage();
+  persist();
+  holdScrollTracking();
+  storyElement.scrollIntoView({ block: 'start' });
+}
+
 toggle.checked = state.pinyin;
 storyElement.classList.toggle('show-pinyin', toggle.checked);
 warning.hidden = state.available;
-updateProgress();
+showPage();
 
 toggle.addEventListener('change', () => {
   storyElement.classList.toggle('show-pinyin', toggle.checked);
+  const reading = $('#panel-sentence .sentence-pinyin');
+  if (reading) reading.hidden = !toggle.checked;
   persist();
+});
+previousPage.addEventListener('click', () => {
+  moveToPage(currentPage - 1);
+  if (previousPage.disabled) nextPage.focus({ preventScroll: true });
+});
+nextPage.addEventListener('click', () => {
+  moveToPage(currentPage + 1);
+  if (nextPage.disabled) previousPage.focus({ preventScroll: true });
 });
 $('#close-lookup').addEventListener('click', () => closeLookup(true));
 document.addEventListener('keydown', event => {
@@ -176,10 +221,11 @@ tabs.forEach((tab, index) => {
 function recordVisibleLine() {
   scrollFrame = 0;
   if (restorePending || lookupScrollPending) return;
-  const positions = lines.map(line => line.getBoundingClientRect().top + window.scrollY);
+  const visibleLines = lines.filter(line => !line.hidden);
+  const positions = visibleLines.map(line => line.getBoundingClientRect().top + window.scrollY);
   const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
   const index = lineAtPosition(positions, window.scrollY + window.innerHeight * 0.35, atBottom);
-  const next = story.lines[index].id;
+  const next = visibleLines[index].dataset.lineId;
   if (next !== currentLine) {
     currentLine = next;
     updateProgress();
@@ -196,10 +242,8 @@ for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
 }
 
 $('#restart').addEventListener('click', () => {
-  currentLine = story.lines[0].id;
-  updateProgress();
-  persist();
-  lines[0].scrollIntoView({ block: 'center' });
+  moveToPage(0);
+  lines[0].querySelector('.story-word').focus({ preventScroll: true });
 });
 
 if (restorePending) {

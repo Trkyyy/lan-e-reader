@@ -2,7 +2,9 @@
 
 A small, mobile-friendly Mandarin reader for complete beginners. Read an original
 short story, tap a word for inline meaning, sentence translation and character
-details without leaving the story, and optionally show pinyin.
+details without leaving the story, and optionally show pinyin in both the
+story and sentence notes. Use the page controls to move through the story;
+your saved line determines which page opens when you return.
 
 ## Run locally
 

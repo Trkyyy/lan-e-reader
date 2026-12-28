@@ -54,13 +54,19 @@ input:checked + .switch::after { transform: translateX(16px); }
 .story { padding: 42px 11% 15px; }
 .story-line { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0 0 22px; line-height: 1.6; }
 .story-word, .punctuation { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif; font-size: clamp(25px, 3vw, 32px); font-weight: 500; color: #344b3b; }
-.story-word { border: 0; background: transparent; padding: 0 1px; border-radius: 4px; }
+.story-line[hidden] { display: none; }
+.story-word { border: 0; background: transparent; padding: 0 1px; border-radius: 4px; -webkit-tap-highlight-color: transparent; }
 .story-word:hover, .story-word[aria-expanded="true"] { color: #9d6943; background: #f8efe2; }
 .story-word[aria-expanded="true"] { box-shadow: inset 0 -2px #c79a70; }
 .story-word rt { display: none; font: 11px "Segoe UI", sans-serif; color: #b08768; letter-spacing: 0; }
 .show-pinyin .story-word rt { display: ruby-text; }
 .show-pinyin .story-line { margin-bottom: 27px; }
+.page-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 11%; padding: 15px 0 25px; border-top: 1px solid #eceee5; }
+.page-nav button { border: 0; background: transparent; color: #806047; padding: 10px 0; font-size: 13px; }
+.page-nav button:disabled { color: #aab4a7; cursor: default; }
+.page-nav span { font-size: 11px; color: #718274; letter-spacing: .05em; }
 .end-mark { display: flex; align-items: center; justify-content: center; gap: 12px; color: #d1b08a; font-size: 13px; padding: 12px 0 30px; }
+.end-mark[hidden], .book-end[hidden] { display: none; }
 .end-mark span { width: 26px; height: 1px; background: #e6e5d9; }
 .book-end { margin: 0 11%; padding: 22px 0 30px; border-top: 1px solid #eceee5; display: flex; justify-content: space-between; gap: 15px; align-items: center; }
 .book-end strong { font-family: "Songti SC", SimSun, serif; font-weight: 500; font-size: 19px; }
@@ -86,6 +92,7 @@ input:checked + .switch::after { transform: translateX(16px); }
 .panel-label { color: #8d745b; font-size: 9px; margin: 0 0 10px; }
 .meaning { font: 21px Georgia, serif; margin: 0; }
 .sentence-original { font: 24px/1.6 "Songti SC", SimSun, serif; margin: 0 0 10px; }
+.sentence-pinyin { color: #9b6f50; font-size: 14px; line-height: 1.6; margin: 0 0 12px; }
 .sentence-translation { color: #7d8f80; font: italic 16px/1.5 Georgia, serif; margin: 0; }
 .character-row { display: flex; gap: 18px; padding: 10px 0; border-bottom: 1px solid #f0f1eb; }
 .character-row strong { font: 30px "Songti SC", SimSun, serif; }
@@ -104,6 +111,7 @@ input:checked + .switch::after { transform: translateX(16px); }
   .book-heading { padding: 34px 8% 28px; }
   .reading-controls { padding: 16px 8%; }
   .story { padding: 38px 8% 10px; }
+  .page-nav { margin: 0 8%; }
   .book-end { margin: 0 8%; }
   .sun { flex-basis: 60px; width: 60px; height: 60px; font-size: 32px; }
   .title-row h2 { font-size: 32px; }

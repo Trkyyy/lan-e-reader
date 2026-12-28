@@ -15,7 +15,15 @@ const characters = {
   坐: ['zuò', 'to sit'], 下: ['xià', 'down; below'], 很: ['hěn', 'very'],
   暖: ['nuǎn', 'warm'], 心: ['xīn', 'heart; part of “happy”'],
   开: ['kāi', 'open; part of “happy”'], 它: ['tā', 'it; part of “they” for animals'],
-  和: ['hé', 'and; with']
+  和: ['hé', 'and; with'], 天: ['tiān', 'sky; day'], 空: ['kōng', 'sky; empty'],
+  蓝: ['lán', 'blue'], 去: ['qù', 'to go'], 玩: ['wán', 'to play'], 吧: ['ba', 'suggestion particle'],
+  走: ['zǒu', 'to walk'], 到: ['dào', 'to reach; arrive'], 花: ['huā', 'flower'],
+  园: ['yuán', 'garden'], 里: ['lǐ', 'inside'], 有: ['yǒu', 'there is; to have'],
+  红: ['hóng', 'red'], 还: ['hái', 'also; still'], 白: ['bái', 'white'],
+  蝴: ['hú', 'part of “butterfly”'], 蝶: ['dié', 'part of “butterfly”'],
+  飞: ['fēi', 'to fly'], 真: ['zhēn', 'really'], 山: ['shān', 'mountain'],
+  要: ['yào', 'to be about to; want'], 回: ['huí', 'to return'], 家: ['jiā', 'home'],
+  再: ['zài', 'again'], 明: ['míng', 'bright; part of “tomorrow”']
 };
 
 const w = (text, pinyin, meaning) => ({ text, pinyin, meaning });
@@ -33,11 +41,33 @@ export const story = {
     { id: 'singing', translation: 'The bird is singing in the tree.', words: [w('鸟', 'niǎo', 'bird'), w('在', 'zài', 'at; indicates an action in progress'), w('树上', 'shù shàng', 'in the tree'), w('唱歌', 'chàng gē', 'singing'), w('。', '', '')] },
     { id: 'question', translation: '“Can you sing?”', words: [w('“', '', ''), w('你', 'nǐ', 'you'), w('会', 'huì', 'can; know how to'), w('唱歌', 'chàng gē', 'sing'), w('吗', 'ma', 'question particle'), w('？', '', ''), w('”', '', '')] },
     { id: 'asks', translation: 'The bird asks the little cat.', words: [w('鸟', 'niǎo', 'bird'), w('问', 'wèn', 'asks'), w('小猫', 'xiǎo māo', 'little cat'), w('。', '', '')] },
-    { id: 'cannot', sentence: '“我不会唱歌，但是我喜欢听。”', translation: '“I can’t sing, but I like listening.”', words: [w('“', '', ''), w('我', 'wǒ', 'I'), w('不会', 'bú huì', 'cannot; do not know how to'), w('唱歌', 'chàng gē', 'sing'), w('，', '', '')] },
-    { id: 'listen', sentence: '“我不会唱歌，但是我喜欢听。”', translation: '“I can’t sing, but I like listening.”', words: [w('但是', 'dàn shì', 'but'), w('我', 'wǒ', 'I'), w('喜欢', 'xǐ huan', 'like'), w('听', 'tīng', 'to listen'), w('。', '', ''), w('”', '', '')] },
+    { id: 'cannot', sentenceLineIds: ['cannot', 'listen'], translation: '“I can’t sing, but I like listening.”', words: [w('“', '', ''), w('我', 'wǒ', 'I'), w('不会', 'bú huì', 'cannot; do not know how to'), w('唱歌', 'chàng gē', 'sing'), w('，', '', '')] },
+    { id: 'listen', sentenceLineIds: ['cannot', 'listen'], translation: '“I can’t sing, but I like listening.”', words: [w('但是', 'dàn shì', 'but'), w('我', 'wǒ', 'I'), w('喜欢', 'xǐ huan', 'like'), w('听', 'tīng', 'to listen'), w('。', '', ''), w('”', '', '')] },
     { id: 'says', translation: 'The little cat says.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('说', 'shuō', 'says'), w('。', '', '')] },
     { id: 'sit', translation: 'They sit under the tree.', words: [w('它们', 'tā men', 'they (animals)'), w('坐', 'zuò', 'sit'), w('在', 'zài', 'at'), w('树下', 'shù xià', 'under the tree'), w('。', '', '')] },
     { id: 'warm', translation: 'The sun is warm.', words: [w('太阳', 'tài yáng', 'sun'), w('很', 'hěn', 'very; links a subject to a description'), w('暖', 'nuǎn', 'warm'), w('。', '', '')] },
-    { id: 'happy', translation: 'The little cat and the bird are happy.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('和', 'hé', 'and'), w('鸟', 'niǎo', 'bird'), w('很', 'hěn', 'very; links a subject to a description'), w('开心', 'kāi xīn', 'happy'), w('。', '', '')] }
+    { id: 'happy', translation: 'The little cat and the bird are happy.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('和', 'hé', 'and'), w('鸟', 'niǎo', 'bird'), w('很', 'hěn', 'very; links a subject to a description'), w('开心', 'kāi xīn', 'happy'), w('。', '', '')] },
+    { id: 'bird-song', translation: 'The bird sings.', words: [w('鸟', 'niǎo', 'bird'), w('唱歌', 'chàng gē', 'sings'), w('。', '', '')] },
+    { id: 'cat-listens', translation: 'The little cat listens to the song.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('听', 'tīng', 'listens to'), w('歌', 'gē', 'song'), w('。', '', '')] },
+    { id: 'sees-sky', translation: 'It sees the sky.', words: [w('它', 'tā', 'it'), w('看见', 'kàn jiàn', 'sees'), w('天空', 'tiān kōng', 'sky'), w('。', '', '')] },
+    { id: 'blue-sky', translation: 'The sky is blue.', words: [w('天空', 'tiān kōng', 'sky'), w('很', 'hěn', 'very; links a subject to a description'), w('蓝', 'lán', 'blue'), w('。', '', '')] },
+    { id: 'lets-play', translation: '“Let’s go play!”', words: [w('“', '', ''), w('我们', 'wǒ men', 'we; us'), w('去', 'qù', 'go'), w('玩', 'wán', 'play'), w('吧', 'ba', 'suggestion particle'), w('！', '', ''), w('”', '', '')] },
+    { id: 'bird-says', translation: 'The bird says.', words: [w('鸟', 'niǎo', 'bird'), w('说', 'shuō', 'says'), w('。', '', '')] },
+    { id: 'yes', translation: '“Okay!” says the little cat.', words: [w('“', '', ''), w('好', 'hǎo', 'okay'), w('！', '', ''), w('”', '', ''), w('小猫', 'xiǎo māo', 'little cat'), w('说', 'shuō', 'says'), w('。', '', '')] },
+    { id: 'garden', translation: 'They walk to the garden.', words: [w('它们', 'tā men', 'they (animals)'), w('走', 'zǒu', 'walk'), w('到', 'dào', 'to; arrive at'), w('花园', 'huā yuán', 'garden'), w('。', '', '')] },
+    { id: 'red-flowers', translation: 'There are red flowers in the garden.', words: [w('花园', 'huā yuán', 'garden'), w('里', 'lǐ', 'in; inside'), w('有', 'yǒu', 'there are'), w('红', 'hóng', 'red'), w('花', 'huā', 'flowers'), w('。', '', '')] },
+    { id: 'white-flowers', translation: 'There are white flowers too.', words: [w('还有', 'hái yǒu', 'there are also'), w('白', 'bái', 'white'), w('花', 'huā', 'flowers'), w('。', '', '')] },
+    { id: 'butterfly', translation: 'A butterfly arrives.', words: [w('一只', 'yì zhī', 'one (animal)'), w('蝴蝶', 'hú dié', 'butterfly'), w('来了', 'lái le', 'has come; arrives'), w('。', '', '')] },
+    { id: 'flying', translation: 'The butterfly flies over the flowers.', words: [w('蝴蝶', 'hú dié', 'butterfly'), w('在', 'zài', 'at'), w('花上', 'huā shàng', 'above the flowers'), w('飞', 'fēi', 'flies'), w('。', '', '')] },
+    { id: 'beautiful', translation: '“How beautiful!”', words: [w('“', '', ''), w('真', 'zhēn', 'really'), w('好看', 'hǎo kàn', 'beautiful; nice to look at'), w('！', '', ''), w('”', '', '')] },
+    { id: 'cat-says', translation: 'The little cat says.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('说', 'shuō', 'says'), w('。', '', '')] },
+    { id: 'sunset', translation: 'The sun has set.', words: [w('太阳', 'tài yáng', 'sun'), w('下山', 'xià shān', 'sets; goes down behind the mountains'), w('了', 'le', 'marks a new situation'), w('。', '', '')] },
+    { id: 'bird-home', translation: 'The bird is going home.', words: [w('鸟', 'niǎo', 'bird'), w('要', 'yào', 'is about to'), w('回家', 'huí jiā', 'go home'), w('了', 'le', 'marks a new situation'), w('。', '', '')] },
+    { id: 'goodbye', translation: '“Goodbye!”', words: [w('“', '', ''), w('再见', 'zài jiàn', 'goodbye'), w('！', '', ''), w('”', '', '')] },
+    { id: 'cat-goodbye', translation: 'The little cat says.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('说', 'shuō', 'says'), w('。', '', '')] },
+    { id: 'tomorrow', translation: '“See you tomorrow!”', words: [w('“', '', ''), w('明天', 'míng tiān', 'tomorrow'), w('见', 'jiàn', 'see you'), w('！', '', ''), w('”', '', '')] },
+    { id: 'bird-goodbye', translation: 'The bird says.', words: [w('鸟', 'niǎo', 'bird'), w('说', 'shuō', 'says'), w('。', '', '')] },
+    { id: 'cat-happy', translation: 'The little cat is happy.', words: [w('小猫', 'xiǎo māo', 'little cat'), w('很', 'hěn', 'very; links a subject to a description'), w('开心', 'kāi xīn', 'happy'), w('。', '', '')] },
+    { id: 'cat-home', translation: 'It goes home.', words: [w('它', 'tā', 'it'), w('回家', 'huí jiā', 'goes home'), w('了', 'le', 'marks a new situation'), w('。', '', '')] }
   ]
 };
