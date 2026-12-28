@@ -1,8 +1,8 @@
 # Little Lantern
 
 A small, mobile-friendly Mandarin reader for complete beginners. Read an original
-short story, tap a word for its meaning, sentence translation and character
-details, and optionally show pinyin.
+short story, tap a word for inline meaning, sentence translation and character
+details without leaving the story, and optionally show pinyin.
 
 ## Run locally
 

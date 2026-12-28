@@ -6,8 +6,10 @@ const storyElement = $('#story');
 const toggle = $('#pinyin-toggle');
 const progress = $('#progress');
 const warning = $('#storage-warning');
-const dialog = $('#lookup');
+const lookup = $('#lookup');
+const lookupStatus = $('#lookup-status');
 const tabs = [...document.querySelectorAll('[role="tab"]')];
+let selectedWord = null;
 let storage;
 try {
   storage = window.localStorage;
@@ -18,6 +20,8 @@ const state = readState(storage, story);
 let currentLine = state.lineId;
 let scrollFrame = 0;
 let restorePending = currentLine !== story.lines[0].id;
+let lookupScrollPending = false;
+let lookupScrollTimer;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 function persist() {
@@ -46,7 +50,23 @@ function paragraph(className, text) {
   return element;
 }
 
-function openLookup(word, line) {
+function closeLookup(restoreFocus = false) {
+  const previous = selectedWord;
+  lookup.hidden = true;
+  if (previous) previous.setAttribute('aria-expanded', 'false');
+  selectedWord = null;
+  lookupStatus.textContent = 'Word details closed.';
+  if (restoreFocus && previous) previous.focus();
+}
+
+function openLookup(word, line, button, lineElement) {
+  if (button === selectedWord) {
+    closeLookup();
+    return;
+  }
+  if (selectedWord) selectedWord.setAttribute('aria-expanded', 'false');
+  selectedWord = button;
+  button.setAttribute('aria-expanded', 'true');
   currentLine = line.id;
   updateProgress();
   persist();
@@ -56,8 +76,7 @@ function openLookup(word, line) {
   const wordPanel = $('#panel-word');
   wordPanel.replaceChildren(
     paragraph('panel-label', 'MEANING IN THIS STORY'),
-    paragraph('meaning', word.meaning),
-    paragraph('panel-note', 'A little context makes a word easier to remember.')
+    paragraph('meaning', word.meaning)
   );
   const sentencePanel = $('#panel-sentence');
   const chinese = paragraph('sentence-original', line.sentence || line.words.map(part => part.text).join(''));
@@ -83,8 +102,14 @@ function openLookup(word, line) {
     characterPanel.append(row);
   }
   setTab('word');
-  dialog.showModal();
-  $('#close-lookup').focus();
+  lineElement.after(lookup);
+  lookup.hidden = false;
+  lookupStatus.textContent = `${word.text}: ${word.meaning}. Word details opened below this line.`;
+  lookupScrollPending = true;
+  clearTimeout(lookupScrollTimer);
+  lookupScrollTimer = setTimeout(() => { lookupScrollPending = false; }, 250);
+  const top = lookup.getBoundingClientRect().top;
+  if (top > window.innerHeight - 160) window.scrollBy(0, top - window.innerHeight + 160);
 }
 
 for (const line of story.lines) {
@@ -102,14 +127,16 @@ for (const line of story.lines) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'story-word';
-    button.setAttribute('aria-label', `${word.text}, ${word.pinyin}. Open word details`);
+    button.setAttribute('aria-label', `${word.text}, ${word.pinyin}`);
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', 'lookup');
     const ruby = document.createElement('ruby');
     ruby.append(document.createTextNode(word.text));
     const reading = document.createElement('rt');
     reading.textContent = word.pinyin;
     ruby.append(reading);
     button.append(ruby);
-    button.addEventListener('click', () => openLookup(word, line));
+    button.addEventListener('click', () => openLookup(word, line, button, lineElement));
     lineElement.append(button);
   }
   storyElement.append(lineElement);
@@ -125,9 +152,12 @@ toggle.addEventListener('change', () => {
   storyElement.classList.toggle('show-pinyin', toggle.checked);
   persist();
 });
-$('#close-lookup').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {
-  if (event.target === dialog) dialog.close();
+$('#close-lookup').addEventListener('click', () => closeLookup(true));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !lookup.hidden && (lookup.contains(document.activeElement) || document.activeElement === selectedWord)) {
+    event.preventDefault();
+    closeLookup(true);
+  }
 });
 tabs.forEach((tab, index) => {
   tab.addEventListener('click', () => setTab(tab.id.slice(4)));
@@ -145,7 +175,7 @@ tabs.forEach((tab, index) => {
 
 function recordVisibleLine() {
   scrollFrame = 0;
-  if (restorePending || dialog.open) return;
+  if (restorePending || lookupScrollPending) return;
   const positions = lines.map(line => line.getBoundingClientRect().top + window.scrollY);
   const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
   const index = lineAtPosition(positions, window.scrollY + window.innerHeight * 0.35, atBottom);
@@ -160,6 +190,10 @@ function recordVisibleLine() {
 window.addEventListener('scroll', () => {
   if (!scrollFrame) scrollFrame = requestAnimationFrame(recordVisibleLine);
 }, { passive: true });
+
+for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
+  window.addEventListener(event, () => { lookupScrollPending = false; }, { passive: true });
+}
 
 $('#restart').addEventListener('click', () => {
   currentLine = story.lines[0].id;

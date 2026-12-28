@@ -65,18 +65,18 @@
     </section>
   </main>
 
-  <dialog id="lookup" aria-labelledby="lookup-title">
-    <div class="dialog-header"><span>YOUR WORD NOTEBOOK <span aria-hidden="true">✳</span></span><button id="close-lookup" type="button" aria-label="Close word details">×</button></div>
-    <div class="lookup-heading"><div><h2 id="lookup-title" lang="zh-Hans"></h2><p id="lookup-pinyin"></p></div><span class="lookup-tag">WORD NOTES</span></div>
+  <div id="lookup-status" class="visually-hidden" role="status" aria-atomic="true"></div>
+  <section id="lookup" class="lookup-card" aria-labelledby="lookup-label lookup-title" lang="en" hidden>
+    <div class="lookup-header"><span id="lookup-label">WORD NOTES <span aria-hidden="true">✳</span></span><button id="close-lookup" type="button" aria-label="Close word details">×</button></div>
+    <div class="lookup-heading"><h2 id="lookup-title" lang="zh-Hans"></h2><p id="lookup-pinyin"></p></div>
     <div class="tabs" role="tablist" aria-label="Word details">
       <button id="tab-word" type="button" role="tab" aria-selected="true" aria-controls="panel-word" tabindex="0">Word</button>
       <button id="tab-sentence" type="button" role="tab" aria-selected="false" aria-controls="panel-sentence" tabindex="-1">Sentence</button>
       <button id="tab-characters" type="button" role="tab" aria-selected="false" aria-controls="panel-characters" tabindex="-1">Characters</button>
     </div>
-    <div id="panel-word" role="tabpanel" aria-labelledby="tab-word"></div>
-    <div id="panel-sentence" role="tabpanel" aria-labelledby="tab-sentence" hidden></div>
-    <div id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" hidden></div>
-    <div class="dialog-footer">A LITTLE CURIOSITY GOES A LONG WAY <span>✳</span></div>
-  </dialog>
+    <div id="panel-word" role="tabpanel" aria-labelledby="tab-word" tabindex="0"></div>
+    <div id="panel-sentence" role="tabpanel" aria-labelledby="tab-sentence" tabindex="0" hidden></div>
+    <div id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" tabindex="0" hidden></div>
+  </section>
 </body>
 </html>
