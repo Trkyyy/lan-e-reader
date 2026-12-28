@@ -1,6 +1,10 @@
 export const STORAGE_KEY = 'little-lantern:reader:v1';
 export const LINES_PER_PAGE = 6;
 
+export function booksForLanguage(books, language) {
+  return books.filter(book => book.language === language);
+}
+
 export function pageForLine(story, lineId) {
   const index = story.lines.findIndex(line => line.id === lineId);
   return Math.floor(Math.max(index, 0) / LINES_PER_PAGE);
@@ -45,15 +49,16 @@ export function readState(storage, story) {
     const position = saved.positions?.[story.id] || (saved.storyId === story.id ? saved.lineId : null);
     return {
       pinyin: saved.pinyin === true,
+      readingSpaceCollapsed: saved.readingSpaceCollapsed === true,
       lineId: story.lines.some(line => line.id === position) ? position : story.lines[0].id,
       available: true
     };
   } catch {
-    return { pinyin: false, lineId: story.lines[0].id, available: false };
+    return { pinyin: false, readingSpaceCollapsed: false, lineId: story.lines[0].id, available: false };
   }
 }
 
-export function saveState(storage, storyId, lineId, pinyin) {
+export function saveState(storage, storyId, lineId, pinyin, readingSpaceCollapsed = false) {
   try {
     const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
     const positions = saved.positions && typeof saved.positions === 'object' && !Array.isArray(saved.positions)
@@ -62,7 +67,7 @@ export function saveState(storage, storyId, lineId, pinyin) {
       positions[saved.storyId] = saved.lineId;
     }
     positions[storyId] = lineId;
-    storage.setItem(STORAGE_KEY, JSON.stringify({ storyId, lineId, pinyin, positions }));
+    storage.setItem(STORAGE_KEY, JSON.stringify({ storyId, lineId, pinyin, readingSpaceCollapsed, positions }));
     return true;
   } catch {
     return false;

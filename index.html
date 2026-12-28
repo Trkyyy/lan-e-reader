@@ -15,28 +15,40 @@
       <span class="brand-mark" aria-hidden="true">✳</span>
       <span>little lantern <small>LANGUAGE READER</small></span>
     </a>
-    <span class="top-note"><span class="status-dot"></span> A LITTLE EVERY DAY</span>
+    <div class="target-language">
+      <label for="target-language-select">TARGET LANGUAGE</label>
+      <select id="target-language-select" disabled>
+        <option value="zh-Hans">Chinese</option>
+        <option value="ga">Irish</option>
+      </select>
+    </div>
   </header>
 
   <main class="layout">
     <aside class="intro">
-      <div class="eyebrow"><span class="spark">✳</span> YOUR READING SPACE</div>
-      <h1>A little story.<br><em>A lot to discover.</em></h1>
-      <p>Make yourself comfortable. Tap any word to explore its meaning, one small step at a time.</p>
-      <div class="intro-rule"></div>
-      <div class="guide-label">HOW TO READ</div>
-      <div class="guide"><span>01</span><p>Read at your own pace.</p></div>
-      <div class="guide"><span>02</span><p>Tap a word when you're curious.</p></div>
-      <div class="guide"><span>03</span><p>Come back right where you left off.</p></div>
-      <div class="aside-footer">MADE FOR CURIOUS MINDS <span>✳</span></div>
+      <button id="reading-space-toggle" class="intro-toggle" type="button" aria-controls="reading-space-content" aria-expanded="true" aria-label="Hide your reading space" hidden>
+        <span id="reading-space-toggle-icon" aria-hidden="true">‹</span>
+        <span id="reading-space-toggle-label">Hide</span>
+      </button>
+      <div id="reading-space-content">
+        <div class="eyebrow"><span class="spark">✳</span> YOUR READING SPACE</div>
+        <h1>A little story.<br><em>A lot to discover.</em></h1>
+        <p>Make yourself comfortable. Tap any word to explore its meaning, one small step at a time.</p>
+        <div class="intro-rule"></div>
+        <div class="guide-label">HOW TO READ</div>
+        <div class="guide"><span>01</span><p>Read at your own pace.</p></div>
+        <div class="guide"><span>02</span><p>Tap a word when you're curious.</p></div>
+        <div class="guide"><span>03</span><p>Come back right where you left off.</p></div>
+        <div class="aside-footer">MADE FOR CURIOUS MINDS <span>✳</span></div>
+      </div>
     </aside>
 
     <section class="reading-area" aria-label="Story reader">
       <div class="reading-topline"><span>THE READING ROOM</span><span>BEGINNER STORIES</span></div>
       <article class="book">
         <div class="language-choice">
-          <label for="language-select">CHOOSE A BOOK</label>
-          <select id="language-select" disabled aria-label="Choose a book"></select>
+          <label for="book-select">CHOOSE A BOOK</label>
+          <select id="book-select" disabled></select>
         </div>
         <div class="library-messages">
           <p id="library-status" role="status">Loading the library… If this does not finish, check your connection and reload.</p>
@@ -46,7 +58,7 @@
         </div>
         <div id="book-content" hidden>
         <div class="book-heading">
-          <div class="book-meta"><span id="story-language"></span><span class="meta-dot">•</span><span>BEGINNER · A0–A1</span></div>
+          <div class="book-meta"><span id="story-language"></span><span class="meta-dot">•</span><span id="story-level">BEGINNER · A0–A1</span></div>
           <div class="title-row">
             <div>
               <h2 id="story-title"></h2>
@@ -55,6 +67,7 @@
             <div class="sun" aria-hidden="true">☀</div>
           </div>
           <p id="story-description" class="book-description"></p>
+          <p id="story-review-status" class="review-status" hidden></p>
         </div>
         <div class="reading-controls">
           <div><span class="control-title">THE STORY</span><span class="control-hint">Tap a word to explore</span></div>

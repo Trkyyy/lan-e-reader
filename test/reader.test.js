@@ -1,13 +1,41 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY } from '../src/core.js';
+import { booksForLanguage, LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY } from '../src/core.js';
 
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
 const book = id => JSON.parse(readFileSync(new URL(catalog.books.find(entry => entry.id === id).file, catalogUrl), 'utf8'));
-const story = book('little-cat-and-sun');
-const irish = book('niamh-and-the-cat');
+const story = book('dracula-zh-hans-a1');
+const irish = {
+  id: 'irish-fixture',
+  language: 'ga',
+  hasPinyin: false,
+  lines: [{
+    id: 'garden',
+    translation: 'A dog is in the garden.',
+    words: [
+      { text: 'Tá', meaning: 'there is' },
+      { text: 'madra', prefix: ' ', meaning: 'dog' },
+      { text: 'sa', prefix: ' ', meaning: 'in the' },
+      { text: 'ghairdín', prefix: ' ', meaning: 'garden' },
+      { text: '.' }
+    ]
+  }]
+};
+const alignmentLines = [
+  {
+    id: 'greeting-first',
+    sentenceLineIds: ['greeting-first', 'greeting-second'],
+    words: [{ text: '你', meaning: 'you', pinyin: 'nǐ' }]
+  },
+  {
+    id: 'greeting-second',
+    sentenceLineIds: ['greeting-first', 'greeting-second'],
+    words: [{ text: '好', meaning: 'good', pinyin: 'hǎo' }, { text: '。' }]
+  }
+];
+const alignmentStory = { lines: alignmentLines };
 
 function storage(initial = {}) {
   const values = { ...initial };
@@ -16,6 +44,13 @@ function storage(initial = {}) {
     setItem: (key, value) => { values[key] = value; }
   };
 }
+
+test('story choices are restricted to the selected language, including an empty language', () => {
+  const entries = [...catalog.books, irish];
+  assert.deepEqual(booksForLanguage(entries, 'zh-Hans'), catalog.books);
+  assert.deepEqual(booksForLanguage(entries, 'ga'), [irish]);
+  assert.deepEqual(booksForLanguage(catalog.books, 'ga'), []);
+});
 
 test('every story word has a meaning, contextual pinyin and character details', () => {
   assert.ok(story.lines.length > 1);
@@ -28,7 +63,7 @@ test('every story word has a meaning, contextual pinyin and character details', 
     }
     for (const word of line.words) {
       if (!word.meaning) {
-        assert.match(word.text, /^[，。！？“”]+$/u);
+        assert.match(word.text, /^[\p{P}\p{S}]+$/u);
         continue;
       }
       assert.ok(word.pinyin, word.text);
@@ -53,19 +88,19 @@ test('pagination covers the extended story once and restores the page of a saved
 });
 
 test('sentence pinyin uses contextual readings across split story lines', () => {
-  const first = story.lines.find(line => line.id === 'cannot');
-  const second = story.lines.find(line => line.id === 'listen');
-  const words = sentenceWords(story, first);
-  assert.equal(words.map(word => word.text).join(''), '“我不会唱歌，但是我喜欢听。”');
-  assert.equal(sentenceReading(words), '“wǒ bú huì chàng gē， dàn shì wǒ xǐ huan tīng。”');
-  assert.deepEqual(sentenceWords(story, second), words);
-  assert.equal(sentenceReading(sentenceWords(story, story.lines[0])), 'xiǎo māo， zǎo shang hǎo！');
+  const first = alignmentLines[0];
+  const second = alignmentLines[1];
+  const words = sentenceWords(alignmentStory, first);
+  assert.equal(sentenceText(words), '你好。');
+  assert.equal(sentenceReading(words), 'nǐ hǎo。');
+  assert.deepEqual(sentenceWords(alignmentStory, second), words);
+  const pinyinLine = story.lines.find(line => line.id === 'line-003');
+  assert.equal(sentenceReading(pinyinLine.words), 'yì tiān， tā zuò huǒchē qù yí ge hěn yuǎn de dìfang。');
 });
 
-test('Irish story keeps its spelling, word boundaries and translations without invented pronunciations', () => {
+test('Irish support keeps diacritics and spacing without invented pronunciations', () => {
   assert.equal(irish.language, 'ga');
   assert.equal(irish.hasPinyin, false);
-  assert.ok(irish.lines.length > LINES_PER_PAGE);
   assert.equal(new Set(irish.lines.map(line => line.id)).size, irish.lines.length);
   for (const line of irish.lines) {
     assert.ok(line.translation, line.id);
@@ -75,30 +110,31 @@ test('Irish story keeps its spelling, word boundaries and translations without i
       assert.equal(word.pinyin, undefined);
     }
   }
-  assert.equal(sentenceText(irish.lines[0].words), 'Is mise Niamh.');
-  assert.equal(sentenceText(irish.lines[10].words), 'Tá bláthanna sa ghairdín.');
+  assert.equal(sentenceText(irish.lines[0].words), 'Tá madra sa ghairdín.');
 });
 
 test('language switching migrates the existing position and keeps separate story positions and pinyin', () => {
-  const device = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: 'sunset', pinyin: true }) });
-  assert.equal(readState(device, story).lineId, 'sunset');
+  const firstStoryLine = story.lines[1].id;
+  const laterStoryLine = story.lines[2].id;
+  const device = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: firstStoryLine, pinyin: true }) });
+  assert.equal(readState(device, story).lineId, firstStoryLine);
   assert.equal(readState(device, irish).lineId, irish.lines[0].id);
-  assert.equal(saveState(device, irish.id, 'bird-tree', true), true);
+  assert.equal(saveState(device, irish.id, 'garden', true), true);
   assert.equal(readSelectedStory(device, [story, irish]).id, irish.id);
-  assert.equal(readState(device, story).lineId, 'sunset');
-  assert.equal(readState(device, irish).lineId, 'bird-tree');
+  assert.equal(readState(device, story).lineId, firstStoryLine);
+  assert.equal(readState(device, irish).lineId, 'garden');
   assert.equal(readState(device, irish).pinyin, true);
-  assert.equal(saveState(device, story.id, 'happy', false), true);
+  assert.equal(saveState(device, story.id, laterStoryLine, false), true);
   assert.equal(readSelectedStory(device, [story, irish]).id, story.id);
-  assert.equal(readState(device, irish).lineId, 'bird-tree');
+  assert.equal(readState(device, irish).lineId, 'garden');
   assert.equal(readState(device, story).pinyin, false);
 });
 
 test('reading position and preference survive a new reader instance', () => {
   const device = storage();
-  assert.equal(saveState(device, story.id, story.lines[4].id, true), true);
+  assert.equal(saveState(device, story.id, story.lines[4].id, true, true), true);
   assert.deepEqual(readState(device, story), {
-    pinyin: true, lineId: story.lines[4].id, available: true
+    pinyin: true, readingSpaceCollapsed: true, lineId: story.lines[4].id, available: true
   });
 });
 
@@ -110,7 +146,7 @@ test('stale positions are ignored without discarding the preference', () => {
 
 test('unavailable storage is reported and does not stop reading', () => {
   const device = { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('blocked'); } };
-  assert.deepEqual(readState(device, story), { pinyin: false, lineId: story.lines[0].id, available: false });
+  assert.deepEqual(readState(device, story), { pinyin: false, readingSpaceCollapsed: false, lineId: story.lines[0].id, available: false });
   assert.equal(saveState(device, story.id, story.lines[0].id, false), false);
 });
 

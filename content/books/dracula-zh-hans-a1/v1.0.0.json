@@ -1,0 +1,3294 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "dracula-zh-hans-a1",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Mandarin Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "德古拉",
+  "englishTitle": "Dracula",
+  "description": "一个年轻的英国人来到一座古老的城堡，遇见了神秘的德古拉伯爵。后来，伯爵来到英国，黑暗和危险也跟着他来了。几个朋友必须一起找到他，保护自己和他们所爱的人。",
+  "endMessage": "黑暗终于离开了这个世界。朋友们回到了平静的生活中。",
+  "endTranslation": "At last, darkness left the world. The friends returned to their peaceful lives.",
+  "provenance": {
+    "source": "User-provided Dracula book.json and retelling.json. Preserved all 43 Chinese sentence texts and matching English translations verbatim, kept six headings separate, and retained line IDs and chapter numbers.",
+    "review": "The Chinese source, supplied English translations, word meanings, and word Pinyin remain unreviewed. Character notes, the central character Pinyin map, and generated heading annotations are unreviewed drafts. No fluent qualified review is recorded, and the requested A1 level has not been validated."
+  },
+  "characters": {
+    "乔": [
+      "qiáo",
+      "常用于人名。"
+    ],
+    "纳": [
+      "nà",
+      "接受、放入。"
+    ],
+    "森": [
+      "sēn",
+      "树木很多的样子。"
+    ],
+    "是": [
+      "shì",
+      "表示身份或判断。"
+    ],
+    "一": [
+      "yí",
+      "数字一。"
+    ],
+    "个": [
+      "ge",
+      "常用量词。"
+    ],
+    "年": [
+      "nián",
+      "一年，时间单位。"
+    ],
+    "轻": [
+      "qīng",
+      "重量小；也表示年纪不大。"
+    ],
+    "的": [
+      "de",
+      "表示所属关系。"
+    ],
+    "英": [
+      "yīng",
+      "英国的简称用字。"
+    ],
+    "国": [
+      "guó",
+      "国家。"
+    ],
+    "律": [
+      "lǜ",
+      "法律、规则。"
+    ],
+    "师": [
+      "shī",
+      "有专业知识的人。"
+    ],
+    "天": [
+      "tiān",
+      "一天的时间。"
+    ],
+    "他": [
+      "tā",
+      "第三人称男性代词。"
+    ],
+    "坐": [
+      "zuò",
+      "乘坐交通工具。"
+    ],
+    "火": [
+      "huǒ",
+      "火焰。"
+    ],
+    "车": [
+      "chē",
+      "车辆。"
+    ],
+    "去": [
+      "qù",
+      "从这里到别的地方。"
+    ],
+    "很": [
+      "hěn",
+      "表示程度高。"
+    ],
+    "远": [
+      "yuǎn",
+      "距离大。"
+    ],
+    "地": [
+      "dì",
+      "土地、地点。"
+    ],
+    "方": [
+      "fang",
+      "方向、地方。"
+    ],
+    "那": [
+      "nà",
+      "表示较远的事物。"
+    ],
+    "里": [
+      "lǐ",
+      "内部；也用于表示地点。"
+    ],
+    "有": [
+      "yǒu",
+      "表示拥有。"
+    ],
+    "座": [
+      "zuò",
+      "建筑物、山等的量词。"
+    ],
+    "古": [
+      "gǔ",
+      "很久以前。"
+    ],
+    "老": [
+      "lǎo",
+      "年纪大；存在时间长。"
+    ],
+    "城": [
+      "chéng",
+      "城墙围起来的地方。"
+    ],
+    "堡": [
+      "bǎo",
+      "有防御作用的建筑。"
+    ],
+    "住": [
+      "zhù",
+      "表示动作产生固定结果。"
+    ],
+    "着": [
+      "zhe",
+      "表示状态持续。"
+    ],
+    "叫": [
+      "jiào",
+      "称呼；名字是。"
+    ],
+    "德": [
+      "dé",
+      "道德；也用于音译。"
+    ],
+    "拉": [
+      "lā",
+      "向自己方向移动；也用于音译。"
+    ],
+    "伯": [
+      "bó",
+      "古代贵族称号中的用字。"
+    ],
+    "爵": [
+      "jué",
+      "古代贵族的等级。"
+    ],
+    "礼": [
+      "lǐ",
+      "礼节、礼貌。"
+    ],
+    "貌": [
+      "mào",
+      "外表、样子。"
+    ],
+    "但": [
+      "dàn",
+      "表示转折。"
+    ],
+    "脸": [
+      "liǎn",
+      "头部前面的部分。"
+    ],
+    "白": [
+      "bái",
+      "白色；也表示颜色很浅。"
+    ],
+    "晚": [
+      "wǎn",
+      "傍晚或夜间。"
+    ],
+    "上": [
+      "shang",
+      "时间词中的用字。"
+    ],
+    "发": [
+      "fā",
+      "产生、出现。"
+    ],
+    "现": [
+      "xiàn",
+      "出现、看见。"
+    ],
+    "大": [
+      "dà",
+      "尺寸或程度大。"
+    ],
+    "门": [
+      "mén",
+      "房屋或建筑物的出入口。"
+    ],
+    "锁": [
+      "suǒ",
+      "锁住门或物品。"
+    ],
+    "觉": [
+      "jué",
+      "感觉、意识。"
+    ],
+    "得": [
+      "de",
+      "在这里表示心理感受。"
+    ],
+    "这": [
+      "zhè",
+      "表示近处的事物。"
+    ],
+    "可": [
+      "kě",
+      "可以；在这里表示程度。"
+    ],
+    "怕": [
+      "pà",
+      "害怕。"
+    ],
+    "秘": [
+      "mì",
+      "不让别人知道。"
+    ],
+    "密": [
+      "mì",
+      "不公开；紧密。"
+    ],
+    "看": [
+      "kàn",
+      "用眼睛观察。"
+    ],
+    "见": [
+      "jiàn",
+      "看到。"
+    ],
+    "像": [
+      "xiàng",
+      "看起来与某物相似。"
+    ],
+    "只": [
+      "zhī",
+      "动物的量词。"
+    ],
+    "动": [
+      "dòng",
+      "移动、活动。"
+    ],
+    "物": [
+      "wù",
+      "东西、事物。"
+    ],
+    "样": [
+      "yàng",
+      "样子、形式。"
+    ],
+    "爬": [
+      "pá",
+      "用身体移动或向上移动。"
+    ],
+    "在": [
+      "zài",
+      "表示地点。"
+    ],
+    "墙": [
+      "qiáng",
+      "建筑物的围护部分。"
+    ],
+    "知": [
+      "zhī",
+      "了解。"
+    ],
+    "道": [
+      "dào",
+      "事情、情况。"
+    ],
+    "自": [
+      "zì",
+      "自己。"
+    ],
+    "己": [
+      "jǐ",
+      "自己。"
+    ],
+    "必": [
+      "bì",
+      "一定、必须。"
+    ],
+    "须": [
+      "xū",
+      "需要、必须。"
+    ],
+    "逃": [
+      "táo",
+      "离开危险的地方。"
+    ],
+    "走": [
+      "zǒu",
+      "离开、步行。"
+    ],
+    "不": [
+      "bù",
+      "表示否定。"
+    ],
+    "久": [
+      "jiǔ",
+      "时间长。"
+    ],
+    "船": [
+      "chuán",
+      "水上交通工具。"
+    ],
+    "来": [
+      "lái",
+      "向这里移动。"
+    ],
+    "到": [
+      "dào",
+      "到达。"
+    ],
+    "了": [
+      "le",
+      "表示动作完成。"
+    ],
+    "房": [
+      "fáng",
+      "房屋。"
+    ],
+    "子": [
+      "zi",
+      "常见名词后缀。"
+    ],
+    "也": [
+      "yě",
+      "表示相同或补充。"
+    ],
+    "安": [
+      "ān",
+      "平静、安全。"
+    ],
+    "静": [
+      "jìng",
+      "没有声音、不动。"
+    ],
+    "露": [
+      "lù",
+      "露水；也用于音译。"
+    ],
+    "西": [
+      "xī",
+      "方向西；也用于音译。"
+    ],
+    "常": [
+      "cháng",
+      "经常。"
+    ],
+    "做": [
+      "zuò",
+      "进行某种活动。"
+    ],
+    "梦": [
+      "mèng",
+      "睡觉时出现的想象。"
+    ],
+    "她": [
+      "tā",
+      "第三人称女性代词。"
+    ],
+    "比": [
+      "bǐ",
+      "表示比较。"
+    ],
+    "朋": [
+      "péng",
+      "朋友。"
+    ],
+    "友": [
+      "you",
+      "朋友、友好。"
+    ],
+    "们": [
+      "men",
+      "表示复数。"
+    ],
+    "生": [
+      "shēng",
+      "用于职业名称。"
+    ],
+    "什": [
+      "shén",
+      "用于疑问代词。"
+    ],
+    "么": [
+      "me",
+      "与什组成疑问词。"
+    ],
+    "事": [
+      "shì",
+      "事情、事件。"
+    ],
+    "位": [
+      "wèi",
+      "表示人的礼貌量词。"
+    ],
+    "医": [
+      "yī",
+      "治疗疾病。"
+    ],
+    "请": [
+      "qǐng",
+      "邀请或请求。"
+    ],
+    "范": [
+      "fàn",
+      "姓氏；也表示模范。"
+    ],
+    "海": [
+      "hǎi",
+      "海洋。"
+    ],
+    "辛": [
+      "xīn",
+      "辛苦；也用于音译。"
+    ],
+    "帮": [
+      "bāng",
+      "帮助别人。"
+    ],
+    "助": [
+      "zhù",
+      "帮助、支持。"
+    ],
+    "被": [
+      "bèi",
+      "表示被动。"
+    ],
+    "吸": [
+      "xī",
+      "把空气或液体吸入。"
+    ],
+    "血": [
+      "xuè",
+      "人体和动物身体里的红色液体。"
+    ],
+    "鬼": [
+      "guǐ",
+      "传说中的超自然存在。"
+    ],
+    "攻": [
+      "gōng",
+      "进攻。"
+    ],
+    "击": [
+      "jī",
+      "打、攻击。"
+    ],
+    "出": [
+      "chū",
+      "从里面到外面。"
+    ],
+    "躲": [
+      "duǒ",
+      "藏起来，不让别人发现。"
+    ],
+    "黑": [
+      "hēi",
+      "黑色；没有光。"
+    ],
+    "暗": [
+      "àn",
+      "光线不足。"
+    ],
+    "没": [
+      "méi",
+      "表示没有或不存在。"
+    ],
+    "办": [
+      "bàn",
+      "处理、做。"
+    ],
+    "法": [
+      "fǎ",
+      "方法、规则。"
+    ],
+    "救": [
+      "jiù",
+      "帮助危险中的人。"
+    ],
+    "回": [
+      "huí",
+      "返回。"
+    ],
+    "亚": [
+      "yà",
+      "次一等；也用于音译。"
+    ],
+    "瑟": [
+      "sè",
+      "古代乐器；也用于音译。"
+    ],
+    "非": [
+      "fēi",
+      "不普通。"
+    ],
+    "伤": [
+      "shāng",
+      "受伤、难过。"
+    ],
+    "心": [
+      "xīn",
+      "心脏；也表示感情。"
+    ],
+    "终": [
+      "zhōng",
+      "结束。"
+    ],
+    "于": [
+      "yú",
+      "在这里与终组成时间副词。"
+    ],
+    "未": [
+      "wèi",
+      "还没有。"
+    ],
+    "婚": [
+      "hūn",
+      "结婚。"
+    ],
+    "妻": [
+      "qī",
+      "妻子。"
+    ],
+    "米": [
+      "mǐ",
+      "粮食；也用于音译。"
+    ],
+    "娜": [
+      "nà",
+      "常用于女性名字。"
+    ],
+    "听": [
+      "tīng",
+      "用耳朵接收声音。"
+    ],
+    "完": [
+      "wán",
+      "结束、完成。"
+    ],
+    "故": [
+      "gù",
+      "事情、过去。"
+    ],
+    "后": [
+      "hòu",
+      "时间或位置在后面。"
+    ],
+    "决": [
+      "jué",
+      "决定、确定。"
+    ],
+    "定": [
+      "dìng",
+      "确定、不改变。"
+    ],
+    "家": [
+      "jiā",
+      "家庭；在这里表示一群人。"
+    ],
+    "告": [
+      "gào",
+      "告诉别人。"
+    ],
+    "诉": [
+      "su",
+      "说出事情。"
+    ],
+    "普": [
+      "pǔ",
+      "普遍、一般。"
+    ],
+    "通": [
+      "tōng",
+      "普通、通常。"
+    ],
+    "人": [
+      "rén",
+      "人类。"
+    ],
+    "需": [
+      "xū",
+      "需要。"
+    ],
+    "要": [
+      "yào",
+      "想要、必须。"
+    ],
+    "找": [
+      "zhǎo",
+      "寻找。"
+    ],
+    "和": [
+      "hé",
+      "连接两个事物或人物。"
+    ],
+    "起": [
+      "qǐ",
+      "开始、一起行动。"
+    ],
+    "寻": [
+      "xún",
+      "寻找。"
+    ],
+    "昆": [
+      "kūn",
+      "兄弟；也用于音译。"
+    ],
+    "加": [
+      "jiā",
+      "增加。"
+    ],
+    "入": [
+      "rù",
+      "进入。"
+    ],
+    "多": [
+      "duō",
+      "数量大。"
+    ],
+    "装": [
+      "zhuāng",
+      "放进容器里。"
+    ],
+    "泥": [
+      "ní",
+      "湿土。"
+    ],
+    "土": [
+      "tǔ",
+      "土地、泥土。"
+    ],
+    "箱": [
+      "xiāng",
+      "用来装东西的容器。"
+    ],
+    "些": [
+      "xiē",
+      "表示一定数量。"
+    ],
+    "以": [
+      "yǐ",
+      "表示可能或方式。"
+    ],
+    "休": [
+      "xiū",
+      "停止工作或活动。"
+    ],
+    "息": [
+      "xi",
+      "停止、休息。"
+    ],
+    "打": [
+      "dǎ",
+      "用手做动作。"
+    ],
+    "开": [
+      "kāi",
+      "从关闭变成打开。"
+    ],
+    "许": [
+      "xǔ",
+      "表示数量。"
+    ],
+    "让": [
+      "ràng",
+      "使某人做某事。"
+    ],
+    "能": [
+      "néng",
+      "有能力或可能。"
+    ],
+    "再": [
+      "zài",
+      "再次；与否定词连用时表示不再。"
+    ],
+    "使": [
+      "shǐ",
+      "让、使得。"
+    ],
+    "用": [
+      "yòng",
+      "使用。"
+    ],
+    "它": [
+      "tā",
+      "第三人称事物代词。"
+    ],
+    "向": [
+      "xiàng",
+      "朝着某个方向。"
+    ],
+    "跟": [
+      "gēn",
+      "跟随。"
+    ],
+    "过": [
+      "guò",
+      "经过。"
+    ],
+    "山": [
+      "shān",
+      "地面上高大的自然地形。"
+    ],
+    "河": [
+      "hé",
+      "自然形成的水道。"
+    ],
+    "气": [
+      "qì",
+      "空气、气候。"
+    ],
+    "越": [
+      "yuè",
+      "表示程度不断增加。"
+    ],
+    "冷": [
+      "lěng",
+      "温度低。"
+    ],
+    "慢": [
+      "màn",
+      "速度不快。"
+    ],
+    "最": [
+      "zuì",
+      "表示程度最高。"
+    ],
+    "马": [
+      "mǎ",
+      "一种动物。"
+    ],
+    "勇": [
+      "yǒng",
+      "勇气。"
+    ],
+    "敢": [
+      "gǎn",
+      "有勇气做某事。"
+    ],
+    "挡": [
+      "dǎng",
+      "阻止通过。"
+    ],
+    "路": [
+      "lù",
+      "人或车辆经过的地方。"
+    ],
+    "害": [
+      "hài",
+      "在这里表示产生不好的感受。"
+    ],
+    "太": [
+      "tài",
+      "非常；也用于太阳这个词。"
+    ],
+    "阳": [
+      "yáng",
+      "阳光、太阳。"
+    ],
+    "快": [
+      "kuài",
+      "速度快；即将。"
+    ],
+    "下": [
+      "xià",
+      "向低处移动。"
+    ],
+    "抓": [
+      "zhuā",
+      "用手紧紧握住。"
+    ],
+    "机": [
+      "jī",
+      "机会、时机。"
+    ],
+    "会": [
+      "huì",
+      "可能；在这里表示机会。"
+    ],
+    "结": [
+      "jié",
+      "完成、连接。"
+    ],
+    "束": [
+      "shù",
+      "捆起来；也表示结束。"
+    ],
+    "命": [
+      "mìng",
+      "生命、命运。"
+    ],
+    "倒": [
+      "dǎo",
+      "从站立状态变成倒下。"
+    ],
+    "别": [
+      "bié",
+      "其他的。"
+    ],
+    "全": [
+      "quán",
+      "完整、没有受到损害。"
+    ],
+    "记": [
+      "jì",
+      "记忆、记录。"
+    ],
+    "谊": [
+      "yì",
+      "友好的感情。"
+    ],
+    "重": [
+      "zhòng",
+      "重要；分量大。"
+    ],
+    "第": [
+      "dì",
+      "Part of the heading word meaning 'ordinal marker'."
+    ],
+    "章": [
+      "zhāng",
+      "Part of the heading word meaning 'chapter'."
+    ],
+    "二": [
+      "èr",
+      "Part of the heading word meaning 'two'."
+    ],
+    "神": [
+      "shén",
+      "Part of the heading word meaning 'mysterious'."
+    ],
+    "客": [
+      "kè",
+      "Part of the heading word meaning 'visitor; guest'."
+    ],
+    "三": [
+      "sān",
+      "Part of the heading word meaning 'three'."
+    ],
+    "四": [
+      "sì",
+      "Part of the heading word meaning 'four'."
+    ],
+    "计": [
+      "jì",
+      "Part of the heading word meaning 'plan'."
+    ],
+    "划": [
+      "huà",
+      "Part of the heading word meaning 'plan'."
+    ],
+    "五": [
+      "wǔ",
+      "Part of the heading word meaning 'five'."
+    ],
+    "追": [
+      "zhuī",
+      "Part of the heading word meaning 'chasing'."
+    ],
+    "赶": [
+      "gǎn",
+      "Part of the heading word meaning 'chasing'."
+    ],
+    "六": [
+      "liù",
+      "Part of the heading word meaning 'six'."
+    ],
+    "战": [
+      "zhàn",
+      "Part of the heading word meaning 'battle'."
+    ],
+    "斗": [
+      "dòu",
+      "Part of the heading word meaning 'battle'."
+    ]
+  },
+  "characterProfiles": [
+    {
+      "id": "char-001",
+      "name": "乔纳森",
+      "englishName": "Jonathan Harker",
+      "description": "一个年轻的英国律师，来到德古拉伯爵的城堡。"
+    },
+    {
+      "id": "char-002",
+      "name": "德古拉伯爵",
+      "englishName": "Count Dracula",
+      "description": "一个住在古老城堡里的神秘吸血鬼。"
+    },
+    {
+      "id": "char-003",
+      "name": "米娜",
+      "englishName": "Mina Murray",
+      "description": "乔纳森的未婚妻，聪明而勇敢。"
+    },
+    {
+      "id": "char-004",
+      "name": "露西",
+      "englishName": "Lucy Westenra",
+      "description": "米娜的好朋友，后来成为德古拉的目标。"
+    },
+    {
+      "id": "char-005",
+      "name": "亚瑟",
+      "englishName": "Arthur Holmwood",
+      "description": "露西的未婚夫。"
+    },
+    {
+      "id": "char-006",
+      "name": "范海辛",
+      "englishName": "Professor Abraham Van Helsing",
+      "description": "一位知识丰富的医生，帮助大家对抗吸血鬼。"
+    },
+    {
+      "id": "char-007",
+      "name": "苏厄德",
+      "englishName": "Dr John Seward",
+      "description": "一位医生，也是亚瑟的朋友。"
+    },
+    {
+      "id": "char-008",
+      "name": "昆西",
+      "englishName": "Quincey Morris",
+      "description": "一位勇敢的美国朋友，帮助大家寻找德古拉。"
+    }
+  ],
+  "lines": [
+    {
+      "id": "line-001",
+      "chapter": 1,
+      "translation": "Chapter One: The Old Castle",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "meaning": "one"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "古老",
+          "pinyin": "gǔlǎo",
+          "meaning": "ancient; old"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-002",
+      "chapter": 1,
+      "translation": "Jonathan is a young English lawyer.",
+      "words": [
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "to be"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "one; a"
+        },
+        {
+          "text": "年轻",
+          "pinyin": "niánqīng",
+          "meaning": "young"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive or descriptive particle"
+        },
+        {
+          "text": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "England; the United Kingdom"
+        },
+        {
+          "text": "律师",
+          "pinyin": "lǜshī",
+          "meaning": "lawyer"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-003",
+      "chapter": 1,
+      "translation": "One day, he took a train to a very distant place.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "meaning": "to take; to sit"
+        },
+        {
+          "text": "火车",
+          "pinyin": "huǒchē",
+          "meaning": "train"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "to go"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "远",
+          "pinyin": "yuǎn",
+          "meaning": "far"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "地方",
+          "pinyin": "dìfang",
+          "meaning": "place"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-004",
+      "chapter": 1,
+      "translation": "There was an old castle there.",
+      "words": [
+        {
+          "text": "那里",
+          "pinyin": "nàli",
+          "meaning": "there"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there is; to have"
+        },
+        {
+          "text": "一座",
+          "pinyin": "yí zuò",
+          "meaning": "one (for a building or mountain)"
+        },
+        {
+          "text": "古老",
+          "pinyin": "gǔlǎo",
+          "meaning": "ancient; old"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-005",
+      "chapter": 1,
+      "translation": "A count named Dracula lived in the castle.",
+      "words": [
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "住着",
+          "pinyin": "zhùzhe",
+          "meaning": "lives; is living"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called; named"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "伯爵",
+          "pinyin": "bójué",
+          "meaning": "count; nobleman"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-006",
+      "chapter": 1,
+      "translation": "The count was polite, but his face was very pale.",
+      "words": [
+        {
+          "text": "伯爵",
+          "pinyin": "bójué",
+          "meaning": "count"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "有礼貌",
+          "pinyin": "yǒu lǐmào",
+          "meaning": "polite"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but; however"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his; he"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "脸",
+          "pinyin": "liǎn",
+          "meaning": "face"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "白",
+          "pinyin": "bái",
+          "meaning": "white; pale"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-007",
+      "chapter": 1,
+      "translation": "At night, Jonathan discovered that the castle's main door was locked.",
+      "words": [
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "night; evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "to discover"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "大门",
+          "pinyin": "dàmén",
+          "meaning": "main gate; large door"
+        },
+        {
+          "text": "锁着",
+          "pinyin": "suǒzhe",
+          "meaning": "locked"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-008",
+      "chapter": 1,
+      "translation": "He felt that there was a frightening secret here.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "to feel; to think"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhèlǐ",
+          "meaning": "here"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there is"
+        },
+        {
+          "text": "可怕",
+          "pinyin": "kěpà",
+          "meaning": "frightening"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "秘密",
+          "pinyin": "mìmì",
+          "meaning": "secret"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-009",
+      "chapter": 1,
+      "translation": "One night, he saw the count crawling on the wall like an animal.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "night"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "to see"
+        },
+        {
+          "text": "伯爵",
+          "pinyin": "bójué",
+          "meaning": "count"
+        },
+        {
+          "text": "像",
+          "pinyin": "xiàng",
+          "meaning": "like; resemble"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "one (for animals)"
+        },
+        {
+          "text": "动物",
+          "pinyin": "dòngwù",
+          "meaning": "animal"
+        },
+        {
+          "text": "一样",
+          "pinyin": "yíyàng",
+          "meaning": "the same; like"
+        },
+        {
+          "text": "爬",
+          "pinyin": "pá",
+          "meaning": "to crawl; to climb"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "on; at"
+        },
+        {
+          "text": "墙",
+          "pinyin": "qiáng",
+          "meaning": "wall"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on; above"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-010",
+      "chapter": 1,
+      "translation": "Jonathan knew that he had to escape.",
+      "words": [
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "to know"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "oneself"
+        },
+        {
+          "text": "必须",
+          "pinyin": "bìxū",
+          "meaning": "must; have to"
+        },
+        {
+          "text": "逃走",
+          "pinyin": "táozǒu",
+          "meaning": "to escape"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-011",
+      "chapter": 2,
+      "translation": "Chapter Two: The Mysterious Visitor",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "二",
+          "pinyin": "èr",
+          "meaning": "two"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "神秘",
+          "pinyin": "shénmì",
+          "meaning": "mysterious"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "来客",
+          "pinyin": "láikè",
+          "meaning": "visitor; guest"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-012",
+      "chapter": 2,
+      "translation": "Soon, Dracula arrived in England by ship.",
+      "words": [
+        {
+          "text": "不久",
+          "pinyin": "bùjiǔ",
+          "meaning": "soon; not long afterward"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "坐船",
+          "pinyin": "zuò chuán",
+          "meaning": "to travel by ship"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "to arrive"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "England; the United Kingdom"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-013",
+      "chapter": 2,
+      "translation": "His house was very large and very quiet.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "房子",
+          "pinyin": "fángzi",
+          "meaning": "house"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": "large"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "安静",
+          "pinyin": "ānjìng",
+          "meaning": "quiet"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-014",
+      "chapter": 2,
+      "translation": "Lucy often had frightening dreams at night.",
+      "words": [
+        {
+          "text": "露西",
+          "pinyin": "Lùxī",
+          "meaning": "Lucy"
+        },
+        {
+          "text": "常常",
+          "pinyin": "chángcháng",
+          "meaning": "often"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at; during"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "night"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "meaning": "to have; to do"
+        },
+        {
+          "text": "可怕",
+          "pinyin": "kěpà",
+          "meaning": "frightening"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "梦",
+          "pinyin": "mèng",
+          "meaning": "dream"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-015",
+      "chapter": 2,
+      "translation": "Her face became paler day by day.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she; her"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "脸",
+          "pinyin": "liǎn",
+          "meaning": "face"
+        },
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "比",
+          "pinyin": "bǐ",
+          "meaning": "than; compared with"
+        },
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "白",
+          "pinyin": "bái",
+          "meaning": "white; pale"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-016",
+      "chapter": 2,
+      "translation": "Her friends did not know what had happened.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friend"
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "meaning": "plural marker"
+        },
+        {
+          "text": "不知道",
+          "pinyin": "bù zhīdào",
+          "meaning": "did not know"
+        },
+        {
+          "text": "发生",
+          "pinyin": "fāshēng",
+          "meaning": "to happen"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shénme",
+          "meaning": "what"
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "meaning": "thing; matter"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-017",
+      "chapter": 3,
+      "translation": "Chapter Three: The Doctor's Discovery",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "三",
+          "pinyin": "sān",
+          "meaning": "three"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "doctor"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "discovery"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-018",
+      "chapter": 3,
+      "translation": "A doctor asked Van Helsing to come and help Lucy.",
+      "words": [
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "one (polite measure word for a person)"
+        },
+        {
+          "text": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "doctor"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "to invite; to ask"
+        },
+        {
+          "text": "范海辛",
+          "pinyin": "Fànhǎixīn",
+          "meaning": "Van Helsing"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "to come"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "to help"
+        },
+        {
+          "text": "露西",
+          "pinyin": "Lùxī",
+          "meaning": "Lucy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-019",
+      "chapter": 3,
+      "translation": "Van Helsing discovered that Lucy had been attacked by a vampire.",
+      "words": [
+        {
+          "text": "范海辛",
+          "pinyin": "Fànhǎixīn",
+          "meaning": "Van Helsing"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "to discover"
+        },
+        {
+          "text": "露西",
+          "pinyin": "Lùxī",
+          "meaning": "Lucy"
+        },
+        {
+          "text": "被",
+          "pinyin": "bèi",
+          "meaning": "passive marker"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "吸血鬼",
+          "pinyin": "xīxuèguǐ",
+          "meaning": "vampire"
+        },
+        {
+          "text": "攻击",
+          "pinyin": "gōngjī",
+          "meaning": "to attack"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-020",
+      "chapter": 3,
+      "translation": "Vampires came out at night and hid in dark places during the day.",
+      "words": [
+        {
+          "text": "吸血鬼",
+          "pinyin": "xīxuèguǐ",
+          "meaning": "vampire"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "night"
+        },
+        {
+          "text": "出来",
+          "pinyin": "chūlái",
+          "meaning": "to come out"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "白天",
+          "pinyin": "báitiān",
+          "meaning": "daytime"
+        },
+        {
+          "text": "躲",
+          "pinyin": "duǒ",
+          "meaning": "to hide"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "in"
+        },
+        {
+          "text": "黑暗",
+          "pinyin": "hēi'àn",
+          "meaning": "darkness"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "地方",
+          "pinyin": "dìfang",
+          "meaning": "place"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-021",
+      "chapter": 3,
+      "translation": "But they could not find a way to save Lucy.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not have"
+        },
+        {
+          "text": "办法",
+          "pinyin": "bànfǎ",
+          "meaning": "way; method"
+        },
+        {
+          "text": "救回",
+          "pinyin": "jiùhuí",
+          "meaning": "to save and bring back"
+        },
+        {
+          "text": "露西",
+          "pinyin": "Lùxī",
+          "meaning": "Lucy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-022",
+      "chapter": 3,
+      "translation": "Arthur was very sad.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēicháng",
+          "meaning": "very; extremely"
+        },
+        {
+          "text": "伤心",
+          "pinyin": "shāngxīn",
+          "meaning": "sad; heartbroken"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-023",
+      "chapter": 4,
+      "translation": "Chapter Four: The Friends' Plan",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "四",
+          "pinyin": "sì",
+          "meaning": "four"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "朋友们",
+          "pinyin": "péngyǒumen",
+          "meaning": "friends"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "计划",
+          "pinyin": "jìhuà",
+          "meaning": "plan"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-024",
+      "chapter": 4,
+      "translation": "Jonathan finally escaped from the castle and returned to England.",
+      "words": [
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōngyú",
+          "meaning": "finally"
+        },
+        {
+          "text": "逃出",
+          "pinyin": "táochū",
+          "meaning": "to escape from"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "回到",
+          "pinyin": "huídào",
+          "meaning": "to return to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "England; the United Kingdom"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-025",
+      "chapter": 4,
+      "translation": "He saw his fiancée, Mina.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "见到",
+          "pinyin": "jiàndào",
+          "meaning": "to meet; to see"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "his own"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "未婚妻",
+          "pinyin": "wèihūnqī",
+          "meaning": "fiancée"
+        },
+        {
+          "text": "米娜",
+          "pinyin": "Mǐnà",
+          "meaning": "Mina"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-026",
+      "chapter": 4,
+      "translation": "After hearing his story, Mina decided to help everyone.",
+      "words": [
+        {
+          "text": "米娜",
+          "pinyin": "Mǐnà",
+          "meaning": "Mina"
+        },
+        {
+          "text": "听完",
+          "pinyin": "tīngwán",
+          "meaning": "to finish listening"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "决定",
+          "pinyin": "juédìng",
+          "meaning": "to decide"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "to help"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-027",
+      "chapter": 4,
+      "translation": "Van Helsing told them that Dracula was not an ordinary person.",
+      "words": [
+        {
+          "text": "范海辛",
+          "pinyin": "Fànhǎixīn",
+          "meaning": "Van Helsing"
+        },
+        {
+          "text": "告诉",
+          "pinyin": "gàosu",
+          "meaning": "to tell"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "不是",
+          "pinyin": "bú shì",
+          "meaning": "is not"
+        },
+        {
+          "text": "普通",
+          "pinyin": "pǔtōng",
+          "meaning": "ordinary"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "person"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-028",
+      "chapter": 4,
+      "translation": "They needed to find his secret house.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "需要",
+          "pinyin": "xūyào",
+          "meaning": "to need"
+        },
+        {
+          "text": "找到",
+          "pinyin": "zhǎodào",
+          "meaning": "to find"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "秘密",
+          "pinyin": "mìmì",
+          "meaning": "secret"
+        },
+        {
+          "text": "房子",
+          "pinyin": "fángzi",
+          "meaning": "house"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-029",
+      "chapter": 5,
+      "translation": "Chapter Five: Chasing the Vampire",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "五",
+          "pinyin": "wǔ",
+          "meaning": "five"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "追赶",
+          "pinyin": "zhuīgǎn",
+          "meaning": "chasing"
+        },
+        {
+          "text": "吸血鬼",
+          "pinyin": "xīxuèguǐ",
+          "meaning": "vampire"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-030",
+      "chapter": 5,
+      "translation": "The doctor and the friends searched for Dracula together.",
+      "words": [
+        {
+          "text": "医生",
+          "pinyin": "yīshēng",
+          "meaning": "doctor"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friend"
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "meaning": "plural marker"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "寻找",
+          "pinyin": "xúnzhǎo",
+          "meaning": "to search for"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-031",
+      "chapter": 5,
+      "translation": "Quincey and Arthur also joined them.",
+      "words": [
+        {
+          "text": "昆西",
+          "pinyin": "Kūnxī",
+          "meaning": "Quincey"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "加入",
+          "pinyin": "jiārù",
+          "meaning": "to join"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-032",
+      "chapter": 5,
+      "translation": "They discovered that Dracula had many large boxes filled with earth.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "to discover"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "to have"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "装着",
+          "pinyin": "zhuāngzhe",
+          "meaning": "containing; filled with"
+        },
+        {
+          "text": "泥土",
+          "pinyin": "nítǔ",
+          "meaning": "earth; soil"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "大箱子",
+          "pinyin": "dà xiāngzi",
+          "meaning": "large boxes"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-033",
+      "chapter": 5,
+      "translation": "They knew that these boxes could help the vampire rest.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "to know"
+        },
+        {
+          "text": "这些",
+          "pinyin": "zhèxiē",
+          "meaning": "these"
+        },
+        {
+          "text": "箱子",
+          "pinyin": "xiāngzi",
+          "meaning": "boxes"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "can; may"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "to help"
+        },
+        {
+          "text": "吸血鬼",
+          "pinyin": "xīxuèguǐ",
+          "meaning": "vampire"
+        },
+        {
+          "text": "休息",
+          "pinyin": "xiūxi",
+          "meaning": "to rest"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-034",
+      "chapter": 5,
+      "translation": "They opened many boxes so that Dracula could no longer use them.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "to open"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "许多",
+          "pinyin": "xǔduō",
+          "meaning": "many"
+        },
+        {
+          "text": "箱子",
+          "pinyin": "xiāngzi",
+          "meaning": "boxes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "to make; to let"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "不能",
+          "pinyin": "bùnéng",
+          "meaning": "cannot"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "meaning": "again; any longer"
+        },
+        {
+          "text": "使用",
+          "pinyin": "shǐyòng",
+          "meaning": "to use"
+        },
+        {
+          "text": "它们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-035",
+      "chapter": 6,
+      "translation": "Chapter Six: The Final Battle",
+      "words": [
+        {
+          "text": "第",
+          "pinyin": "dì",
+          "meaning": "ordinal marker"
+        },
+        {
+          "text": "六",
+          "pinyin": "liù",
+          "meaning": "six"
+        },
+        {
+          "text": "章",
+          "pinyin": "zhāng",
+          "meaning": "chapter"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "final; last"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "战斗",
+          "pinyin": "zhàndòu",
+          "meaning": "battle"
+        }
+      ],
+      "type": "heading"
+    },
+    {
+      "id": "line-036",
+      "chapter": 6,
+      "translation": "Dracula knew that someone was looking for him.",
+      "words": [
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "to know"
+        },
+        {
+          "text": "有人",
+          "pinyin": "yǒu rén",
+          "meaning": "someone"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "currently; in the process of"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "meaning": "to look for"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-037",
+      "chapter": 6,
+      "translation": "He travelled by carriage towards his home.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "坐车",
+          "pinyin": "zuò chē",
+          "meaning": "to travel by vehicle"
+        },
+        {
+          "text": "逃向",
+          "pinyin": "táoxiàng",
+          "meaning": "to flee towards"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "his own"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-038",
+      "chapter": 6,
+      "translation": "The friends followed him across mountains and rivers.",
+      "words": [
+        {
+          "text": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friends"
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "meaning": "plural marker"
+        },
+        {
+          "text": "跟着",
+          "pinyin": "gēnzhe",
+          "meaning": "to follow"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "走过",
+          "pinyin": "zǒuguò",
+          "meaning": "to walk across"
+        },
+        {
+          "text": "山",
+          "pinyin": "shān",
+          "meaning": "mountain"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "河",
+          "pinyin": "hé",
+          "meaning": "river"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-039",
+      "chapter": 6,
+      "translation": "The weather became colder and colder, and the sky slowly grew dark.",
+      "words": [
+        {
+          "text": "天气",
+          "pinyin": "tiānqì",
+          "meaning": "weather"
+        },
+        {
+          "text": "越来越",
+          "pinyin": "yuèláiyuè",
+          "meaning": "more and more"
+        },
+        {
+          "text": "冷",
+          "pinyin": "lěng",
+          "meaning": "cold"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "天",
+          "pinyin": "tiān",
+          "meaning": "sky"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "慢慢",
+          "pinyin": "mànmàn",
+          "meaning": "slowly"
+        },
+        {
+          "text": "黑",
+          "pinyin": "hēi",
+          "meaning": "dark"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change-of-state particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-040",
+      "chapter": 6,
+      "translation": "At last, they finally saw Dracula's carriage.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "finally; at last"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōngyú",
+          "meaning": "finally"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "to see"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "马车",
+          "pinyin": "mǎchē",
+          "meaning": "horse-drawn carriage"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-041",
+      "chapter": 6,
+      "translation": "Arthur and Quincey bravely blocked his way.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "昆西",
+          "pinyin": "Kūnxī",
+          "meaning": "Quincey"
+        },
+        {
+          "text": "勇敢",
+          "pinyin": "yǒnggǎn",
+          "meaning": "brave"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "meaning": "adverbial particle"
+        },
+        {
+          "text": "挡住",
+          "pinyin": "dǎngzhù",
+          "meaning": "to block"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "路",
+          "pinyin": "lù",
+          "meaning": "road; way"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-042",
+      "chapter": 6,
+      "translation": "Van Helsing and Jonathan also came to help them.",
+      "words": [
+        {
+          "text": "范海辛",
+          "pinyin": "Fànhǎixīn",
+          "meaning": "Van Helsing"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "to come"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "to help"
+        },
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-043",
+      "chapter": 6,
+      "translation": "Dracula was very angry and very afraid.",
+      "words": [
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēicháng",
+          "meaning": "very"
+        },
+        {
+          "text": "生气",
+          "pinyin": "shēngqì",
+          "meaning": "angry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "非常",
+          "pinyin": "fēicháng",
+          "meaning": "very"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-044",
+      "chapter": 6,
+      "translation": "The sun was about to set.",
+      "words": [
+        {
+          "text": "太阳",
+          "pinyin": "tàiyáng",
+          "meaning": "sun"
+        },
+        {
+          "text": "快要",
+          "pinyin": "kuàiyào",
+          "meaning": "about to"
+        },
+        {
+          "text": "下山",
+          "pinyin": "xiàshān",
+          "meaning": "to go down behind the mountain"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change-of-state particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-045",
+      "chapter": 6,
+      "translation": "Jonathan seized the opportunity and ended Dracula's life.",
+      "words": [
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "抓住",
+          "pinyin": "zhuāzhù",
+          "meaning": "to seize; to catch"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "机会",
+          "pinyin": "jīhuì",
+          "meaning": "opportunity"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "结束",
+          "pinyin": "jiéshù",
+          "meaning": "to end"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "生命",
+          "pinyin": "shēngmìng",
+          "meaning": "life"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-046",
+      "chapter": 6,
+      "translation": "Dracula fell to the ground and could never hurt anyone again.",
+      "words": [
+        {
+          "text": "德古拉",
+          "pinyin": "Dégǔlā",
+          "meaning": "Dracula"
+        },
+        {
+          "text": "倒",
+          "pinyin": "dǎo",
+          "meaning": "to fall"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "on"
+        },
+        {
+          "text": "地上",
+          "pinyin": "dìshang",
+          "meaning": "on the ground"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "再也",
+          "pinyin": "zàiyě",
+          "meaning": "never again"
+        },
+        {
+          "text": "不能",
+          "pinyin": "bùnéng",
+          "meaning": "cannot"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "to hurt; to harm"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "other people"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change-of-state particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-047",
+      "chapter": 6,
+      "translation": "Everyone was finally safe.",
+      "words": [
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōngyú",
+          "meaning": "finally"
+        },
+        {
+          "text": "安全",
+          "pinyin": "ānquán",
+          "meaning": "safe"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change-of-state particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-048",
+      "chapter": 6,
+      "translation": "Mina and Jonathan returned home.",
+      "words": [
+        {
+          "text": "米娜",
+          "pinyin": "Mǐnà",
+          "meaning": "Mina"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "乔纳森",
+          "pinyin": "Qiáonàsēn",
+          "meaning": "Jonathan"
+        },
+        {
+          "text": "回到",
+          "pinyin": "huídào",
+          "meaning": "to return to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-049",
+      "chapter": 6,
+      "translation": "They remembered the importance of courage and friendship.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "记住",
+          "pinyin": "jìzhù",
+          "meaning": "to remember"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "勇气",
+          "pinyin": "yǒngqì",
+          "meaning": "courage"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "友谊",
+          "pinyin": "yǒuyì",
+          "meaning": "friendship"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "重要",
+          "pinyin": "zhòngyào",
+          "meaning": "importance; important"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

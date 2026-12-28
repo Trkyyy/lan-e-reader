@@ -1,0 +1,2061 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "el-cadejo-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "简体中文",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1（目标级别，尚未验证）",
+  "title": "神秘的黑狗和白狗",
+  "englishTitle": "El Cadejo: The Mysterious Black and White Dogs",
+  "description": "一个来自中美洲的古老故事。夜晚，有两只神秘的狗。一只白狗保护人们，一只黑狗带来危险。",
+  "endMessage": "故事结束。谢谢你读这个故事！",
+  "endTranslation": "The story ends. Thank you for reading this story!",
+  "provenance": {
+    "source": "Based on the traditional Central American folklore of El Cadejo. This is a beginner-friendly retelling using a coherent traditional version.",
+    "review": "Unreviewed draft. Chinese language, pinyin, translations, annotations, and A1 level have not been professionally reviewed or validated."
+  },
+  "characters": {
+    "神": [
+      "shén",
+      "god; spirit"
+    ],
+    "秘": [
+      "mì",
+      "secret"
+    ],
+    "的": [
+      "de",
+      "possessive particle"
+    ],
+    "黑": [
+      "hēi",
+      "black"
+    ],
+    "狗": [
+      "gǒu",
+      "dog"
+    ],
+    "和": [
+      "hé",
+      "and"
+    ],
+    "白": [
+      "bái",
+      "white"
+    ],
+    "中": [
+      "zhōng",
+      "middle; China"
+    ],
+    "美": [
+      "měi",
+      "beautiful"
+    ],
+    "洲": [
+      "zhōu",
+      "continent"
+    ],
+    "有": [
+      "yǒu",
+      "there is"
+    ],
+    "一": [
+      "yī",
+      "one"
+    ],
+    "个": [
+      "gè",
+      "general measure word"
+    ],
+    "很": [
+      "hěn",
+      "very"
+    ],
+    "古": [
+      "gǔ",
+      "ancient"
+    ],
+    "老": [
+      "lǎo",
+      "old"
+    ],
+    "故": [
+      "gù",
+      "old; former"
+    ],
+    "事": [
+      "shì",
+      "matter; story"
+    ],
+    "在": [
+      "zài",
+      "at"
+    ],
+    "久": [
+      "jiǔ",
+      "long time"
+    ],
+    "以": [
+      "yǐ",
+      "with; by"
+    ],
+    "前": [
+      "qián",
+      "forward"
+    ],
+    "地": [
+      "dì",
+      "land"
+    ],
+    "方": [
+      "fāng",
+      "place; direction"
+    ],
+    "人": [
+      "rén",
+      "person"
+    ],
+    "们": [
+      "men",
+      "plural suffix"
+    ],
+    "说": [
+      "shuō",
+      "story"
+    ],
+    "晚": [
+      "wǎn",
+      "night"
+    ],
+    "上": [
+      "shàng",
+      "at"
+    ],
+    "会": [
+      "huì",
+      "will"
+    ],
+    "看": [
+      "kàn",
+      "see"
+    ],
+    "到": [
+      "dào",
+      "see"
+    ],
+    "两": [
+      "liǎng",
+      "two"
+    ],
+    "只": [
+      "zhī",
+      "measure word for animals"
+    ],
+    "它": [
+      "tā",
+      "it"
+    ],
+    "不": [
+      "bù",
+      "not"
+    ],
+    "是": [
+      "shì",
+      "to be"
+    ],
+    "普": [
+      "pǔ",
+      "ordinary; common"
+    ],
+    "通": [
+      "tōng",
+      "ordinary; common"
+    ],
+    "动": [
+      "dòng",
+      "move"
+    ],
+    "物": [
+      "wù",
+      "thing; animal"
+    ],
+    "保": [
+      "bǎo",
+      "protect"
+    ],
+    "护": [
+      "hù",
+      "protect"
+    ],
+    "好": [
+      "hǎo",
+      "good"
+    ],
+    "另": [
+      "lìng",
+      "other"
+    ],
+    "外": [
+      "wài",
+      "outside; other"
+    ],
+    "带": [
+      "dài",
+      "bring"
+    ],
+    "来": [
+      "lái",
+      "come"
+    ],
+    "危": [
+      "wēi",
+      "danger"
+    ],
+    "险": [
+      "xiǎn",
+      "danger"
+    ],
+    "第": [
+      "dì",
+      "ordinal prefix"
+    ],
+    "天": [
+      "tiān",
+      "day"
+    ],
+    "了": [
+      "le",
+      "completed action particle"
+    ],
+    "年": [
+      "nián",
+      "year"
+    ],
+    "轻": [
+      "qīng",
+      "young; light"
+    ],
+    "男": [
+      "nán",
+      "male"
+    ],
+    "孩": [
+      "hái",
+      "child"
+    ],
+    "叫": [
+      "jiào",
+      "to be called"
+    ],
+    "胡": [
+      "hú",
+      "part of a name"
+    ],
+    "安": [
+      "ān",
+      "part of a name"
+    ],
+    "他": [
+      "tā",
+      "he"
+    ],
+    "要": [
+      "yào",
+      "should"
+    ],
+    "回": [
+      "huí",
+      "return"
+    ],
+    "家": [
+      "jiā",
+      "family"
+    ],
+    "路": [
+      "lù",
+      "road"
+    ],
+    "长": [
+      "cháng",
+      "long"
+    ],
+    "也": [
+      "yě",
+      "also"
+    ],
+    "风": [
+      "fēng",
+      "wind"
+    ],
+    "大": [
+      "dà",
+      "big"
+    ],
+    "点": [
+      "diǎn",
+      "a little"
+    ],
+    "害": [
+      "hài",
+      "harm"
+    ],
+    "怕": [
+      "pà",
+      "fear"
+    ],
+    "突": [
+      "tū",
+      "suddenly"
+    ],
+    "然": [
+      "rán",
+      "then"
+    ],
+    "见": [
+      "jiàn",
+      "see"
+    ],
+    "色": [
+      "sè",
+      "colour"
+    ],
+    "走": [
+      "zǒu",
+      "walk"
+    ],
+    "过": [
+      "guò",
+      "past"
+    ],
+    "没": [
+      "méi",
+      "not"
+    ],
+    "声": [
+      "shēng",
+      "sound"
+    ],
+    "音": [
+      "yīn",
+      "sound"
+    ],
+    "静": [
+      "jìng",
+      "quiet"
+    ],
+    "知": [
+      "zhī",
+      "know"
+    ],
+    "道": [
+      "dào",
+      "know"
+    ],
+    "做": [
+      "zuò",
+      "do"
+    ],
+    "什": [
+      "shén",
+      "what"
+    ],
+    "么": [
+      "me",
+      "what"
+    ],
+    "但": [
+      "dàn",
+      "but"
+    ],
+    "伤": [
+      "shāng",
+      "hurt"
+    ],
+    "二": [
+      "èr",
+      "two"
+    ],
+    "章": [
+      "zhāng",
+      "chapter"
+    ],
+    "出": [
+      "chū",
+      "out"
+    ],
+    "现": [
+      "xiàn",
+      "appear"
+    ],
+    "直": [
+      "zhí",
+      "straight; continuously"
+    ],
+    "跟": [
+      "gēn",
+      "follow"
+    ],
+    "着": [
+      "zhe",
+      "ongoing action particle"
+    ],
+    "觉": [
+      "jué",
+      "feel"
+    ],
+    "得": [
+      "de",
+      "complement particle"
+    ],
+    "全": [
+      "quán",
+      "whole; safe"
+    ],
+    "这": [
+      "zhè",
+      "this"
+    ],
+    "时": [
+      "shí",
+      "time"
+    ],
+    "远": [
+      "yuǎn",
+      "far"
+    ],
+    "处": [
+      "chù",
+      "place"
+    ],
+    "阵": [
+      "zhèn",
+      "measure word for bursts"
+    ],
+    "奇": [
+      "qí",
+      "strange"
+    ],
+    "怪": [
+      "guài",
+      "strange"
+    ],
+    "头": [
+      "tóu",
+      "head"
+    ],
+    "站": [
+      "zhàn",
+      "stand"
+    ],
+    "眼": [
+      "yǎn",
+      "eye"
+    ],
+    "睛": [
+      "jīng",
+      "eye"
+    ],
+    "亮": [
+      "liàng",
+      "bright"
+    ],
+    "想": [
+      "xiǎng",
+      "want"
+    ],
+    "让": [
+      "ràng",
+      "let"
+    ],
+    "面": [
+      "miàn",
+      "front"
+    ],
+    "更": [
+      "gèng",
+      "more"
+    ],
+    "近": [
+      "jìn",
+      "near"
+    ],
+    "身": [
+      "shēn",
+      "body"
+    ],
+    "边": [
+      "biān",
+      "side"
+    ],
+    "敢": [
+      "gǎn",
+      "dare"
+    ],
+    "再": [
+      "zài",
+      "again"
+    ],
+    "向": [
+      "xiàng",
+      "toward"
+    ],
+    "转": [
+      "zhuǎn",
+      "turn"
+    ],
+    "离": [
+      "lí",
+      "leave"
+    ],
+    "开": [
+      "kāi",
+      "away"
+    ],
+    "三": [
+      "sān",
+      "three"
+    ],
+    "小": [
+      "xiǎo",
+      "small"
+    ],
+    "桥": [
+      "qiáo",
+      "bridge"
+    ],
+    "树": [
+      "shù",
+      "tree"
+    ],
+    "最": [
+      "zuì",
+      "most"
+    ],
+    "后": [
+      "hòu",
+      "after"
+    ],
+    "自": [
+      "zì",
+      "self"
+    ],
+    "己": [
+      "jǐ",
+      "self"
+    ],
+    "高": [
+      "gāo",
+      "happy"
+    ],
+    "兴": [
+      "xìng",
+      "happy"
+    ],
+    "四": [
+      "sì",
+      "four"
+    ],
+    "传": [
+      "chuán",
+      "pass on"
+    ],
+    "告": [
+      "gào",
+      "tell"
+    ],
+    "诉": [
+      "sù",
+      "tell"
+    ],
+    "给": [
+      "gěi",
+      "give; bring"
+    ],
+    "坏": [
+      "huài",
+      "bad"
+    ],
+    "从": [
+      "cóng",
+      "from"
+    ],
+    "那": [
+      "nà",
+      "that"
+    ],
+    "起": [
+      "qǐ",
+      "begin"
+    ],
+    "心": [
+      "xīn",
+      "heart; careful"
+    ],
+    "夜": [
+      "yè",
+      "night; nighttime"
+    ],
+    "失": [
+      "shī",
+      "to lose; be absent"
+    ],
+    "总": [
+      "zǒng",
+      "always; in general"
+    ],
+    "消": [
+      "xiāo",
+      "to disappear; vanish"
+    ],
+    "记": [
+      "jì",
+      "to remember"
+    ],
+    "里": [
+      "li",
+      "inside; within"
+    ]
+  },
+  "lines": [
+    {
+      "id": "ec01-h1",
+      "type": "heading",
+      "translation": "Chapter 1: An Old Story",
+      "words": [
+        {
+          "text": "第一章",
+          "pinyin": "dì yī zhāng",
+          "meaning": "Chapter One"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s1",
+      "translation": "There is an old story from Central America.",
+      "words": [
+        {
+          "text": "中美洲",
+          "pinyin": "Zhōng Měi Zhōu",
+          "meaning": "Central America"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there is"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "古老",
+          "pinyin": "gǔlǎo",
+          "meaning": "ancient"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s2",
+      "translation": "A long time ago, people told this story.",
+      "words": [
+        {
+          "text": "很久以前",
+          "pinyin": "hěn jiǔ yǐqián",
+          "meaning": "a long time ago"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "tell; say"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhège",
+          "meaning": "this"
+        },
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s3",
+      "translation": "They said that two dogs came out at night.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "say"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "at night"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "would"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàndào",
+          "meaning": "see"
+        },
+        {
+          "text": "两只",
+          "pinyin": "liǎng zhī",
+          "meaning": "two animals"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dogs"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s4",
+      "translation": "They were not ordinary dogs.",
+      "words": [
+        {
+          "text": "它们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "不是",
+          "pinyin": "bú shì",
+          "meaning": "were not"
+        },
+        {
+          "text": "普通",
+          "pinyin": "pǔtōng",
+          "meaning": "ordinary"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dogs"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s5",
+      "translation": "One dog was white and protected good people.",
+      "words": [
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "one animal"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "白色",
+          "pinyin": "báisè",
+          "meaning": "white"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "保护",
+          "pinyin": "bǎohù",
+          "meaning": "protect"
+        },
+        {
+          "text": "好人",
+          "pinyin": "hǎorén",
+          "meaning": "good people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec01-s6",
+      "translation": "The other dog was black and brought danger.",
+      "words": [
+        {
+          "text": "另一只",
+          "pinyin": "lìng yì zhī",
+          "meaning": "the other animal"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "黑色",
+          "pinyin": "hēisè",
+          "meaning": "black"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "带来",
+          "pinyin": "dàilái",
+          "meaning": "bring"
+        },
+        {
+          "text": "危险",
+          "pinyin": "wēixiǎn",
+          "meaning": "danger"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-h1",
+      "type": "heading",
+      "translation": "Chapter 2: The Black Dog Appears",
+      "words": [
+        {
+          "text": "第二章",
+          "pinyin": "dì èr zhāng",
+          "meaning": "Chapter Two"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s1",
+      "translation": "One evening, a young boy named Juan wanted to go home.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "男孩",
+          "pinyin": "nánhái",
+          "meaning": "boy"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "wanted to"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huí jiā",
+          "meaning": "go home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s2",
+      "translation": "The road was long, and the sky was very dark.",
+      "words": [
+        {
+          "text": "路",
+          "pinyin": "lù",
+          "meaning": "road"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "长",
+          "pinyin": "cháng",
+          "meaning": "long"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "天",
+          "pinyin": "tiān",
+          "meaning": "sky"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "黑",
+          "pinyin": "hēi",
+          "meaning": "dark"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s3",
+      "translation": "The wind was strong, and he was a little afraid.",
+      "words": [
+        {
+          "text": "风",
+          "pinyin": "fēng",
+          "meaning": "wind"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": "strong"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "有点",
+          "pinyin": "yǒudiǎn",
+          "meaning": "a little"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s4",
+      "translation": "Suddenly, he saw a white dog.",
+      "words": [
+        {
+          "text": "突然",
+          "pinyin": "tūrán",
+          "meaning": "suddenly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "one animal"
+        },
+        {
+          "text": "白色",
+          "pinyin": "báisè",
+          "meaning": "white"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s5",
+      "translation": "The dog walked beside him without making a sound.",
+      "words": [
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "meaning": "walked"
+        },
+        {
+          "text": "过来",
+          "pinyin": "guòlái",
+          "meaning": "came over"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "without"
+        },
+        {
+          "text": "声音",
+          "pinyin": "shēngyīn",
+          "meaning": "sound"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s6",
+      "translation": "Juan did not know what the dog wanted to do.",
+      "words": [
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "不知道",
+          "pinyin": "bù zhīdào",
+          "meaning": "did not know"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "wanted"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "meaning": "do"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shénme",
+          "meaning": "what"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s7",
+      "translation": "But the white dog did not hurt him.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "hurt"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec02-s8",
+      "translation": "The dog stayed close to him.",
+      "words": [
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yìzhí",
+          "meaning": "all the time"
+        },
+        {
+          "text": "跟着",
+          "pinyin": "gēnzhe",
+          "meaning": "followed"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-h1",
+      "type": "heading",
+      "translation": "Chapter 3: A Dangerous Night",
+      "words": [
+        {
+          "text": "第三章",
+          "pinyin": "dì sān zhāng",
+          "meaning": "Chapter Three"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s1",
+      "translation": "Juan felt safe with the white dog.",
+      "words": [
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "felt"
+        },
+        {
+          "text": "安全",
+          "pinyin": "ānquán",
+          "meaning": "safe"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s2",
+      "translation": "Then, a strange sound came from far away.",
+      "words": [
+        {
+          "text": "这时",
+          "pinyin": "zhè shí",
+          "meaning": "then"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "远处",
+          "pinyin": "yuǎnchù",
+          "meaning": "far away"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "came"
+        },
+        {
+          "text": "了一阵",
+          "pinyin": "le yí zhèn",
+          "meaning": "a burst of"
+        },
+        {
+          "text": "奇怪",
+          "pinyin": "qíguài",
+          "meaning": "strange"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "声音",
+          "pinyin": "shēngyīn",
+          "meaning": "sound"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s3",
+      "translation": "Juan turned around and looked.",
+      "words": [
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "回头",
+          "pinyin": "huítóu",
+          "meaning": "turn around"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "meaning": "look"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s4",
+      "translation": "A big black dog stood on the road.",
+      "words": [
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "one animal"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": "big"
+        },
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "meaning": "stood"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "on"
+        },
+        {
+          "text": "路上",
+          "pinyin": "lùshang",
+          "meaning": "on the road"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s5",
+      "translation": "Its eyes were bright.",
+      "words": [
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "its"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "眼睛",
+          "pinyin": "yǎnjing",
+          "meaning": "eyes"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "亮",
+          "pinyin": "liàng",
+          "meaning": "bright"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s6",
+      "translation": "Juan was very afraid of it.",
+      "words": [
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s7",
+      "translation": "The black dog wanted to hurt him.",
+      "words": [
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "hurt"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s8",
+      "translation": "The white dog stood in front of Juan.",
+      "words": [
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒu dào",
+          "meaning": "went to"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "前面",
+          "pinyin": "qiánmiàn",
+          "meaning": "in front"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s9",
+      "translation": "The black dog came closer.",
+      "words": [
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "走得",
+          "pinyin": "zǒu de",
+          "meaning": "walked"
+        },
+        {
+          "text": "更近",
+          "pinyin": "gèng jìn",
+          "meaning": "closer"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s10",
+      "translation": "But the white dog stood beside Juan.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "站",
+          "pinyin": "zhàn",
+          "meaning": "stood"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "身边",
+          "pinyin": "shēnbiān",
+          "meaning": "beside"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s11",
+      "translation": "The black dog did not dare to come closer.",
+      "words": [
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "不敢",
+          "pinyin": "bù gǎn",
+          "meaning": "did not dare"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "meaning": "any more"
+        },
+        {
+          "text": "向前",
+          "pinyin": "xiàng qián",
+          "meaning": "forward"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "meaning": "walk"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec03-s12",
+      "translation": "At last, it turned and went away.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "at last"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "转身",
+          "pinyin": "zhuǎnshēn",
+          "meaning": "turn around"
+        },
+        {
+          "text": "离开",
+          "pinyin": " líkāi",
+          "meaning": "leave"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-h1",
+      "type": "heading",
+      "translation": "Chapter 4: Home at Last",
+      "words": [
+        {
+          "text": "第四章",
+          "pinyin": "dì sì zhāng",
+          "meaning": "Chapter Four"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s1",
+      "translation": "The black dog went away.",
+      "words": [
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "走了",
+          "pinyin": "zǒu le",
+          "meaning": "went away"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s2",
+      "translation": "The white dog led Juan along the road.",
+      "words": [
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "带着",
+          "pinyin": "dàizhe",
+          "meaning": "led"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "meaning": "walk"
+        },
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "meaning": "past"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed action particle"
+        },
+        {
+          "text": "小桥",
+          "pinyin": "xiǎo qiáo",
+          "meaning": "small bridge"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "大树",
+          "pinyin": "dà shù",
+          "meaning": "big tree"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s3",
+      "translation": "At last, he saw his home.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "at last"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàndào",
+          "meaning": "saw"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "his own"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s4",
+      "translation": "He was very happy.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning": "happy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s5",
+      "translation": "The white dog looked at him one last time.",
+      "words": [
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "one last time"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "meaning": "looked"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed action particle"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "一眼",
+          "pinyin": "yì yǎn",
+          "meaning": "one look"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s6",
+      "translation": "Then the dog disappeared into the night.",
+      "words": [
+        {
+          "text": "然后",
+          "pinyin": "ránhòu",
+          "meaning": "then"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "狗",
+          "pinyin": "gǒu",
+          "meaning": "dog"
+        },
+        {
+          "text": "消失",
+          "pinyin": "xiāoshī",
+          "meaning": "disappeared"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "in"
+        },
+        {
+          "text": "夜里",
+          "pinyin": "yèli",
+          "meaning": "the night"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s7",
+      "translation": "The next day, Juan told his family about the dogs.",
+      "words": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "meaning": "the next day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "告诉",
+          "pinyin": "gàosu",
+          "meaning": "told"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed action particle"
+        },
+        {
+          "text": "家人",
+          "pinyin": "jiārén",
+          "meaning": "family"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhège",
+          "meaning": "this"
+        },
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s8",
+      "translation": "He said that the white dog protected good people.",
+      "words": [
+        {
+          "text": "他说",
+          "pinyin": "tā shuō",
+          "meaning": "he said"
+        },
+        {
+          "text": "白狗",
+          "pinyin": "bái gǒu",
+          "meaning": "white dog"
+        },
+        {
+          "text": "保护",
+          "pinyin": "bǎohù",
+          "meaning": "protects"
+        },
+        {
+          "text": "好人",
+          "pinyin": "hǎorén",
+          "meaning": "good people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s9",
+      "translation": "He also said that the black dog brought danger.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "黑狗",
+          "pinyin": "hēi gǒu",
+          "meaning": "black dog"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "would"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "bring to"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "people"
+        },
+        {
+          "text": "带来",
+          "pinyin": "dàilái",
+          "meaning": "bring"
+        },
+        {
+          "text": "危险",
+          "pinyin": "wēixiǎn",
+          "meaning": "danger"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s10",
+      "translation": "From that day on, Juan was not afraid of the night.",
+      "words": [
+        {
+          "text": "从那天起",
+          "pinyin": "cóng nà tiān qǐ",
+          "meaning": "from that day on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "胡安",
+          "pinyin": "Hú'ān",
+          "meaning": "Juan"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "at night"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "meaning": "not"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change of state"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s11",
+      "translation": "But he always remembered to be careful.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "总是",
+          "pinyin": "zǒngshì",
+          "meaning": "always"
+        },
+        {
+          "text": "记得",
+          "pinyin": "jìde",
+          "meaning": "remembered"
+        },
+        {
+          "text": "小心",
+          "pinyin": "xiǎoxīn",
+          "meaning": "be careful"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

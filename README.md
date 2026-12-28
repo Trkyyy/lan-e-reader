@@ -20,10 +20,10 @@ the reader and library checks.
 
 ## Deploy
 
-The GitHub Actions workflow validates the catalog and all book files, runs the
-tests, and deploys the static files to GitHub Pages on pushes to `main`. In
-**Settings → Pages**, select **GitHub Actions** as the source. Asset and book
-URLs are relative, so the site also works under `/lan-e-reader/`.
+GitHub Pages can publish the repository's static files from a branch root.
+Select the publishing branch in **Settings → Pages** and run `npm run validate`
+and `npm test` before publishing updates. Asset and book URLs are relative, so
+the site also works under `/lan-e-reader/`.
 
 ## Content and storage
 
@@ -34,10 +34,15 @@ JSON and validation errors are shown in the reader.
 
 Each book stores its language, title, source and linguistic review
 status alongside lines with stable IDs, translations and word annotations.
-The Mandarin book also contains contextual pinyin and character explanations.
-Irish words have explicit spacing and no pronunciation guide. Both stories and
-their annotations were created for Little Lantern, and neither has had
-independent linguistic review. No external dictionary data is included.
+Reader lines represent one sentence each; chapter titles are marked as
+headings. The first sentence from each source passage keeps that passage's
+stable ID so saved reading positions continue to resolve.
+The Mandarin books also contain contextual pinyin and character explanations.
+Irish words have explicit spacing and no pronunciation guide. The Dracula and
+El Cadejo Chinese texts were supplied by the user. Their English translations,
+word segmentation, word meanings, pinyin
+and character notes are labeled unreviewed drafts; requested A1 levels are not
+validated. No external dictionary data is included.
 
 To publish a revision, add a new versioned book file and update its catalog
 entry. Preserve existing book and line IDs so saved positions continue to work;

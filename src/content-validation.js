@@ -42,6 +42,10 @@ export function validateBook(book, entry) {
   for (const field of ['description', 'endMessage', 'endTranslation']) {
     requireValue(text(book[field]), `Book ${field} must be nonempty text`);
   }
+  if (book.reviewStatus !== undefined) {
+    requireValue(['reviewed', 'unreviewed-draft'].includes(book.reviewStatus), 'Book reviewStatus must be reviewed or unreviewed-draft');
+  }
+  if (book.levelLabel !== undefined) requireValue(text(book.levelLabel), 'Book levelLabel must be nonempty text');
   requireValue(typeof book.hasPinyin === 'boolean', 'Book hasPinyin must be a boolean');
   requireValue(isObject(book.provenance), 'Book provenance must be an object');
   for (const field of ['source', 'review']) {
@@ -62,6 +66,8 @@ export function validateBook(book, entry) {
     const label = `lines[${index}]`;
     requireValue(isObject(line), `${label} must be an object`);
     requireValue(typeof line.id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(line.id), `${label} has an invalid id`);
+    requireValue(line.type === undefined || line.type === 'heading', `${label} has an invalid type`);
+    requireValue(line.sourcePassageId === undefined || (typeof line.sourcePassageId === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(line.sourcePassageId)), `${label} has an invalid source passage id`);
     requireValue(!ids.has(line.id), `Duplicate line id: ${line.id}`);
     ids.add(line.id);
     requireValue(text(line.translation), `${label} requires a translation`);

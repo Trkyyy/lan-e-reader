@@ -6,7 +6,7 @@ import { loadBook, loadCatalog } from '../src/library.js';
 
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
-const entry = catalog.books[0];
+const entry = catalog.books.find(book => book.id === 'dracula-zh-hans-a1');
 const book = JSON.parse(readFileSync(new URL(entry.file, catalogUrl), 'utf8'));
 
 test('all catalog entries and current books validate', () => {
@@ -15,6 +15,52 @@ test('all catalog entries and current books validate', () => {
     const content = JSON.parse(readFileSync(new URL(item.file, catalogUrl), 'utf8'));
     assert.doesNotThrow(() => validateBook(content, item));
   }
+});
+
+test('active catalog contains the retained stories', () => {
+  assert.deepEqual(catalog.books.map(item => item.id), [
+    'dracula-zh-hans-a1',
+    'el-cadejo-zh-hans'
+  ]);
+});
+
+test('Irish remains a supported catalog and book language', () => {
+  const irishEntry = {
+    id: 'irish-fixture',
+    version: '1.0.0',
+    file: 'books/irish-fixture/v1.0.0.json',
+    language: 'ga',
+    languageLabel: 'Irish',
+    title: 'Tástáil',
+    englishTitle: 'Test story'
+  };
+  const irishBook = {
+    schemaVersion: 1,
+    version: irishEntry.version,
+    id: irishEntry.id,
+    language: irishEntry.language,
+    languageLabel: irishEntry.languageLabel,
+    hasPinyin: false,
+    title: irishEntry.title,
+    englishTitle: irishEntry.englishTitle,
+    description: 'An Irish validation fixture.',
+    endMessage: 'Críoch.',
+    endTranslation: 'The end.',
+    provenance: { source: 'Test fixture.', review: 'No linguistic review is claimed.' },
+    lines: [{
+      id: 'garden',
+      translation: 'A dog is in the garden.',
+      words: [
+        { text: 'Tá', meaning: 'there is' },
+        { text: 'madra', prefix: ' ', meaning: 'dog' },
+        { text: 'sa', prefix: ' ', meaning: 'in the' },
+        { text: 'ghairdín', prefix: ' ', meaning: 'garden' },
+        { text: '.' }
+      ]
+    }]
+  };
+  assert.doesNotThrow(() => validateCatalog({ schemaVersion: 1, books: [...catalog.books, irishEntry] }));
+  assert.doesNotThrow(() => validateBook(irishBook, irishEntry));
 });
 
 test('catalog rejects duplicate IDs and paths outside the versioned library', () => {
@@ -28,7 +74,8 @@ test('book validation rejects missing annotations, provenance, references and mi
   invalid.lines[0].words[0].pinyin = '';
   assert.throws(() => validateBook(invalid, entry), /contextual pinyin/);
   invalid.lines[0].words[0].pinyin = book.lines[0].words[0].pinyin;
-  delete invalid.characters['猫'];
+  const firstCharacter = [...invalid.lines.flatMap(line => line.words).find(word => word.meaning).text][0];
+  delete invalid.characters[firstCharacter];
   assert.throws(() => validateBook(invalid, entry), /missing character details/);
   invalid.characters = structuredClone(book.characters);
   invalid.provenance.source = '';
@@ -37,9 +84,10 @@ test('book validation rejects missing annotations, provenance, references and mi
   invalid.provenance.review = '';
   assert.throws(() => validateBook(invalid, entry), /provenance.review/);
   invalid.provenance.review = book.provenance.review;
-  invalid.lines.find(line => line.id === 'cannot').sentenceLineIds = ['cannot', 'missing'];
+  const sentenceLine = invalid.lines.find(line => line.type !== 'heading');
+  sentenceLine.sentenceLineIds = [sentenceLine.id, 'missing'];
   assert.throws(() => validateBook(invalid, entry), /missing or unordered/);
-  invalid.lines.find(line => line.id === 'cannot').sentenceLineIds = ['cannot', 'listen'];
+  sentenceLine.sentenceLineIds = undefined;
   invalid.version = '2.0.0';
   assert.throws(() => validateBook(invalid, entry), /version does not match/);
 });
@@ -52,10 +100,11 @@ test('library requests the catalog and only the selected book under a subpath', 
     return { ok: true, json: async () => requests.length === 1 ? catalog : book };
   };
   const loaded = await loadCatalog(root, fetcher);
-  await loadBook(root, loaded.books[0], fetcher);
+  const selected = loaded.books.find(item => item.id === entry.id);
+  await loadBook(root, selected, fetcher);
   assert.deepEqual(requests, [
     root.href,
-    'https://example.test/lan-e-reader/content/books/little-cat-and-sun/v1.0.0.json'
+    new URL(selected.file, root).href
   ]);
 });
 

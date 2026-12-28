@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "books": [
     {
-      "id": "little-cat-and-sun",
+      "id": "dracula-zh-hans-a1",
       "version": "1.0.0",
-      "file": "books/little-cat-and-sun/v1.0.0.json",
+      "file": "books/dracula-zh-hans-a1/v1.0.0.json",
       "language": "zh-Hans",
-      "languageLabel": "Mandarin Chinese",
-      "title": "小猫和太阳",
-      "englishTitle": "The little cat and the sun"
+      "languageLabel": "Simplified Mandarin Chinese",
+      "title": "德古拉",
+      "englishTitle": "Dracula"
     },
     {
-      "id": "niamh-and-the-cat",
+      "id": "el-cadejo-zh-hans",
       "version": "1.0.0",
-      "file": "books/niamh-and-the-cat/v1.0.0.json",
-      "language": "ga",
-      "languageLabel": "Irish",
-      "title": "Niamh agus an cat",
-      "englishTitle": "Niamh and the cat"
+      "file": "books/el-cadejo-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "简体中文",
+      "title": "神秘的黑狗和白狗",
+      "englishTitle": "El Cadejo: The Mysterious Black and White Dogs"
     }
   ]
 }
