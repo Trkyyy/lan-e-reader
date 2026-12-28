@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { validateBook, validateCatalog } from '../src/content-validation.js';
 import { loadBook, loadCatalog } from '../src/library.js';
+import { sentenceText } from '../src/core.js';
 
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
@@ -22,6 +23,32 @@ test('active catalog contains the retained stories', () => {
     'dracula-zh-hans-a1',
     'el-cadejo-zh-hans'
   ]);
+});
+
+test('both books end with their original ending sentences as aligned story lines', () => {
+  const expected = {
+    'dracula-zh-hans-a1': [
+      ['line-050', 6, '黑暗终于离开了这个世界。', 'At last, darkness left the world.'],
+      ['line-051', 6, '朋友们回到了平静的生活中。', 'The friends returned to their peaceful lives.']
+    ],
+    'el-cadejo-zh-hans': [
+      ['ec04-s12', 4, '故事结束。', 'The story ends.'],
+      ['ec04-s13', 4, '谢谢你读这个故事！', 'Thank you for reading this story!']
+    ]
+  };
+  for (const item of catalog.books) {
+    const content = JSON.parse(readFileSync(new URL(item.file, catalogUrl), 'utf8'));
+    assert.equal(content.endMessage, '');
+    assert.equal(content.endTranslation, '');
+    const endings = expected[item.id];
+    assert.deepEqual(content.lines.slice(-2).map(line => [
+      line.id, line.chapter, sentenceText(line.words), line.translation
+    ]), endings);
+    for (const [, , source] of endings) {
+      assert.equal(content.lines.filter(line => sentenceText(line.words) === source).length, 1);
+    }
+    assert.doesNotThrow(() => validateBook(content, item));
+  }
 });
 
 test('Irish remains a supported catalog and book language', () => {
@@ -92,19 +119,29 @@ test('book validation rejects missing annotations, provenance, references and mi
   assert.throws(() => validateBook(invalid, entry), /version does not match/);
 });
 
+test('ending fields accept empty text but reject non-string values', () => {
+  const invalid = structuredClone(book);
+  assert.doesNotThrow(() => validateBook(invalid, entry));
+  invalid.endMessage = null;
+  assert.throws(() => validateBook(invalid, entry), /endMessage must be text/);
+  invalid.endMessage = '';
+  invalid.endTranslation = 42;
+  assert.throws(() => validateBook(invalid, entry), /endTranslation must be text/);
+});
+
 test('library requests the catalog and only the selected book under a subpath', async () => {
   const root = new URL('https://example.test/lan-e-reader/content/catalog.v1.json');
   const requests = [];
-  const fetcher = async url => {
-    requests.push(String(url));
+  const fetcher = async (url, options) => {
+    requests.push({ url: String(url), cache: options.cache });
     return { ok: true, json: async () => requests.length === 1 ? catalog : book };
   };
   const loaded = await loadCatalog(root, fetcher);
   const selected = loaded.books.find(item => item.id === entry.id);
   await loadBook(root, selected, fetcher);
   assert.deepEqual(requests, [
-    root.href,
-    new URL(selected.file, root).href
+    { url: root.href, cache: 'no-cache' },
+    { url: new URL(selected.file, root).href, cache: 'no-cache' }
   ]);
 });
 

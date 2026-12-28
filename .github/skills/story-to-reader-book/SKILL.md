@@ -26,6 +26,7 @@ Use this skill when creating or importing a story for this repository's reader. 
 - Put exactly one complete source-language sentence on each reader line. Keep each sentence intact, in source order, with its punctuation and dialogue marks. Do not split sentences to meet a character limit or combine adjacent sentences.
 - Give each source sentence line exactly one matching English sentence in `translation`. Keep translation sentence count and order aligned one-to-one; do not attach a paragraph translation to every line.
 - Keep chapter titles or other non-sentence text separate and mark it with `type: "heading"`. Do not use headings to evade sentence alignment.
+- Put any ending sentences in the final story lines with aligned translations and annotations. Leave `endMessage` and `endTranslation` as empty strings; the reader does not display a separate ending message.
 - Tokenize each source line into reader words and punctuation. Preserve the exact source line when `(prefix || "") + text` is concatenated across its tokens. `prefix`, when present, may contain spaces only. Punctuation tokens have no meaning or pronunciation annotation.
 - Give each line a stable lowercase hyphenated `id`. When splitting an existing passage, preserve its original line ID for the first sentence when possible; use `sourcePassageId` to group related sentence lines.
 

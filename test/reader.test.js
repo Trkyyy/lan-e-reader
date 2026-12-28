@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { booksForLanguage, LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY } from '../src/core.js';
+import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, STORAGE_KEY, wordGroups } from '../src/core.js';
 
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const catalog = JSON.parse(readFileSync(catalogUrl, 'utf8'));
@@ -52,6 +52,63 @@ test('story choices are restricted to the selected language, including an empty 
   assert.deepEqual(booksForLanguage(catalog.books, 'ga'), []);
 });
 
+test('continue reading requires a saved position in the selected language', () => {
+  const books = [...catalog.books, irish];
+  const device = storage();
+  assert.equal(readContinueStory(device, books), null);
+  assert.equal(saveState(device, story.id, story.lines[8].id, false), true);
+  assert.equal(readContinueStory(device, booksForLanguage(books, 'zh-Hans')).id, story.id);
+  assert.equal(readContinueStory(device, booksForLanguage(books, 'ga')), null);
+  assert.equal(readState(device, story).lineId, story.lines[8].id);
+  assert.equal(saveState(device, irish.id, 'garden', false), true);
+  assert.equal(readContinueStory(device, booksForLanguage(books, 'ga')).id, irish.id);
+  assert.equal(readContinueStory(device, booksForLanguage(books, 'zh-Hans')).id, story.id);
+});
+
+test('continue reading migrates legacy state and ignores missing or removed positions', () => {
+  const legacy = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: story.lines[4].id }) });
+  assert.equal(readContinueStory(legacy, catalog.books).id, story.id);
+  const missing = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id }) });
+  assert.equal(readContinueStory(missing, catalog.books), null);
+  const removed = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: 'removed', lineId: 'line-1' }) });
+  assert.equal(readContinueStory(removed, catalog.books), null);
+  assert.equal(readContinueStory({ getItem() { throw new Error('blocked'); } }, catalog.books), null);
+});
+
+test('continue reading remembers the most recently read story in each language', () => {
+  const secondStory = book('el-cadejo-zh-hans');
+  const device = storage();
+  saveState(device, story.id, story.lines[1].id, false);
+  saveState(device, secondStory.id, secondStory.lines[1].id, false);
+  saveState(device, story.id, story.lines[2].id, false);
+  saveState(device, irish.id, 'garden', false);
+  assert.equal(readContinueStory(device, catalog.books).id, story.id);
+  assert.equal(readState(device, story).lineId, story.lines[2].id);
+});
+
+test('book details can distinguish absent, legacy, and stale saved positions', () => {
+  const device = storage();
+  assert.equal(readSavedLine(device, story), null);
+  const legacy = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: story.lines[8].id }) });
+  assert.equal(readSavedLine(legacy, story), story.lines[8].id);
+  assert.equal(readSavedOffset(legacy, story, story.lines[8].id), 0);
+  const stale = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: story.id, lineId: 'old-line' }) });
+  assert.equal(readSavedLine(stale, story), null);
+  assert.equal(readSavedLine({ getItem() { throw new Error('blocked'); } }, story), null);
+});
+
+test('starting again saves the first line without changing another book position or preferences', () => {
+  const device = storage();
+  saveState(device, irish.id, 'garden', true, true);
+  saveState(device, story.id, story.lines[8].id, true, true);
+  assert.equal(saveState(device, story.id, story.lines[0].id, true, true), true);
+  assert.equal(readSavedLine(device, story), story.lines[0].id);
+  assert.equal(readSavedOffset(device, story, story.lines[0].id), 0);
+  assert.equal(readSavedLine(device, irish), 'garden');
+  assert.equal(readState(device, story).pinyin, true);
+  assert.equal(readState(device, story).readingSpaceCollapsed, true);
+});
+
 test('every story word has a meaning, contextual pinyin and character details', () => {
   assert.ok(story.lines.length > 1);
   assert.equal(new Set(story.lines.map(line => line.id)).size, story.lines.length);
@@ -74,17 +131,49 @@ test('every story word has a meaning, contextual pinyin and character details', 
   }
 });
 
-test('pagination covers the extended story once and restores the page of a saved line', () => {
-  const count = Math.ceil(story.lines.length / LINES_PER_PAGE);
-  assert.ok(count >= 3);
-  const pages = Array.from({ length: count }, (_, page) => linesOnPage(story, page));
-  assert.deepEqual(pages.flat(), story.lines);
-  assert.ok(pages.every(page => page.length > 0 && page.length <= LINES_PER_PAGE));
+test('saved positions find the correct page when a sentence spans pages', () => {
+  const line = story.lines[1];
+  const pages = [
+    [{ line: story.lines[0], start: 0, end: 1 }, { line, start: 0, end: 2 }],
+    [{ line, start: 2, end: 4 }],
+    [{ line: story.lines[2], start: 0, end: 1 }]
+  ];
   const device = storage();
-  const last = story.lines.at(-1);
-  saveState(device, story.id, last.id, true);
-  assert.equal(pageForLine(story, readState(device, story).lineId), count - 1);
-  assert.equal(pageForLine(story, 'missing'), 0);
+  saveState(device, story.id, line.id, true, false, 2);
+  assert.equal(pageForPosition(pages, readSavedLine(device, story), readSavedOffset(device, story, line.id)), 1);
+  assert.equal(pageForPosition(pages, line.id, 0), 0);
+  assert.equal(pageForPosition(pages, line.id, 99), 0);
+  assert.equal(pageForPosition(pages, 'missing'), 0);
+  assert.equal(readSavedOffset(device, story, 'missing'), 0);
+  saveState(device, story.id, line.id, true, false, -1);
+  assert.equal(readSavedOffset(device, story, line.id), 0);
+});
+
+test('viewport pagination keeps sentences together when they fit and preserves oversized sentences', () => {
+  const lines = [
+    { id: 'one', words: [{ text: '一', meaning: 'one' }, { text: '。' }] },
+    { id: 'two', words: [
+      { text: '很', meaning: 'very' }, { text: '长', meaning: 'long' },
+      { text: '的', meaning: 'of' }, { text: '句子', meaning: 'sentence' }, { text: '。' }
+    ] },
+    { id: 'three', words: [{ text: '完', meaning: 'end' }, { text: '。' }] }
+  ];
+  const fits = parts => parts.reduce((total, part) => total + part.end - part.start, 0) <= 3;
+  const pages = paginateLines(lines, fits);
+  assert.deepEqual(pages.map(page => page.map(part => [part.line.id, part.start, part.end])), [
+    [['one', 0, 1]], [['two', 0, 3]], [['two', 3, 4], ['three', 0, 1]]
+  ]);
+  const reconstructed = pages.flat().map(part =>
+    sentenceText(wordGroups(part.line.words).slice(part.start, part.end).flat())).join('');
+  assert.equal(reconstructed, lines.map(line => sentenceText(line.words)).join(''));
+  assert.equal(pageForPosition(pages, 'two', 3), 2);
+  assert.equal(paginateLines([lines[0]], () => false)[0][0].oversized, true);
+});
+
+test('compact word sheets count all horizontally paged detail columns', () => {
+  assert.equal(columnPageCount(318, 306, 12, 16), 1);
+  assert.equal(columnPageCount(640, 306, 12, 16), 2);
+  assert.equal(columnPageCount(962, 306, 12, 16), 3);
 });
 
 test('sentence pinyin uses contextual readings across split story lines', () => {
@@ -96,6 +185,26 @@ test('sentence pinyin uses contextual readings across split story lines', () => 
   assert.deepEqual(sentenceWords(alignmentStory, second), words);
   const pinyinLine = story.lines.find(line => line.id === 'line-003');
   assert.equal(sentenceReading(pinyinLine.words), 'yì tiān， tā zuò huǒchē qù yí ge hěn yuǎn de dìfang。');
+});
+
+test('closing punctuation stays grouped with its word without changing story text', () => {
+  const line = book('el-cadejo-zh-hans').lines.find(item => item.id === 'ec02-s1');
+  const groups = wordGroups(line.words);
+  assert.equal(sentenceText(groups.flat()), sentenceText(line.words));
+  assert.deepEqual(groups.at(-1).map(word => word.text), ['回家', '。']);
+  assert.deepEqual(groups[1].map(word => word.text), ['晚上', '，']);
+
+  const quoted = [
+    { text: '“' },
+    { text: '回家', meaning: 'go home' },
+    { text: '。' },
+    { text: '”' },
+    { text: '，', prefix: ' ' }
+  ];
+  assert.deepEqual(wordGroups(quoted).map(group => group.map(word => word.text)), [
+    ['“'], ['回家', '。', '”'], ['，']
+  ]);
+  assert.equal(sentenceText(wordGroups(quoted).flat()), sentenceText(quoted));
 });
 
 test('Irish support keeps diacritics and spacing without invented pronunciations', () => {
@@ -148,11 +257,4 @@ test('unavailable storage is reported and does not stop reading', () => {
   const device = { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('blocked'); } };
   assert.deepEqual(readState(device, story), { pinyin: false, readingSpaceCollapsed: false, lineId: story.lines[0].id, available: false });
   assert.equal(saveState(device, story.id, story.lines[0].id, false), false);
-});
-
-test('scroll position selects the last line above the reading point', () => {
-  assert.equal(lineAtPosition([100, 200, 300], 50), 0);
-  assert.equal(lineAtPosition([100, 200, 300], 250), 1);
-  assert.equal(lineAtPosition([100, 200, 300], 400), 2);
-  assert.equal(lineAtPosition([100, 200, 300], 200, true), 2);
 });

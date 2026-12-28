@@ -1,12 +1,14 @@
-import { booksForLanguage, LINES_PER_PAGE, lineAtPosition, linesOnPage, pageForLine, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords } from './core.js';
+import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js';
 import { loadBook, loadCatalog } from './library.js';
 
 const $ = selector => document.querySelector(selector);
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const storyElement = $('#story');
-const layout = $('.layout');
+const home = $('#home');
+const details = $('#details');
+const reader = $('#reader');
 const languageSelect = $('#target-language-select');
-const bookSelect = $('#book-select');
+const bookShelf = $('#book-shelf');
 const libraryStatus = $('#library-status');
 const libraryError = $('#library-error');
 const libraryRetry = $('#library-retry');
@@ -17,11 +19,12 @@ const lookup = $('#lookup');
 const lookupStatus = $('#lookup-status');
 const previousPage = $('#previous-page');
 const nextPage = $('#next-page');
+const lookupPageNav = $('#lookup-page-nav');
 const tabs = [...document.querySelectorAll('[role="tab"]')];
-const readingSpaceToggle = $('#reading-space-toggle');
-const readingSpaceToggleLabel = $('#reading-space-toggle-label');
-const readingSpaceToggleIcon = $('#reading-space-toggle-icon');
 let selectedWord = null;
+let lookupPage = 0;
+let lookupPageCount = 1;
+let lookupPageStride = 0;
 let readingSpaceCollapsed = false;
 let storage;
 try {
@@ -33,32 +36,22 @@ let catalog = null;
 let story = null;
 const cache = new Map();
 const positions = new Map();
-const selectedBooks = new Map();
+let shelfViewportTop = 0;
+let shelfScrollLeft = 0;
+let openedBookId = null;
+let readerAction = 'start-story';
 let currentLine = null;
+let currentOffset = 0;
 let currentPage = 0;
-let pageCount = 0;
-let lines = [];
-let scrollFrame = 0;
-let restorePending = false;
-let restoreToken = 0;
-let lookupScrollPending = false;
-let lookupScrollTimer;
+let pages = [];
+let resizeFrame = 0;
 let retryAction = null;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
-function updateReadingSpaceLayout() {
-  const collapsed = readingSpaceCollapsed && !window.matchMedia('(max-width: 760px)').matches;
-  layout.classList.toggle('intro-collapsed', collapsed);
-  readingSpaceToggle.setAttribute('aria-expanded', String(!collapsed));
-  readingSpaceToggle.setAttribute('aria-label', `${collapsed ? 'Show' : 'Hide'} your reading space`);
-  readingSpaceToggleLabel.textContent = collapsed ? 'Show' : 'Hide';
-  readingSpaceToggleIcon.textContent = collapsed ? '›' : '‹';
-}
-
 function persist() {
   if (!story) return;
-  positions.set(story.id, currentLine);
-  if (!saveState(storage, story.id, currentLine, toggle.checked, readingSpaceCollapsed)) warning.hidden = false;
+  positions.set(story.id, { lineId: currentLine, wordOffset: currentOffset });
+  if (!saveState(storage, story.id, currentLine, toggle.checked, readingSpaceCollapsed, currentOffset)) warning.hidden = false;
 }
 
 function updateProgress() {
@@ -76,6 +69,54 @@ function setTab(name, focus = false) {
   }
 }
 
+function showLookupPage(page) {
+  const panel = lookup.querySelector('[role="tabpanel"]:not([hidden])');
+  lookupPage = page;
+  panel.scrollLeft = lookupPage * lookupPageStride;
+  $('#lookup-previous').disabled = lookupPage === 0;
+  $('#lookup-next').disabled = lookupPage === lookupPageCount - 1;
+  $('#lookup-page-status').textContent = `${lookupPage + 1} / ${lookupPageCount}`;
+}
+
+function layoutLookup() {
+  if (lookup.hidden) return;
+  for (const panel of lookup.querySelectorAll('[role="tabpanel"]')) {
+    panel.classList.remove('lookup-paged');
+    panel.style.removeProperty('height');
+    panel.style.removeProperty('--lookup-column-width');
+    panel.scrollLeft = 0;
+  }
+  const sentencePanel = $('#panel-sentence');
+  const translation = sentencePanel.querySelector('.sentence-translation');
+  if (translation) sentencePanel.append(translation);
+  lookupPageNav.hidden = true;
+  lookup.scrollTop = 0;
+  if (lookup.scrollHeight > lookup.clientHeight + 1) {
+    const panel = lookup.querySelector('[role="tabpanel"]:not([hidden])');
+    lookupPageNav.hidden = false;
+    const available = Math.floor(lookup.clientHeight -
+      (panel.getBoundingClientRect().top - lookup.getBoundingClientRect().top) -
+      lookupPageNav.getBoundingClientRect().height - 2);
+    if (available >= 30) {
+      if (panel === sentencePanel && translation) {
+        panel.insertBefore(translation, panel.querySelector('.sentence-original'));
+      }
+      panel.style.height = `${available}px`;
+      panel.classList.add('lookup-paged');
+      const style = getComputedStyle(panel);
+      const contentWidth = panel.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      panel.style.setProperty('--lookup-column-width', `${contentWidth}px`);
+      lookupPageStride = contentWidth + 16;
+      lookupPageCount = columnPageCount(panel.scrollWidth, contentWidth,
+        parseFloat(style.paddingLeft) + parseFloat(style.paddingRight), 16);
+      showLookupPage(0);
+    } else {
+      lookupPageNav.hidden = true;
+    }
+  }
+  keepSelectionVisible();
+}
+
 function paragraph(className, text) {
   const element = document.createElement('p');
   element.className = className;
@@ -88,35 +129,23 @@ function closeLookup(restoreFocus = false) {
   lookup.hidden = true;
   if (previous) previous.setAttribute('aria-expanded', 'false');
   selectedWord = null;
+  storyElement.classList.remove('lookup-open');
+  storyElement.style.removeProperty('--lookup-height');
+  storyElement.scrollTop = 0;
   lookupStatus.textContent = 'Word details closed.';
-  if (restoreFocus && previous) previous.focus();
+  if (restoreFocus && previous) previous.focus({ preventScroll: true });
 }
 
-function holdScrollTracking() {
-  lookupScrollPending = true;
-  clearTimeout(lookupScrollTimer);
-  lookupScrollTimer = setTimeout(() => { lookupScrollPending = false; }, 250);
+function keepSelectionVisible() {
+  if (!selectedWord || lookup.hidden) return;
+  storyElement.style.setProperty('--lookup-height', `${lookup.offsetHeight}px`);
+  storyElement.classList.add('lookup-open');
+  storyElement.scrollTop = 0;
+  const overlap = selectedWord.getBoundingClientRect().bottom - lookup.getBoundingClientRect().top + 8;
+  if (overlap > 0) storyElement.scrollTop = overlap;
 }
 
-function positionLookupAbove(button) {
-  const margin = 16;
-  const panel = lookup.getBoundingClientRect();
-  const selected = button.getBoundingClientRect();
-  const visibleHeight = window.innerHeight - margin * 2;
-  const combinedHeight = selected.bottom - panel.top;
-  let targetTop;
-  if (combinedHeight <= visibleHeight) {
-    targetTop = Math.min(Math.max(panel.top, margin), window.innerHeight - margin - combinedHeight);
-  } else if (panel.height <= visibleHeight) {
-    targetTop = Math.min(Math.max(panel.top, margin), window.innerHeight - margin - panel.height);
-  } else {
-    targetTop = margin;
-  }
-  const scrollBy = panel.top - targetTop;
-  if (Math.abs(scrollBy) > 1) window.scrollBy(0, scrollBy);
-}
-
-function openLookup(word, line, button, lineElement, keyboardActivated = false) {
+function openLookup(word, line, wordOffset, button, keyboardActivated = false) {
   if (button === selectedWord) {
     closeLookup();
     return;
@@ -125,6 +154,7 @@ function openLookup(word, line, button, lineElement, keyboardActivated = false) 
   selectedWord = button;
   button.setAttribute('aria-expanded', 'true');
   currentLine = line.id;
+  currentOffset = wordOffset;
   updateProgress();
   persist();
   $('#lookup-title').textContent = word.text;
@@ -168,114 +198,101 @@ function openLookup(word, line, button, lineElement, keyboardActivated = false) 
     }
   }
   setTab('word');
-  lineElement.before(lookup);
   lookup.hidden = false;
-  lookupStatus.textContent = `${word.text}: ${word.meaning}. Word details opened above this line.`;
-  holdScrollTracking();
+  lookupStatus.textContent = `${word.text}: ${word.meaning}. Word details opened.`;
+  layoutLookup();
   if (keyboardActivated) $('#close-lookup').focus({ preventScroll: true });
-  positionLookupAbove(button);
 }
 
-function renderStory() {
-  if (lookup.parentElement === storyElement) document.body.append(lookup);
-  storyElement.replaceChildren();
+function createLine(line, start, end) {
+  const lineElement = document.createElement(line.type === 'heading' ? 'h3' : 'div');
+  lineElement.className = line.type === 'heading' ? 'story-line story-heading' : 'story-line';
+  lineElement.dataset.lineId = line.id;
+  lineElement.dataset.start = start;
+  lineElement.dataset.end = end;
+  const groups = wordGroups(line.words);
+  for (let index = start; index < end; index++) {
+      const group = groups[index];
+      if (group[0].prefix) lineElement.append(document.createTextNode(group[0].prefix));
+      const container = group.length > 1 ? document.createElement('span') : lineElement;
+      if (group.length > 1) container.className = 'word-group';
+      for (const word of group) {
+        if (!word.meaning) {
+          const punctuation = document.createElement('span');
+          punctuation.className = 'punctuation';
+          punctuation.textContent = word.text;
+          container.append(punctuation);
+          continue;
+        }
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'story-word';
+        button.setAttribute('aria-label', word.pinyin ? `${word.text}, ${word.pinyin}` : word.text);
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-controls', 'lookup');
+        if (story.hasPinyin) {
+          const ruby = document.createElement('ruby');
+          ruby.append(document.createTextNode(word.text));
+          const reading = document.createElement('rt');
+          reading.textContent = word.pinyin;
+          ruby.append(reading);
+          button.append(ruby);
+        } else {
+          button.textContent = word.text;
+        }
+        button.addEventListener('click', event => openLookup(word, line, index, button, event.detail === 0));
+        container.append(button);
+      }
+      if (container !== lineElement) lineElement.append(container);
+  }
+  return lineElement;
+}
+
+function paginate() {
+  if (!story || reader.hidden) return;
+  if (selectedWord) closeLookup();
   storyElement.lang = story.language;
   storyElement.classList.toggle('show-pinyin', story.hasPinyin && toggle.checked);
-  bookSelect.value = story.id;
-  $('#story-language').textContent = story.languageLabel.toUpperCase();
-  $('#story-title').textContent = story.title;
-  $('#story-title').lang = story.language;
-  $('#story-subtitle').textContent = story.englishTitle;
-  $('#story-description').textContent = story.description;
-  $('#story-level').textContent = story.levelLabel || 'BEGINNER · A0–A1';
-  const reviewStatus = $('#story-review-status');
-  reviewStatus.hidden = story.reviewStatus !== 'unreviewed-draft';
-  if (!reviewStatus.hidden) {
-    reviewStatus.textContent = 'UNREVIEWED DRAFT — Translations, word meanings, pinyin, and character notes may be inaccurate. Level not validated.';
-  }
-  $('#end-message').textContent = story.endMessage;
-  $('#end-message').lang = story.language;
-  $('#end-translation').textContent = story.endTranslation;
   $('#pinyin-control').hidden = !story.hasPinyin;
   $('#tab-characters').hidden = !story.characters;
-  for (const line of story.lines) {
-    const lineElement = document.createElement(line.type === 'heading' ? 'h3' : 'div');
-    lineElement.className = line.type === 'heading' ? 'story-line story-heading' : 'story-line';
-    lineElement.dataset.lineId = line.id;
-    for (const word of line.words) {
-      if (word.prefix) lineElement.append(document.createTextNode(word.prefix));
-      if (!word.meaning) {
-        const punctuation = document.createElement('span');
-        punctuation.className = 'punctuation';
-        punctuation.textContent = word.text;
-        lineElement.append(punctuation);
-        continue;
-      }
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'story-word';
-      button.setAttribute('aria-label', word.pinyin ? `${word.text}, ${word.pinyin}` : word.text);
-      button.setAttribute('aria-expanded', 'false');
-      button.setAttribute('aria-controls', 'lookup');
-      if (story.hasPinyin) {
-        const ruby = document.createElement('ruby');
-        ruby.append(document.createTextNode(word.text));
-        const reading = document.createElement('rt');
-        reading.textContent = word.pinyin;
-        ruby.append(reading);
-        button.append(ruby);
-      } else {
-        button.textContent = word.text;
-      }
-      button.addEventListener('click', event => openLookup(word, line, button, lineElement, event.detail === 0));
-      lineElement.append(button);
-    }
-    storyElement.append(lineElement);
-  }
-  lines = [...storyElement.querySelectorAll('.story-line')];
+  storyElement.classList.remove('oversized');
+  storyElement.style.visibility = 'hidden';
+  pages = paginateLines(story.lines, parts => {
+    storyElement.replaceChildren(...parts.map(part => createLine(part.line, part.start, part.end)));
+    return storyElement.scrollHeight <= storyElement.clientHeight + 1;
+  });
+  storyElement.style.visibility = '';
+  currentPage = pageForPosition(pages, currentLine, currentOffset);
   showPage();
 }
 
 function showPage() {
-  const ids = new Set(linesOnPage(story, currentPage).map(line => line.id));
-  for (const line of lines) line.hidden = !ids.has(line.dataset.lineId);
+  storyElement.replaceChildren(...pages[currentPage].map(part => createLine(part.line, part.start, part.end)));
+  storyElement.classList.toggle('oversized', pages[currentPage].some(part => part.oversized));
+  storyElement.scrollTop = 0;
   previousPage.disabled = currentPage === 0;
-  nextPage.disabled = currentPage === pageCount - 1;
-  $('#page-status').textContent = `Page ${currentPage + 1} of ${pageCount}`;
-  $('#end-mark').hidden = currentPage !== pageCount - 1;
-  $('#book-end').hidden = currentPage !== pageCount - 1;
+  nextPage.disabled = currentPage === pages.length - 1;
+  $('#page-status').textContent = `Page ${currentPage + 1} of ${pages.length}`;
+  $('#restart').hidden = currentPage !== pages.length - 1;
   updateProgress();
 }
 
 function moveToPage(page) {
-  if (page < 0 || page >= pageCount) return;
+  if (page < 0 || page >= pages.length) return;
   if (selectedWord) closeLookup();
   currentPage = page;
-  currentLine = linesOnPage(story, currentPage)[0].id;
+  currentLine = pages[currentPage][0].line.id;
+  currentOffset = pages[currentPage][0].start;
   showPage();
   persist();
-  holdScrollTracking();
-  storyElement.scrollIntoView({ block: 'start' });
 }
 
 toggle.addEventListener('change', () => {
-  storyElement.classList.toggle('show-pinyin', story.hasPinyin && toggle.checked);
-  const reading = $('#panel-sentence .sentence-pinyin');
-  if (reading) reading.hidden = !toggle.checked;
   persist();
+  paginate();
 });
-readingSpaceToggle.addEventListener('click', () => {
-  readingSpaceCollapsed = !readingSpaceCollapsed;
-  updateReadingSpaceLayout();
-  persist();
-});
-window.addEventListener('resize', updateReadingSpaceLayout);
 languageSelect.addEventListener('change', () => {
-  selectLanguage(languageSelect.value);
-});
-bookSelect.addEventListener('change', () => {
-  const entry = catalog.books.find(item => item.id === bookSelect.value && item.language === languageSelect.value);
-  if (entry && entry.id !== story?.id) chooseBook(entry);
+  renderHome();
 });
 previousPage.addEventListener('click', () => {
   moveToPage(currentPage - 1);
@@ -286,14 +303,20 @@ nextPage.addEventListener('click', () => {
   if (nextPage.disabled) previousPage.focus({ preventScroll: true });
 });
 $('#close-lookup').addEventListener('click', () => closeLookup(true));
+document.addEventListener('click', event => {
+  if (!lookup.hidden && !lookup.contains(event.target) && !event.target.closest('.story-word')) closeLookup();
+});
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !lookup.hidden && (lookup.contains(document.activeElement) || document.activeElement === selectedWord)) {
+  if (event.key === 'Escape' && !lookup.hidden) {
     event.preventDefault();
     closeLookup(true);
   }
 });
 tabs.forEach(tab => {
-  tab.addEventListener('click', () => setTab(tab.id.slice(4)));
+  tab.addEventListener('click', () => {
+    setTab(tab.id.slice(4));
+    layoutLookup();
+  });
   tab.addEventListener('keydown', event => {
     const visibleTabs = tabs.filter(item => !item.hidden);
     const index = visibleTabs.indexOf(tab);
@@ -305,50 +328,25 @@ tabs.forEach(tab => {
     else return;
     event.preventDefault();
     setTab(visibleTabs[next].id.slice(4), true);
+    layoutLookup();
   });
 });
+$('#lookup-previous').addEventListener('click', () => showLookupPage(Math.max(0, lookupPage - 1)));
+$('#lookup-next').addEventListener('click', () => showLookupPage(Math.min(lookupPageCount - 1, lookupPage + 1)));
 
-function recordVisibleLine() {
-  scrollFrame = 0;
-  if (!story || $('#book-content').hidden || restorePending || lookupScrollPending) return;
-  const visibleLines = lines.filter(line => !line.hidden);
-  const positions = visibleLines.map(line => line.getBoundingClientRect().top + window.scrollY);
-  const atBottom = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-  const index = lineAtPosition(positions, window.scrollY + window.innerHeight * 0.35, atBottom);
-  const next = visibleLines[index].dataset.lineId;
-  if (next !== currentLine) {
-    currentLine = next;
-    updateProgress();
-    persist();
-  }
-}
-
-window.addEventListener('scroll', () => {
-  if (!scrollFrame) scrollFrame = requestAnimationFrame(recordVisibleLine);
-}, { passive: true });
-
-for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
-  window.addEventListener(event, () => { lookupScrollPending = false; }, { passive: true });
-}
+window.addEventListener('resize', () => {
+  cancelAnimationFrame(resizeFrame);
+  resizeFrame = requestAnimationFrame(paginate);
+});
 
 $('#restart').addEventListener('click', () => {
   moveToPage(0);
-  lines[0].querySelector('.story-word').focus({ preventScroll: true });
+  storyElement.querySelector('.story-word')?.focus({ preventScroll: true });
 });
 
-function restorePosition() {
-  const token = ++restoreToken;
-  restorePending = true;
-  requestAnimationFrame(() => {
-    if (token !== restoreToken) return;
-    const line = lines[story.lines.findIndex(item => item.id === currentLine)];
-    window.scrollTo(0, line.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.35 + 2);
-    setTimeout(() => { if (token === restoreToken) restorePending = false; }, 250);
-  });
-}
 function startLoading(message) {
   languageSelect.disabled = true;
-  bookSelect.disabled = true;
+  home.querySelectorAll('.book-card').forEach(button => { button.disabled = true; });
   libraryStatus.hidden = false;
   libraryStatus.textContent = message;
   libraryError.hidden = true;
@@ -359,16 +357,17 @@ function showLibraryError(error, retry) {
   console.error(error);
   libraryStatus.hidden = true;
   libraryError.hidden = false;
-  libraryError.textContent = `${error.message}${story && !$('#book-content').hidden ? ' The current book is unchanged.' : ''}`;
+  libraryError.textContent = error.message;
   libraryRetry.hidden = false;
   retryAction = retry;
   languageSelect.disabled = !catalog;
-  bookSelect.disabled = !catalog || !bookSelect.options.length;
-  if (story && story.language === languageSelect.value) bookSelect.value = story.id;
+  home.querySelectorAll('.book-card').forEach(button => { button.disabled = false; });
 }
 
 async function chooseBook(entry) {
-  bookSelect.value = entry.id;
+  shelfViewportTop = bookShelf.getBoundingClientRect().top;
+  shelfScrollLeft = bookShelf.scrollLeft;
+  openedBookId = entry.id;
   startLoading(`Loading ${entry.englishTitle}…`);
   let nextStory = cache.get(entry.id);
   try {
@@ -381,65 +380,139 @@ async function chooseBook(entry) {
     return;
   }
   const first = !story;
-  if (story) persist();
   const state = readState(storage, nextStory);
   if (first) {
     toggle.checked = state.pinyin;
     readingSpaceCollapsed = state.readingSpaceCollapsed;
-    updateReadingSpaceLayout();
-    readingSpaceToggle.hidden = false;
-    warning.hidden = state.available;
   }
-  if (selectedWord) closeLookup();
-  restoreToken++;
-  restorePending = false;
-  holdScrollTracking();
+  if (!state.available) warning.hidden = false;
   story = nextStory;
-  selectedBooks.set(story.language, story.id);
-  currentLine = positions.get(story.id) || state.lineId;
-  currentPage = pageForLine(story, currentLine);
-  pageCount = Math.ceil(story.lines.length / LINES_PER_PAGE);
-  renderStory();
-  $('#book-content').hidden = false;
-  $('#reader-footer').hidden = false;
+  renderDetails();
+  home.hidden = true;
+  details.hidden = false;
+  document.body.classList.add('reading-mode');
   languageSelect.disabled = false;
-  bookSelect.disabled = false;
   libraryStatus.hidden = true;
   libraryError.hidden = true;
   libraryRetry.hidden = true;
-  if (!first) persist();
-  if (currentLine !== story.lines[0].id) restorePosition();
+  window.scrollTo(0, 0);
+  $('#close-details').focus({ preventScroll: true });
 }
 
-function selectLanguage(language) {
-  if (story && !$('#book-content').hidden) persist();
-  if (selectedWord) closeLookup();
-  restoreToken++;
-  restorePending = false;
-  const books = booksForLanguage(catalog.books, language);
-  bookSelect.replaceChildren();
-  for (const entry of books) {
-    const option = document.createElement('option');
-    option.value = entry.id;
-    option.textContent = entry.englishTitle;
-    bookSelect.append(option);
+function savedPosition() {
+  const position = positions.get(story.id);
+  if (position && story.lines.some(line => line.id === position.lineId)) return position;
+  const lineId = readSavedLine(storage, story);
+  return lineId ? { lineId, wordOffset: readSavedOffset(storage, story, lineId) } : null;
+}
+
+function renderDetails() {
+  $('#details-cover-title').textContent = story.title;
+  $('#details-cover-title').lang = story.language;
+  $('#details-title').textContent = story.title;
+  $('#details-title').lang = story.language;
+  $('#details-subtitle').textContent = story.englishTitle;
+  $('#details-language').textContent = story.languageLabel.toUpperCase();
+  $('#details-level').textContent = story.levelLabel || 'BEGINNER · A0–A1';
+  $('#details-description').textContent = story.description;
+  $('#details-description').lang = story.language;
+  const review = $('#details-review-status');
+  review.hidden = story.reviewStatus !== 'unreviewed-draft';
+  if (!review.hidden) review.textContent = 'UNREVIEWED DRAFT — Translations, word meanings, pinyin, and character notes may be inaccurate. Level not validated.';
+  const position = savedPosition();
+  $('#continue-story').hidden = !position;
+  $('#continue-hint').hidden = !position;
+  $('#continue-hint').textContent = position
+    ? `Saved position: line ${story.lines.findIndex(line => line.id === position.lineId) + 1} of ${story.lines.length}.`
+    : '';
+}
+
+function openReader(fromBeginning) {
+  const position = fromBeginning ? { lineId: story.lines[0].id, wordOffset: 0 } : savedPosition();
+  if (!position) return;
+  readerAction = fromBeginning ? 'start-story' : 'continue-story';
+  currentLine = position.lineId;
+  currentOffset = position.wordOffset;
+  if (fromBeginning) persist();
+  details.hidden = true;
+  reader.hidden = false;
+  document.body.classList.add('reader-open');
+  window.scrollTo(0, 0);
+  paginate();
+  $('#close-reader').focus({ preventScroll: true });
+}
+
+$('#continue-story').addEventListener('click', () => openReader(false));
+$('#start-story').addEventListener('click', () => openReader(true));
+
+function createBookCard(entry, continued = false) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = continued ? 'book-card continue-card' : 'book-card';
+  button.dataset.storyId = entry.id;
+  button.setAttribute('aria-label', `View story details for ${entry.englishTitle}`);
+  const cover = document.createElement('span');
+  cover.className = 'book-cover';
+  cover.setAttribute('aria-hidden', 'true');
+  const coverTitle = document.createElement('span');
+  coverTitle.lang = entry.language;
+  coverTitle.textContent = entry.title;
+  cover.append(coverTitle);
+  const details = document.createElement('span');
+  details.className = 'card-details';
+  const title = document.createElement('strong');
+  title.lang = entry.language;
+  title.textContent = entry.title;
+  const subtitle = document.createElement('span');
+  subtitle.textContent = entry.englishTitle;
+  details.append(title, subtitle);
+  if (continued) {
+    const action = document.createElement('span');
+    action.className = 'continue-action';
+    action.textContent = 'View story details →';
+    details.append(action);
   }
+  button.append(cover, details);
+  button.addEventListener('click', () => chooseBook(entry));
+  return button;
+}
+
+function renderHome() {
+  const books = booksForLanguage(catalog.books, languageSelect.value);
+  const continued = readContinueStory(storage, books);
+  const others = books.filter(book => book.id !== continued?.id);
+  $('#continue-section').hidden = !continued;
+  $('#continue-book').replaceChildren(...(continued ? [createBookCard(continued, true)] : []));
+  $('#other-section').hidden = !books.length;
+  bookShelf.replaceChildren(...others.map(entry => createBookCard(entry)));
+  $('#no-other-books').hidden = others.length > 0;
+  libraryStatus.hidden = books.length > 0;
+  if (!books.length) libraryStatus.textContent = `No ${languageSelect.value === 'ga' ? 'Irish' : 'Chinese'} stories are available yet.`;
   libraryError.hidden = true;
   libraryRetry.hidden = true;
-  if (!story || story.language !== language) {
-    $('#book-content').hidden = true;
-    $('#reader-footer').hidden = true;
-  }
-  if (!books.length) {
-    bookSelect.disabled = true;
-    libraryStatus.textContent = `No ${language === 'ga' ? 'Irish' : 'Chinese'} stories are available yet.`;
-    libraryStatus.hidden = false;
-    return;
-  }
-  const previous = selectedBooks.get(language);
-  const entry = books.find(book => book.id === previous) || readSelectedStory(storage, books);
-  chooseBook(entry);
 }
+
+$('#close-reader').addEventListener('click', () => {
+  persist();
+  if (selectedWord) closeLookup();
+  reader.hidden = true;
+  document.body.classList.remove('reader-open');
+  details.hidden = false;
+  renderDetails();
+  window.scrollTo(0, 0);
+  $(`#${readerAction}`).focus({ preventScroll: true });
+});
+
+$('#close-details').addEventListener('click', () => {
+  details.hidden = true;
+  home.hidden = false;
+  document.body.classList.remove('reading-mode');
+  renderHome();
+  bookShelf.scrollLeft = shelfScrollLeft;
+  const previous = [...home.querySelectorAll('.book-card')].find(button => button.dataset.storyId === openedBookId);
+  if (previous) previous.focus({ preventScroll: true });
+  window.scrollTo(0, window.scrollY + bookShelf.getBoundingClientRect().top - shelfViewportTop);
+});
 
 async function initializeLibrary() {
   startLoading('Loading the library…');
@@ -451,7 +524,7 @@ async function initializeLibrary() {
   }
   languageSelect.disabled = false;
   languageSelect.value = readSelectedStory(storage, catalog.books).language;
-  selectLanguage(languageSelect.value);
+  renderHome();
 }
 
 libraryRetry.addEventListener('click', () => {

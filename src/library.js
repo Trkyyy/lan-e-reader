@@ -3,7 +3,7 @@ import { validateBook, validateCatalog } from './content-validation.js';
 async function readJson(url, fetcher) {
   let response;
   try {
-    response = await fetcher(url);
+    response = await fetcher(url, { cache: 'no-cache' });
   } catch (error) {
     throw new Error(`Network request failed: ${error.message}`);
   }

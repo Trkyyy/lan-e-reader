@@ -10,13 +10,33 @@
   "title": "神秘的黑狗和白狗",
   "englishTitle": "El Cadejo: The Mysterious Black and White Dogs",
   "description": "一个来自中美洲的古老故事。夜晚，有两只神秘的狗。一只白狗保护人们，一只黑狗带来危险。",
-  "endMessage": "故事结束。谢谢你读这个故事！",
-  "endTranslation": "The story ends. Thank you for reading this story!",
+  "endMessage": "",
+  "endTranslation": "",
   "provenance": {
     "source": "Based on the traditional Central American folklore of El Cadejo. This is a beginner-friendly retelling using a coherent traditional version.",
     "review": "Unreviewed draft. Chinese language, pinyin, translations, annotations, and A1 level have not been professionally reviewed or validated."
   },
   "characters": {
+    "结": [
+      "jié",
+      "to conclude"
+    ],
+    "束": [
+      "shù",
+      "to end; to bind"
+    ],
+    "谢": [
+      "xiè",
+      "to thank"
+    ],
+    "你": [
+      "nǐ",
+      "you"
+    ],
+    "读": [
+      "dú",
+      "to read"
+    ],
     "神": [
       "shén",
       "god; spirit"
@@ -2054,6 +2074,61 @@
         },
         {
           "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s12",
+      "chapter": 4,
+      "translation": "The story ends.",
+      "words": [
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "结束",
+          "pinyin": "jiéshù",
+          "meaning": "ends"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "ec04-s13",
+      "chapter": 4,
+      "translation": "Thank you for reading this story!",
+      "words": [
+        {
+          "text": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "thank"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "读",
+          "pinyin": "dú",
+          "meaning": "to read"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhè ge",
+          "meaning": "this"
+        },
+        {
+          "text": "故事",
+          "pinyin": "gùshi",
+          "meaning": "story"
+        },
+        {
+          "text": "！"
         }
       ]
     }

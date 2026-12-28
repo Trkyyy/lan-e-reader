@@ -17,10 +17,11 @@ function hash(value) {
 }
 
 test('Dracula preserves all source text, translations, IDs, chapters, and line order', () => {
-  assert.equal(book.lines.length, 49);
+  assert.equal(book.lines.length, 51);
   assert.equal(book.lines.filter(line => line.type === 'heading').length, 6);
-  assert.equal(book.lines.filter(line => line.type !== 'heading').length, 43);
+  assert.equal(book.lines.filter(line => line.type !== 'heading').length, 45);
   const records = book.lines
+    .slice(0, 49)
     .map(line => `${line.id}\0${line.chapter}\0${sentenceText(line.words)}\0${line.translation}\n`)
     .join('');
   assert.equal(hash(records), sourceRecordHash);
@@ -28,6 +29,7 @@ test('Dracula preserves all source text, translations, IDs, chapters, and line o
 
 test('Dracula retains every source word, meaning, and Pinyin annotation', () => {
   const records = book.lines
+    .slice(0, 49)
     .filter(line => line.type !== 'heading')
     .map(line => `${line.id}\0${line.chapter}\0${line.words
       .filter(word => word.meaning)

@@ -39,8 +39,9 @@ export function validateBook(book, entry) {
   for (const field of ['id', 'version', 'language', 'languageLabel', 'title', 'englishTitle']) {
     requireValue(book[field] === entry[field], `Book ${field} does not match the catalog`);
   }
-  for (const field of ['description', 'endMessage', 'endTranslation']) {
-    requireValue(text(book[field]), `Book ${field} must be nonempty text`);
+  requireValue(text(book.description), 'Book description must be nonempty text');
+  for (const field of ['endMessage', 'endTranslation']) {
+    requireValue(typeof book[field] === 'string', `Book ${field} must be text`);
   }
   if (book.reviewStatus !== undefined) {
     requireValue(['reviewed', 'unreviewed-draft'].includes(book.reviewStatus), 'Book reviewStatus must be reviewed or unreviewed-draft');

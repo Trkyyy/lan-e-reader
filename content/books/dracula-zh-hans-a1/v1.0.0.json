@@ -10,13 +10,37 @@
   "title": "德古拉",
   "englishTitle": "Dracula",
   "description": "一个年轻的英国人来到一座古老的城堡，遇见了神秘的德古拉伯爵。后来，伯爵来到英国，黑暗和危险也跟着他来了。几个朋友必须一起找到他，保护自己和他们所爱的人。",
-  "endMessage": "黑暗终于离开了这个世界。朋友们回到了平静的生活中。",
-  "endTranslation": "At last, darkness left the world. The friends returned to their peaceful lives.",
+  "endMessage": "",
+  "endTranslation": "",
   "provenance": {
     "source": "User-provided Dracula book.json and retelling.json. Preserved all 43 Chinese sentence texts and matching English translations verbatim, kept six headings separate, and retained line IDs and chapter numbers.",
-    "review": "The Chinese source, supplied English translations, word meanings, and word Pinyin remain unreviewed. Character notes, the central character Pinyin map, and generated heading annotations are unreviewed drafts. No fluent qualified review is recorded, and the requested A1 level has not been validated."
+    "review": "The Chinese source, supplied English translations, word meanings, and word Pinyin remain unreviewed. Character notes, the central character Pinyin map, and generated heading and ending annotations are unreviewed drafts. No fluent qualified review is recorded, and the requested A1 level has not been validated."
   },
   "characters": {
+    "离": [
+      "lí",
+      "离开、远离。"
+    ],
+    "世": [
+      "shì",
+      "世界、时代。"
+    ],
+    "界": [
+      "jiè",
+      "界限；用于世界。"
+    ],
+    "平": [
+      "píng",
+      "平稳、安宁。"
+    ],
+    "活": [
+      "huó",
+      "生存；用于生活。"
+    ],
+    "中": [
+      "zhōng",
+      "在里面。"
+    ],
     "乔": [
       "qiáo",
       "常用于人名。"
@@ -3284,6 +3308,96 @@
           "text": "重要",
           "pinyin": "zhòngyào",
           "meaning": "importance; important"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-050",
+      "chapter": 6,
+      "translation": "At last, darkness left the world.",
+      "words": [
+        {
+          "text": "黑暗",
+          "pinyin": "hēi'àn",
+          "meaning": "darkness"
+        },
+        {
+          "text": "终于",
+          "pinyin": "zhōngyú",
+          "meaning": "at last"
+        },
+        {
+          "text": "离开",
+          "pinyin": "líkāi",
+          "meaning": "left"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "这个",
+          "pinyin": "zhège",
+          "meaning": "this"
+        },
+        {
+          "text": "世界",
+          "pinyin": "shìjiè",
+          "meaning": "world"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "line-051",
+      "chapter": 6,
+      "translation": "The friends returned to their peaceful lives.",
+      "words": [
+        {
+          "text": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friends"
+        },
+        {
+          "text": "们",
+          "pinyin": "men",
+          "meaning": "plural marker"
+        },
+        {
+          "text": "回到",
+          "pinyin": "huídào",
+          "meaning": "returned to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "平静",
+          "pinyin": "píngjìng",
+          "meaning": "peaceful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "生活",
+          "pinyin": "shēnghuó",
+          "meaning": "life"
+        },
+        {
+          "text": "中",
+          "pinyin": "zhōng",
+          "meaning": "in"
         },
         {
           "text": "。"

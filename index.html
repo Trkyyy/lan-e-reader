@@ -18,81 +18,82 @@
     <div class="target-language">
       <label for="target-language-select">TARGET LANGUAGE</label>
       <select id="target-language-select" disabled>
-        <option value="zh-Hans">Chinese</option>
-        <option value="ga">Irish</option>
+        <option value="zh-Hans" lang="zh-Hans">中文</option>
+        <option value="ga" lang="ga">Gaeilge</option>
       </select>
     </div>
   </header>
 
-  <main class="layout">
-    <aside class="intro">
-      <button id="reading-space-toggle" class="intro-toggle" type="button" aria-controls="reading-space-content" aria-expanded="true" aria-label="Hide your reading space" hidden>
-        <span id="reading-space-toggle-icon" aria-hidden="true">‹</span>
-        <span id="reading-space-toggle-label">Hide</span>
-      </button>
-      <div id="reading-space-content">
-        <div class="eyebrow"><span class="spark">✳</span> YOUR READING SPACE</div>
-        <h1>A little story.<br><em>A lot to discover.</em></h1>
-        <p>Make yourself comfortable. Tap any word to explore its meaning, one small step at a time.</p>
-        <div class="intro-rule"></div>
-        <div class="guide-label">HOW TO READ</div>
-        <div class="guide"><span>01</span><p>Read at your own pace.</p></div>
-        <div class="guide"><span>02</span><p>Tap a word when you're curious.</p></div>
-        <div class="guide"><span>03</span><p>Come back right where you left off.</p></div>
-        <div class="aside-footer">MADE FOR CURIOUS MINDS <span>✳</span></div>
+  <main>
+    <section id="home" class="home" aria-labelledby="home-title">
+      <div class="home-intro">
+        <p class="eyebrow">YOUR READING SPACE <span aria-hidden="true">✳</span></p>
+        <h1 id="home-title">A little story.<br><em>A lot to discover.</em></h1>
+        <p>Make yourself comfortable and find a story to explore.</p>
       </div>
-    </aside>
+      <div class="library-messages">
+        <p id="library-status" role="status">Loading the library… If this does not finish, check your connection and reload.</p>
+        <noscript><p>This reader needs JavaScript to load books.</p></noscript>
+        <p id="library-error" role="alert" hidden></p>
+        <button id="library-retry" type="button" hidden>Try again</button>
+      </div>
+      <section id="continue-section" class="shelf-section" aria-labelledby="continue-heading" hidden>
+        <h2 id="continue-heading">Continue reading</h2>
+        <div id="continue-book"></div>
+      </section>
+      <section id="other-section" class="shelf-section" aria-labelledby="other-heading" hidden>
+        <h2 id="other-heading">Other stories</h2>
+        <div id="book-shelf" class="book-shelf"></div>
+        <p id="no-other-books" class="empty-message" hidden>No other stories yet.</p>
+      </section>
+    </section>
 
-    <section class="reading-area" aria-label="Story reader">
-      <div class="reading-topline"><span>THE READING ROOM</span><span>BEGINNER STORIES</span></div>
-      <article class="book">
-        <div class="language-choice">
-          <label for="book-select">CHOOSE A BOOK</label>
-          <select id="book-select" disabled></select>
-        </div>
-        <div class="library-messages">
-          <p id="library-status" role="status">Loading the library… If this does not finish, check your connection and reload.</p>
-          <noscript><p>This reader needs JavaScript to load books.</p></noscript>
-          <p id="library-error" role="alert" hidden></p>
-          <button id="library-retry" type="button" hidden>Try again</button>
-        </div>
-        <div id="book-content" hidden>
-        <div class="book-heading">
-          <div class="book-meta"><span id="story-language"></span><span class="meta-dot">•</span><span id="story-level">BEGINNER · A0–A1</span></div>
-          <div class="title-row">
-            <div>
-              <h2 id="story-title"></h2>
-              <p id="story-subtitle" class="subtitle"></p>
-            </div>
-            <div class="sun" aria-hidden="true">☀</div>
+    <section id="details" class="details" aria-labelledby="details-title" hidden>
+      <div class="reader-toolbar">
+        <button id="close-details" class="close-reader" type="button" aria-label="Return to stories">← <span>Stories</span></button>
+      </div>
+      <article class="details-card">
+        <div class="details-cover book-cover" aria-hidden="true"><span id="details-cover-title"></span></div>
+        <div class="details-content">
+          <div class="book-meta"><span id="details-language"></span><span aria-hidden="true">•</span><span id="details-level"></span></div>
+          <h1 id="details-title"></h1>
+          <p id="details-subtitle" class="subtitle"></p>
+          <p id="details-description" class="details-description"></p>
+          <p id="details-review-status" class="review-status" hidden></p>
+          <div class="details-actions">
+            <button id="continue-story" class="primary-action" type="button" aria-describedby="continue-hint" hidden>Continue where you left off</button>
+            <p id="continue-hint" class="continue-hint" hidden></p>
+            <button id="start-story" class="secondary-action" type="button">Start from beginning</button>
           </div>
-          <p id="story-description" class="book-description"></p>
-          <p id="story-review-status" class="review-status" hidden></p>
         </div>
-        <div class="reading-controls">
-          <div><span class="control-title">THE STORY</span><span class="control-hint">Tap a word to explore</span></div>
-          <label id="pinyin-control" class="pinyin-control" for="pinyin-toggle">
-            <span>Pinyin</span>
-            <input id="pinyin-toggle" type="checkbox" role="switch">
-            <span class="switch" aria-hidden="true"></span>
-          </label>
-        </div>
+      </article>
+    </section>
+
+    <section id="reader" class="reader" aria-label="Story reader" hidden>
+      <div class="reader-toolbar">
+        <button id="close-reader" class="close-reader" type="button" aria-label="Close reader and return to story details">× <span>Story details</span></button>
+        <label id="pinyin-control" class="pinyin-control" for="pinyin-toggle">
+          <span>Pinyin</span>
+          <input id="pinyin-toggle" type="checkbox" role="switch">
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </div>
+      <article id="book-content" class="book">
+        <div class="reading-controls"><span>THE STORY</span><span>Tap a word to explore</span></div>
         <div id="story" class="story" lang="zh-Hans"></div>
+        <div class="book-end"><button id="restart" class="text-button" type="button" hidden>Read from the start ↗</button></div>
         <nav class="page-nav" aria-label="Story pages">
           <button id="previous-page" type="button">← Previous</button>
           <span id="page-status" aria-live="polite"></span>
           <button id="next-page" type="button">Next →</button>
         </nav>
-        <div id="end-mark" class="end-mark" aria-hidden="true" hidden><span></span> ✳ <span></span></div>
-        <div id="book-end" class="book-end" hidden><div><strong id="end-message" lang="zh-Hans">慢慢来。</strong><br><span id="end-translation">Take your time. You're doing great.</span></div><button id="restart" class="text-button" type="button">Read from the start ↗</button></div>
-        </div>
       </article>
-      <footer id="reader-footer" class="reader-footer" hidden>
+      <footer class="reader-footer">
         <span>YOUR PLACE IS SAVED ON THIS DEVICE</span>
         <span id="progress" aria-live="polite"></span>
       </footer>
-      <p id="storage-warning" class="storage-warning" hidden>Browser storage is unavailable, so your place and preferences may not be saved.</p>
     </section>
+    <p id="storage-warning" class="storage-warning" hidden>Browser storage is unavailable, so your place and preferences may not be saved.</p>
   </main>
 
   <div id="lookup-status" class="visually-hidden" role="status" aria-atomic="true"></div>
@@ -107,6 +108,11 @@
     <div id="panel-word" role="tabpanel" aria-labelledby="tab-word" tabindex="0"></div>
     <div id="panel-sentence" role="tabpanel" aria-labelledby="tab-sentence" tabindex="0" hidden></div>
     <div id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" tabindex="0" hidden></div>
+    <nav id="lookup-page-nav" class="lookup-page-nav" aria-label="Word details pages" hidden>
+      <button id="lookup-previous" type="button">← Previous</button>
+      <span id="lookup-page-status" aria-live="polite"></span>
+      <button id="lookup-next" type="button">Next →</button>
+    </nav>
   </section>
 </body>
 </html>

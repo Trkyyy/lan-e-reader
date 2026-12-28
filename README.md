@@ -1,10 +1,12 @@
 # Little Lantern
 
 A small, mobile-friendly Mandarin and Irish reader for complete beginners.
-Choose a language and read an original short story, tapping words for inline
-meanings and sentence translations. Mandarin also offers character details
+Choose a language, browse its story shelf and open a book, tapping words for
+meanings and sentence translations in a bottom sheet. Mandarin also offers character details
 and optional pinyin in the story and sentence notes. Use the page controls to
-move through a story; your saved line determines which page opens when you return.
+move through a story. A book's details offer a choice to resume its saved
+position or start again; close the reader to return to those details and then
+back to the shelf.
 
 ## Run locally
 
@@ -35,7 +37,8 @@ JSON and validation errors are shown in the reader.
 Each book stores its language, title, source and linguistic review
 status alongside lines with stable IDs, translations and word annotations.
 Reader lines represent one sentence each; chapter titles are marked as
-headings. The first sentence from each source passage keeps that passage's
+headings, and ending sentences appear as ordinary story lines. The first
+sentence from each source passage keeps that passage's
 stable ID so saved reading positions continue to resolve.
 The Mandarin books also contain contextual pinyin and character explanations.
 Irish words have explicit spacing and no pronunciation guide. The Dracula and
@@ -51,8 +54,13 @@ versions as separate files. `npm run validate` checks the catalog and every
 book file, including historical versions, but cannot establish linguistic
 accuracy.
 
-The selected language, each story's reading position and the Mandarin pinyin
+The last-read story, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device
 and browser. Private browsing or blocked storage may prevent them from
 persisting. The site needs a network connection; it does not provide offline
 support or cross-device sync.
+
+## To do
+
+- Add pronunciation playback to word notes.
+- Add a way to save word notes.
