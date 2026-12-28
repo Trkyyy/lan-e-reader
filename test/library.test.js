@@ -31,9 +31,12 @@ test('book validation rejects missing annotations, provenance, references and mi
   delete invalid.characters['猫'];
   assert.throws(() => validateBook(invalid, entry), /missing character details/);
   invalid.characters = structuredClone(book.characters);
-  invalid.provenance.license = '';
-  assert.throws(() => validateBook(invalid, entry), /provenance.license/);
-  invalid.provenance.license = book.provenance.license;
+  invalid.provenance.source = '';
+  assert.throws(() => validateBook(invalid, entry), /provenance.source/);
+  invalid.provenance.source = book.provenance.source;
+  invalid.provenance.review = '';
+  assert.throws(() => validateBook(invalid, entry), /provenance.review/);
+  invalid.provenance.review = book.provenance.review;
   invalid.lines.find(line => line.id === 'cannot').sentenceLineIds = ['cannot', 'missing'];
   assert.throws(() => validateBook(invalid, entry), /missing or unordered/);
   invalid.lines.find(line => line.id === 'cannot').sentenceLineIds = ['cannot', 'listen'];

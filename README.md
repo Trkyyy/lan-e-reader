@@ -32,21 +32,19 @@ one active file under `content/books/<book-id>/v<version>.json`. The browser
 loads and validates the catalog, then fetches only the selected book; network,
 JSON and validation errors are shown in the reader.
 
-Each book stores its language, title, source, license and linguistic review
+Each book stores its language, title, source and linguistic review
 status alongside lines with stable IDs, translations and word annotations.
 The Mandarin book also contains contextual pinyin and character explanations.
 Irish words have explicit spacing and no pronunciation guide. Both stories and
-their annotations were created for Little Lantern; **no license is specified**
-for them, and neither has had independent linguistic review. No external
-dictionary data is included. Do not treat the absence of a license as
-permission to reuse content, and verify rights before adding external material.
+their annotations were created for Little Lantern, and neither has had
+independent linguistic review. No external dictionary data is included.
 
 To publish a revision, add a new versioned book file and update its catalog
 entry. Preserve existing book and line IDs so saved positions continue to work;
 changing or removing IDs requires an explicit migration. Keep historical
 versions as separate files. `npm run validate` checks the catalog and every
 book file, including historical versions, but cannot establish linguistic
-accuracy or licensing rights.
+accuracy.
 
 The selected language, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device

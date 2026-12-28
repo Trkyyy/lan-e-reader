@@ -152,9 +152,6 @@ function renderStory() {
   $('#story-title').lang = story.language;
   $('#story-subtitle').textContent = story.englishTitle;
   $('#story-description').textContent = story.description;
-  $('#book-source').textContent = story.provenance.source;
-  $('#book-license').textContent = story.provenance.license;
-  $('#book-review').textContent = story.provenance.review;
   $('#end-message').textContent = story.endMessage;
   $('#end-message').lang = story.language;
   $('#end-translation').textContent = story.endTranslation;

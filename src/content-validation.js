@@ -44,7 +44,7 @@ export function validateBook(book, entry) {
   }
   requireValue(typeof book.hasPinyin === 'boolean', 'Book hasPinyin must be a boolean');
   requireValue(isObject(book.provenance), 'Book provenance must be an object');
-  for (const field of ['source', 'license', 'review']) {
+  for (const field of ['source', 'review']) {
     requireValue(text(book.provenance[field]), `Book provenance.${field} must be nonempty text`);
   }
   if (book.language.startsWith('zh')) {

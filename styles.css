@@ -51,9 +51,6 @@ h1 em { font-weight: 400; color: #809479; }
 .subtitle { font: italic 19px Georgia, serif; color: #8fa089; margin: 0; }
 .sun { display: grid; place-items: center; flex: 0 0 78px; width: 78px; height: 78px; border-radius: 50%; background: #f5e8ce; color: #d29d58; font-size: 42px; }
 .book-description { color: #92a092; font-size: 12px; line-height: 1.8; margin: 24px 0 0; }
-.book-provenance { margin-top: 16px; color: #718274; font-size: 11px; line-height: 1.6; }
-.book-provenance summary { cursor: pointer; color: #806047; }
-.book-provenance p { margin: 6px 0; }
 .reading-controls { border-top: 1px solid #eceee5; border-bottom: 1px solid #eceee5; padding: 19px 11%; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
 .control-title { color: #718274; font-size: 9px; }
 .control-hint { display: block; color: #a5b0a2; font-size: 11px; margin-top: 5px; }
