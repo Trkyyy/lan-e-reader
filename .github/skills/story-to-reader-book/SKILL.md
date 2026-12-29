@@ -1,6 +1,6 @@
 ---
 name: story-to-reader-book
-description: Turn story titles or user-provided text into sentence-aligned, annotated Mandarin Chinese or Irish books for the Little Lantern reader.
+description: Turn story titles or user-provided text into sentence-aligned, annotated Mandarin Chinese or Irish books for Middle reader.
 ---
 
 # Story to reader book

@@ -191,6 +191,9 @@ test('direct nested page loads its assets and catalog under a Pages base path', 
     const html = await response.text();
     assert.match(html, /src="\.\/main\.js"/);
     assert.match(html, /href="\.\/styles\.css"/);
+    assert.match(html, /<title>Story export \| Middle reader<\/title>/);
+    assert.match(html, />中阅 \/ Middle reader<\/a>/);
+    assert.doesNotMatch(html, /This page is unlinked, not private/);
   }
   const mainUrl = new URL('./main.js', pageUrl);
   assert.equal((await fetch(mainUrl)).status, 200);
