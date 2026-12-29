@@ -1,0 +1,2626 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "cinderella-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "灰姑娘",
+  "englishTitle": "Cinderella",
+  "description": "一个善良的女孩受到家人的欺负。一天，她得到魔法帮助，去参加王子的舞会。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of the traditional Cinderella fairy tale.",
+    "review": "Unreviewed draft. Translations, editorial corrections, pinyin, vocabulary, character notes and the A1 target have not been independently reviewed or validated."
+  },
+  "characters": {
+    "灰": [
+      "huī",
+      "灰色的灰"
+    ],
+    "姑": [
+      "gū",
+      "姑姑的姑"
+    ],
+    "娘": [
+      "niáng",
+      "姑娘的娘"
+    ],
+    "从": [
+      "cóng",
+      "从前的从"
+    ],
+    "前": [
+      "qián",
+      "以前的前"
+    ],
+    "有": [
+      "yǒu",
+      "存在"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "女": [
+      "nǚ",
+      "女性"
+    ],
+    "孩": [
+      "hái",
+      "孩子的孩"
+    ],
+    "子": [
+      "zǐ",
+      "王子的子"
+    ],
+    "叫": [
+      "jiào",
+      "称呼"
+    ],
+    "辛": [
+      "xīn",
+      "辛苦的辛"
+    ],
+    "德": [
+      "dé",
+      "品德的德"
+    ],
+    "瑞": [
+      "ruì",
+      "名字用字"
+    ],
+    "拉": [
+      "lā",
+      "名字用字"
+    ],
+    "她": [
+      "tā",
+      "指女性"
+    ],
+    "很": [
+      "hěn",
+      "表示程度"
+    ],
+    "善": [
+      "shàn",
+      "善良的善"
+    ],
+    "良": [
+      "liáng",
+      "善良的良"
+    ],
+    "也": [
+      "yě",
+      "表示同样"
+    ],
+    "爱": [
+      "ài",
+      "喜欢和关心"
+    ],
+    "小": [
+      "xiǎo",
+      "尺寸不大"
+    ],
+    "动": [
+      "dòng",
+      "活动的动"
+    ],
+    "物": [
+      "wù",
+      "动物的物"
+    ],
+    "可": [
+      "kě",
+      "可以的可"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "继": [
+      "jì",
+      "继续的继"
+    ],
+    "母": [
+      "mǔ",
+      "母亲的母"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "两": [
+      "liǎng",
+      "数字二"
+    ],
+    "姐": [
+      "jiě",
+      "姐姐的姐"
+    ],
+    "妹": [
+      "mèi",
+      "妹妹的妹"
+    ],
+    "不": [
+      "bù",
+      "表示否定"
+    ],
+    "喜": [
+      "xǐ",
+      "喜欢的喜"
+    ],
+    "欢": [
+      "huān",
+      "欢乐的欢"
+    ],
+    "们": [
+      "men",
+      "表示复数"
+    ],
+    "常": [
+      "cháng",
+      "经常的常"
+    ],
+    "让": [
+      "ràng",
+      "允许或要求"
+    ],
+    "做": [
+      "zuò",
+      "进行活动"
+    ],
+    "多": [
+      "duō",
+      "数量大"
+    ],
+    "工": [
+      "gōng",
+      "工作的工"
+    ],
+    "作": [
+      "zuò",
+      "工作的作"
+    ],
+    "每": [
+      "měi",
+      "每一个"
+    ],
+    "天": [
+      "tiān",
+      "日子或天空"
+    ],
+    "打": [
+      "dǎ",
+      "打扫的打"
+    ],
+    "扫": [
+      "sǎo",
+      "清理"
+    ],
+    "房": [
+      "fáng",
+      "房子的房"
+    ],
+    "间": [
+      "jiān",
+      "时间或空间"
+    ],
+    "洗": [
+      "xǐ",
+      "清洗"
+    ],
+    "衣": [
+      "yī",
+      "衣服的衣"
+    ],
+    "服": [
+      "fu",
+      "衣服的服"
+    ],
+    "还": [
+      "hái",
+      "仍然"
+    ],
+    "要": [
+      "yào",
+      "必须"
+    ],
+    "照": [
+      "zhào",
+      "照顾的照"
+    ],
+    "顾": [
+      "gù",
+      "照顾的顾"
+    ],
+    "家": [
+      "jiā",
+      "家庭或房屋"
+    ],
+    "里": [
+      "lǐ",
+      "里面"
+    ],
+    "的": [
+      "de",
+      "表示修饰关系"
+    ],
+    "人": [
+      "rén",
+      "人"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "对": [
+      "duì",
+      "对待的对"
+    ],
+    "坏": [
+      "huài",
+      "不好"
+    ],
+    "晚": [
+      "wǎn",
+      "夜晚"
+    ],
+    "上": [
+      "shàng",
+      "上面的上"
+    ],
+    "坐": [
+      "zuò",
+      "坐下"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "火": [
+      "huǒ",
+      "火焰"
+    ],
+    "炉": [
+      "lú",
+      "炉子的炉"
+    ],
+    "旁": [
+      "páng",
+      "旁边"
+    ],
+    "边": [
+      "biān",
+      "边缘或附近"
+    ],
+    "身": [
+      "shēn",
+      "身体"
+    ],
+    "所": [
+      "suǒ",
+      "表示处所"
+    ],
+    "以": [
+      "yǐ",
+      "用来连接"
+    ],
+    "大": [
+      "dà",
+      "尺寸大"
+    ],
+    "王": [
+      "wáng",
+      "国王的王"
+    ],
+    "宫": [
+      "gōng",
+      "宫殿的宫"
+    ],
+    "发": [
+      "fā",
+      "发出或发送"
+    ],
+    "来": [
+      "lái",
+      "来到"
+    ],
+    "张": [
+      "zhāng",
+      "量词"
+    ],
+    "请": [
+      "qǐng",
+      "邀请或请求"
+    ],
+    "帖": [
+      "tiě",
+      "请帖的帖"
+    ],
+    "办": [
+      "bàn",
+      "举办的办"
+    ],
+    "舞": [
+      "wǔ",
+      "跳舞的舞"
+    ],
+    "会": [
+      "huì",
+      "聚会或会议"
+    ],
+    "全": [
+      "quán",
+      "全部"
+    ],
+    "城": [
+      "chéng",
+      "城市的城"
+    ],
+    "年": [
+      "nián",
+      "年份"
+    ],
+    "轻": [
+      "qīng",
+      "年轻的轻"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "想": [
+      "xiǎng",
+      "希望或思考"
+    ],
+    "只": [
+      "zhǐ",
+      "量词"
+    ],
+    "能": [
+      "néng",
+      "有能力"
+    ],
+    "难": [
+      "nán",
+      "困难"
+    ],
+    "过": [
+      "guò",
+      "经过"
+    ],
+    "没": [
+      "méi",
+      "没有的没"
+    ],
+    "放": [
+      "fàng",
+      "放弃的放"
+    ],
+    "弃": [
+      "qì",
+      "放弃的弃"
+    ],
+    "希": [
+      "xī",
+      "希望的希"
+    ],
+    "望": [
+      "wàng",
+      "希望的望"
+    ],
+    "鸟": [
+      "niǎo",
+      "鸟类"
+    ],
+    "飞": [
+      "fēi",
+      "飞行"
+    ],
+    "到": [
+      "dào",
+      "到达"
+    ],
+    "窗": [
+      "chuāng",
+      "窗户的窗"
+    ],
+    "位": [
+      "wèi",
+      "量词"
+    ],
+    "仙": [
+      "xiān",
+      "仙女的仙"
+    ],
+    "出": [
+      "chū",
+      "出现"
+    ],
+    "现": [
+      "xiàn",
+      "出现的现"
+    ],
+    "了": [
+      "le",
+      "表示动作完成"
+    ],
+    "魔": [
+      "mó",
+      "魔法的魔"
+    ],
+    "法": [
+      "fǎ",
+      "方法或魔法"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "你": [
+      "nǐ",
+      "第二人称"
+    ],
+    "好": [
+      "hǎo",
+      "好的"
+    ],
+    "应": [
+      "yīng",
+      "应该的应"
+    ],
+    "该": [
+      "gāi",
+      "应该的该"
+    ],
+    "快": [
+      "kuài",
+      "速度快"
+    ],
+    "乐": [
+      "lè",
+      "快乐的乐"
+    ],
+    "挥": [
+      "huī",
+      "挥动"
+    ],
+    "棒": [
+      "bàng",
+      "棒子的棒"
+    ],
+    "道": [
+      "dào",
+      "量词"
+    ],
+    "光": [
+      "guāng",
+      "光亮"
+    ],
+    "南": [
+      "nán",
+      "方向南"
+    ],
+    "瓜": [
+      "guā",
+      "南瓜的瓜"
+    ],
+    "变": [
+      "biàn",
+      "变化"
+    ],
+    "成": [
+      "chéng",
+      "成为"
+    ],
+    "辆": [
+      "liàng",
+      "车辆量词"
+    ],
+    "漂": [
+      "piào",
+      "漂亮的漂"
+    ],
+    "亮": [
+      "liang",
+      "明亮或漂亮"
+    ],
+    "马": [
+      "mǎ",
+      "马匹"
+    ],
+    "车": [
+      "chē",
+      "车辆"
+    ],
+    "几": [
+      "jǐ",
+      "多少"
+    ],
+    "十": [
+      "shí",
+      "数字十"
+    ],
+    "二": [
+      "èr",
+      "数字二"
+    ],
+    "点": [
+      "diǎn",
+      "钟点"
+    ],
+    "结": [
+      "jié",
+      "结束的结"
+    ],
+    "束": [
+      "shù",
+      "结束的束"
+    ],
+    "那": [
+      "nà",
+      "指示词"
+    ],
+    "时": [
+      "shí",
+      "时间"
+    ],
+    "回": [
+      "huí",
+      "回来"
+    ],
+    "穿": [
+      "chuān",
+      "穿衣服"
+    ],
+    "美": [
+      "měi",
+      "美丽"
+    ],
+    "丽": [
+      "lì",
+      "美丽的丽"
+    ],
+    "音": [
+      "yīn",
+      "声音"
+    ],
+    "听": [
+      "tīng",
+      "听见"
+    ],
+    "看": [
+      "kàn",
+      "看见"
+    ],
+    "见": [
+      "jiàn",
+      "看见"
+    ],
+    "就": [
+      "jiù",
+      "表示很快"
+    ],
+    "跳": [
+      "tiào",
+      "跳舞的跳"
+    ],
+    "他": [
+      "tā",
+      "指男性"
+    ],
+    "起": [
+      "qǐ",
+      "一起的起"
+    ],
+    "话": [
+      "huà",
+      "说话的内容"
+    ],
+    "得": [
+      "de",
+      "补语标记"
+    ],
+    "钟": [
+      "zhōng",
+      "钟表的钟"
+    ],
+    "响": [
+      "xiǎng",
+      "发出声音"
+    ],
+    "立": [
+      "lì",
+      "站立"
+    ],
+    "刻": [
+      "kè",
+      "立刻的刻"
+    ],
+    "跑": [
+      "pǎo",
+      "跑步"
+    ],
+    "殿": [
+      "diàn",
+      "宫殿的殿"
+    ],
+    "鞋": [
+      "xié",
+      "鞋子"
+    ],
+    "留": [
+      "liú",
+      "留下"
+    ],
+    "台": [
+      "tái",
+      "台阶的台"
+    ],
+    "阶": [
+      "jiē",
+      "台阶的阶"
+    ],
+    "第": [
+      "dì",
+      "表示顺序"
+    ],
+    "拿": [
+      "ná",
+      "拿在手里"
+    ],
+    "着": [
+      "zhe",
+      "表示动作状态"
+    ],
+    "找": [
+      "zhǎo",
+      "寻找"
+    ],
+    "走": [
+      "zǒu",
+      "走路"
+    ],
+    "遍": [
+      "biàn",
+      "表示全部次数"
+    ],
+    "最": [
+      "zuì",
+      "程度最高"
+    ],
+    "后": [
+      "hòu",
+      "最后的后"
+    ],
+    "试": [
+      "shì",
+      "尝试"
+    ],
+    "但": [
+      "dàn",
+      "但是的但"
+    ],
+    "太": [
+      "tài",
+      "程度很高"
+    ],
+    "进": [
+      "jìn",
+      "进入"
+    ],
+    "正": [
+      "zhèng",
+      "正好"
+    ],
+    "合": [
+      "hé",
+      "合适的合"
+    ],
+    "适": [
+      "shì",
+      "合适的适"
+    ],
+    "认": [
+      "rèn",
+      "认出"
+    ],
+    "地": [
+      "de",
+      "表示方式"
+    ],
+    "生": [
+      "shēng",
+      "生活的生"
+    ],
+    "活": [
+      "huó",
+      "生活的活"
+    ],
+    "夫": [
+      "fū",
+      "person; husband"
+    ],
+    "寻": [
+      "xún",
+      "look for"
+    ],
+    "勇": [
+      "yǒng",
+      "brave"
+    ],
+    "气": [
+      "qì",
+      "spirit"
+    ],
+    "带": [
+      "dài",
+      "bring"
+    ]
+  },
+  "lines": [
+    {
+      "id": "cinderella-l001",
+      "type": "heading",
+      "text": "灰姑娘",
+      "words": [
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        }
+      ],
+      "translation": "Cinderella"
+    },
+    {
+      "id": "cinderella-l002",
+      "text": "从前，有一个女孩叫辛德瑞拉。",
+      "translation": "Once upon a time, there was a girl named Cinderella.",
+      "words": [
+        {
+          "text": "从前",
+          "pinyin": "cóngqián",
+          "meaning": "once upon a time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a; one"
+        },
+        {
+          "text": "女孩",
+          "pinyin": "nǚhái",
+          "meaning": "girl"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "was called"
+        },
+        {
+          "text": "辛德瑞拉",
+          "pinyin": "Xīn dé ruì lā",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l003",
+      "text": "她很善良，也爱小动物。",
+      "translation": "She was kind and loved little animals.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "善良",
+          "pinyin": "shànliáng",
+          "meaning": "kind"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "爱",
+          "pinyin": "ài",
+          "meaning": "loved"
+        },
+        {
+          "text": "小动物",
+          "pinyin": "xiǎo dòngwù",
+          "meaning": "little animals"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l004",
+      "text": "可是，她的继母和两个姐姐不喜欢她。",
+      "translation": "But her stepmother and two stepsisters did not like her.",
+      "words": [
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "继母",
+          "pinyin": "jìmǔ",
+          "meaning": "stepmother"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "两个",
+          "pinyin": "liǎng ge",
+          "meaning": "two"
+        },
+        {
+          "text": "姐姐",
+          "pinyin": "jiějie",
+          "meaning": "older sisters"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "meaning": "not"
+        },
+        {
+          "text": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning": "like"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l005",
+      "text": "她们常常让她做很多工作。",
+      "translation": "They often made her do a lot of work.",
+      "words": [
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "常常",
+          "pinyin": "chángcháng",
+          "meaning": "often"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "made; told"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "meaning": "do"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "a lot of"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "work"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l006",
+      "text": "她每天打扫房间、洗衣服，还要照顾家里的动物。",
+      "translation": "Every day she cleaned the rooms, washed clothes, and cared for the animals at home.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měitiān",
+          "meaning": "every day"
+        },
+        {
+          "text": "打扫",
+          "pinyin": "dǎsǎo",
+          "meaning": "clean"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "rooms"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "洗",
+          "pinyin": "xǐ",
+          "meaning": "wash"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "meaning": "also"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "had to"
+        },
+        {
+          "text": "照顾",
+          "pinyin": "zhàogù",
+          "meaning": "look after"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiālǐ",
+          "meaning": "at home"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "动物",
+          "pinyin": "dòngwù",
+          "meaning": "animals"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l007",
+      "text": "家里的人都对她很坏。",
+      "translation": "Everyone in the house treated her badly.",
+      "words": [
+        {
+          "text": "家里",
+          "pinyin": "jiālǐ",
+          "meaning": "in the house"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "people"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "对",
+          "pinyin": "duì",
+          "meaning": "toward; to"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "坏",
+          "pinyin": "huài",
+          "meaning": "unkind"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l008",
+      "text": "晚上，她坐在火炉旁边，身上有很多灰。",
+      "translation": "At night, she sat beside the fireplace, with ash all over her.",
+      "words": [
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "at night"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "meaning": "sat"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "火炉",
+          "pinyin": "huǒlú",
+          "meaning": "fireplace"
+        },
+        {
+          "text": "旁边",
+          "pinyin": "pángbiān",
+          "meaning": "beside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "身上",
+          "pinyin": "shēnshang",
+          "meaning": "on her body"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "a lot of"
+        },
+        {
+          "text": "灰",
+          "pinyin": "huī",
+          "meaning": "ash"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l009",
+      "text": "所以，大家叫她灰姑娘。",
+      "translation": "So everyone called her Cinderella.",
+      "words": [
+        {
+          "text": "所以",
+          "pinyin": "suǒyǐ",
+          "meaning": "so"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l010",
+      "text": "一天，王宫里发来一张请帖。",
+      "translation": "One day, an invitation arrived from the royal palace.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "王宫",
+          "pinyin": "wánggōng",
+          "meaning": "royal palace"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "from; in"
+        },
+        {
+          "text": "发来",
+          "pinyin": "fā lái",
+          "meaning": "sent"
+        },
+        {
+          "text": "一张",
+          "pinyin": "yì zhāng",
+          "meaning": "one; a"
+        },
+        {
+          "text": "请帖",
+          "pinyin": "qǐngtiě",
+          "meaning": "invitation"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l011",
+      "text": "王子要办一个舞会，全城的年轻人都可以去。",
+      "translation": "The prince was holding a ball, and all the young people in the city could go.",
+      "words": [
+        {
+          "text": "王子",
+          "pinyin": "wángzǐ",
+          "meaning": "prince"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "was going to"
+        },
+        {
+          "text": "办",
+          "pinyin": "bàn",
+          "meaning": "hold; organize"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "舞会",
+          "pinyin": "wǔhuì",
+          "meaning": "ball; dance party"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "全城",
+          "pinyin": "quán chéng",
+          "meaning": "the whole city"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "年轻人",
+          "pinyin": "niánqīng rén",
+          "meaning": "young people"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "could"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "go"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l012",
+      "text": "灰姑娘也想去，可是继母不让她去。",
+      "translation": "Cinderella wanted to go too, but her stepmother would not let her.",
+      "words": [
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "go"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "继母",
+          "pinyin": "jìmǔ",
+          "meaning": "stepmother"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "meaning": "not"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "let"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "go"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l013",
+      "text": "她只能在家里工作。",
+      "translation": "She could only work at home.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "只能",
+          "pinyin": "zhǐ néng",
+          "meaning": "could only"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiālǐ",
+          "meaning": "at home"
+        },
+        {
+          "text": "工作",
+          "pinyin": "gōngzuò",
+          "meaning": "work"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l014",
+      "text": "她很难过，可是她没有放弃希望。",
+      "translation": "She was very sad, but she did not give up hope.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "难过",
+          "pinyin": "nánguò",
+          "meaning": "sad"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "放弃",
+          "pinyin": "fàngqì",
+          "meaning": "give up"
+        },
+        {
+          "text": "希望",
+          "pinyin": "xīwàng",
+          "meaning": "hope"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l015",
+      "text": "晚上，一只小鸟飞到窗边。",
+      "translation": "That evening, a little bird flew to the window.",
+      "words": [
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "in the evening"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "a"
+        },
+        {
+          "text": "小鸟",
+          "pinyin": "xiǎo niǎo",
+          "meaning": "little bird"
+        },
+        {
+          "text": "飞",
+          "pinyin": "fēi",
+          "meaning": "flew"
+        },
+        {
+          "text": "到",
+          "pinyin": "dào",
+          "meaning": "to"
+        },
+        {
+          "text": "窗边",
+          "pinyin": "chuāngbiān",
+          "meaning": "window"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l016",
+      "text": "一位仙女出现了。",
+      "translation": "A fairy appeared.",
+      "words": [
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "出现",
+          "pinyin": "chūxiàn",
+          "meaning": "appeared"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l017",
+      "text": "她是一个魔法仙女。",
+      "translation": "She was a magical fairy.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "魔法",
+          "pinyin": "mófǎ",
+          "meaning": "magic"
+        },
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l018",
+      "text": "仙女说：“你是一个好孩子，你应该有一个快乐的晚上。”",
+      "translation": "The fairy said, “You are a good girl, and you should have a happy evening.”",
+      "words": [
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "are"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "meaning": "good"
+        },
+        {
+          "text": "孩子",
+          "pinyin": "háizi",
+          "meaning": "child"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "应该",
+          "pinyin": "yīnggāi",
+          "meaning": "should"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "have"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "快乐",
+          "pinyin": "kuàilè",
+          "meaning": "happy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "晚上",
+          "pinyin": "wǎnshang",
+          "meaning": "evening"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l019",
+      "text": "仙女挥动魔法棒，一道光出现了。",
+      "translation": "The fairy waved her magic wand, and a light appeared.",
+      "words": [
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "挥动",
+          "pinyin": "huīdòng",
+          "meaning": "wave"
+        },
+        {
+          "text": "魔法棒",
+          "pinyin": "mófǎ bàng",
+          "meaning": "magic wand"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一道",
+          "pinyin": "yí dào",
+          "meaning": "a beam of"
+        },
+        {
+          "text": "光",
+          "pinyin": "guāng",
+          "meaning": "light"
+        },
+        {
+          "text": "出现",
+          "pinyin": "chūxiàn",
+          "meaning": "appeared"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l020",
+      "text": "一个南瓜变成了一辆漂亮的马车。",
+      "translation": "A pumpkin turned into a beautiful carriage.",
+      "words": [
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "南瓜",
+          "pinyin": "nánguā",
+          "meaning": "pumpkin"
+        },
+        {
+          "text": "变成",
+          "pinyin": "biànchéng",
+          "meaning": "turned into"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一辆",
+          "pinyin": "yí liàng",
+          "meaning": "a"
+        },
+        {
+          "text": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "马车",
+          "pinyin": "mǎchē",
+          "meaning": "carriage"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l021",
+      "text": "几只小动物也变成了马车夫和马。",
+      "translation": "Some little animals also turned into a coachman and horses.",
+      "words": [
+        {
+          "text": "几只",
+          "pinyin": "jǐ zhī",
+          "meaning": "some"
+        },
+        {
+          "text": "小动物",
+          "pinyin": "xiǎo dòngwù",
+          "meaning": "little animals"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "变成",
+          "pinyin": "biànchéng",
+          "meaning": "turned into"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "马车夫",
+          "pinyin": "mǎchēfū",
+          "meaning": "coachman"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "马",
+          "pinyin": "mǎ",
+          "meaning": "horses"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l022",
+      "text": "仙女说：“魔法会在十二点结束，你要在那时回家。”",
+      "translation": "The fairy said, “The magic will end at midnight, and you must go home then.”",
+      "words": [
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "魔法",
+          "pinyin": "mófǎ",
+          "meaning": "magic"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "will"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "十二点",
+          "pinyin": "shí'èr diǎn",
+          "meaning": "twelve o'clock"
+        },
+        {
+          "text": "结束",
+          "pinyin": "jiéshù",
+          "meaning": "end"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "must"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "那时",
+          "pinyin": "nà shí",
+          "meaning": "then"
+        },
+        {
+          "text": "回家",
+          "pinyin": "huíjiā",
+          "meaning": "go home"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l023",
+      "text": "灰姑娘穿上美丽的衣服，坐上马车，去了舞会。",
+      "translation": "Cinderella put on beautiful clothes, got into the carriage, and went to the ball.",
+      "words": [
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "穿上",
+          "pinyin": "chuānshàng",
+          "meaning": "put on"
+        },
+        {
+          "text": "美丽",
+          "pinyin": "měilì",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "坐上",
+          "pinyin": "zuòshàng",
+          "meaning": "got into"
+        },
+        {
+          "text": "马车",
+          "pinyin": "mǎchē",
+          "meaning": "carriage"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "舞会",
+          "pinyin": "wǔhuì",
+          "meaning": "ball"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l024",
+      "text": "宫殿里有很多人，音乐很好听。",
+      "translation": "There were many people in the palace, and the music was lovely.",
+      "words": [
+        {
+          "text": "宫殿",
+          "pinyin": "gōngdiàn",
+          "meaning": "palace"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there were"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "people"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "音乐",
+          "pinyin": "yīnyuè",
+          "meaning": "music"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "好听",
+          "pinyin": "hǎotīng",
+          "meaning": "pleasant to hear"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l025",
+      "text": "王子看见灰姑娘，就想和她跳舞。",
+      "translation": "The prince saw Cinderella and wanted to dance with her.",
+      "words": [
+        {
+          "text": "王子",
+          "pinyin": "wángzǐ",
+          "meaning": "prince"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "with"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaning": "dance"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l026",
+      "text": "他们一起跳舞，也一起说话。",
+      "translation": "They danced together and talked together.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaning": "dance"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "说话",
+          "pinyin": "shuōhuà",
+          "meaning": "talk"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l027",
+      "text": "时间过得很快，十二点钟响了。",
+      "translation": "Time passed quickly, and the clock struck twelve.",
+      "words": [
+        {
+          "text": "时间",
+          "pinyin": "shíjiān",
+          "meaning": "time"
+        },
+        {
+          "text": "过得",
+          "pinyin": "guò de",
+          "meaning": "passed"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "meaning": "very quickly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "十二点",
+          "pinyin": "shí'èr diǎn",
+          "meaning": "twelve o'clock"
+        },
+        {
+          "text": "钟",
+          "pinyin": "zhōng",
+          "meaning": "clock"
+        },
+        {
+          "text": "响",
+          "pinyin": "xiǎng",
+          "meaning": "rang"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l028",
+      "text": "灰姑娘想起仙女的话，立刻跑出宫殿。",
+      "translation": "Cinderella remembered the fairy's words and ran out of the palace at once.",
+      "words": [
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "想起",
+          "pinyin": "xiǎngqǐ",
+          "meaning": "remembered"
+        },
+        {
+          "text": "仙女",
+          "pinyin": "xiānnǚ",
+          "meaning": "fairy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "话",
+          "pinyin": "huà",
+          "meaning": "words"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "立刻",
+          "pinyin": "lìkè",
+          "meaning": "at once"
+        },
+        {
+          "text": "跑出",
+          "pinyin": "pǎochū",
+          "meaning": "ran out of"
+        },
+        {
+          "text": "宫殿",
+          "pinyin": "gōngdiàn",
+          "meaning": "palace"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l029",
+      "text": "一只鞋留在台阶上。",
+      "translation": "One shoe was left on the steps.",
+      "words": [
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "one"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "留在",
+          "pinyin": "liúzài",
+          "meaning": "was left on"
+        },
+        {
+          "text": "台阶",
+          "pinyin": "táijiē",
+          "meaning": "steps"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l030",
+      "text": "第二天，王子拿着鞋，寻找那位姑娘。",
+      "translation": "The next day, the prince carried the shoe and searched for the girl.",
+      "words": [
+        {
+          "text": "第二天",
+          "pinyin": "dì èr tiān",
+          "meaning": "the next day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "王子",
+          "pinyin": "wángzǐ",
+          "meaning": "prince"
+        },
+        {
+          "text": "拿着",
+          "pinyin": "názhe",
+          "meaning": "carried"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "寻找",
+          "pinyin": "xúnzhǎo",
+          "meaning": "searched for"
+        },
+        {
+          "text": "那位",
+          "pinyin": "nà wèi",
+          "meaning": "that"
+        },
+        {
+          "text": "姑娘",
+          "pinyin": "gūniang",
+          "meaning": "young woman"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l031",
+      "text": "他走遍了很多房子，最后来到灰姑娘的家。",
+      "translation": "He visited many houses and finally came to Cinderella's home.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "走遍",
+          "pinyin": "zǒubiàn",
+          "meaning": "visited everywhere"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "房子",
+          "pinyin": "fángzi",
+          "meaning": "houses"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "finally"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l032",
+      "text": "继母和姐姐们都试了鞋，但是鞋太小了。",
+      "translation": "The stepmother and stepsisters all tried the shoe, but it was too small.",
+      "words": [
+        {
+          "text": "继母",
+          "pinyin": "jìmǔ",
+          "meaning": "stepmother"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "姐姐们",
+          "pinyin": "jiějiemen",
+          "meaning": "older sisters"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "试",
+          "pinyin": "shì",
+          "meaning": "tried"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "太",
+          "pinyin": "tài",
+          "meaning": "too"
+        },
+        {
+          "text": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l033",
+      "text": "最后，灰姑娘试了鞋，鞋正好合适。",
+      "translation": "Finally, Cinderella tried the shoe, and it fit perfectly.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "finally"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "灰姑娘",
+          "pinyin": "Huī gūniang",
+          "meaning": "Cinderella"
+        },
+        {
+          "text": "试",
+          "pinyin": "shì",
+          "meaning": "tried"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "鞋",
+          "pinyin": "xié",
+          "meaning": "shoe"
+        },
+        {
+          "text": "正好",
+          "pinyin": "zhènghǎo",
+          "meaning": "just right"
+        },
+        {
+          "text": "合适",
+          "pinyin": "héshì",
+          "meaning": "fit; suitable"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l034",
+      "text": "王子认出了她，他找到了那位姑娘。",
+      "translation": "The prince recognized her: he had found the girl.",
+      "words": [
+        {
+          "text": "王子",
+          "pinyin": "wángzǐ",
+          "meaning": "prince"
+        },
+        {
+          "text": "认出",
+          "pinyin": "rènchū",
+          "meaning": "recognized"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "找到",
+          "pinyin": "zhǎodào",
+          "meaning": "found"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "那位",
+          "pinyin": "nà wèi",
+          "meaning": "that"
+        },
+        {
+          "text": "姑娘",
+          "pinyin": "gūniang",
+          "meaning": "young woman"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l035",
+      "text": "两个人很快乐地生活在一起。",
+      "translation": "The two of them lived happily together.",
+      "words": [
+        {
+          "text": "两个人",
+          "pinyin": "liǎng ge rén",
+          "meaning": "the two people"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "快乐",
+          "pinyin": "kuàilè",
+          "meaning": "happily"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "meaning": "adverb marker"
+        },
+        {
+          "text": "生活",
+          "pinyin": "shēnghuó",
+          "meaning": "lived"
+        },
+        {
+          "text": "在一起",
+          "pinyin": "zài yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "cinderella-l036",
+      "text": "善良和勇气会带来希望。",
+      "translation": "Kindness and courage bring hope.",
+      "words": [
+        {
+          "text": "善良",
+          "pinyin": "shànliáng",
+          "meaning": "kindness"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "勇气",
+          "pinyin": "yǒngqì",
+          "meaning": "courage"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "will"
+        },
+        {
+          "text": "带来",
+          "pinyin": "dàilái",
+          "meaning": "bring"
+        },
+        {
+          "text": "希望",
+          "pinyin": "xīwàng",
+          "meaning": "hope"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

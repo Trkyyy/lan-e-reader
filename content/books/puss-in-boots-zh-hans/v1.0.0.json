@@ -1,0 +1,3519 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "puss-in-boots-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "穿靴子的猫",
+  "englishTitle": "Puss in Boots",
+  "description": "一个年轻人得到了一只聪明的猫。猫穿上靴子，用聪明的办法帮助主人改变生活。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of the traditional Puss in Boots fairy tale.",
+    "review": "Unreviewed draft. Translations, editorial corrections, pinyin, vocabulary, character notes and the A1 target have not been independently reviewed or validated."
+  },
+  "characters": {
+    "穿": [
+      "chuān",
+      "穿衣服或鞋"
+    ],
+    "靴": [
+      "xuē",
+      "长筒鞋"
+    ],
+    "子": [
+      "zi",
+      "常见名词后缀"
+    ],
+    "猫": [
+      "māo",
+      "猫这种动物"
+    ],
+    "从": [
+      "cóng",
+      "从哪里"
+    ],
+    "前": [
+      "qián",
+      "前面"
+    ],
+    "有": [
+      "yǒu",
+      "拥有"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "另": [
+      "lìng",
+      "another"
+    ],
+    "座": [
+      "zuò",
+      "measure word for buildings"
+    ],
+    "位": [
+      "wèi",
+      "人的量词"
+    ],
+    "老": [
+      "lǎo",
+      "年老的"
+    ],
+    "人": [
+      "rén",
+      "人"
+    ],
+    "他": [
+      "tā",
+      "指男性"
+    ],
+    "很": [
+      "hěn",
+      "表示程度"
+    ],
+    "穷": [
+      "qióng",
+      "没有很多钱"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "三": [
+      "sān",
+      "数字三"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "儿": [
+      "ér",
+      "儿子的儿"
+    ],
+    "最": [
+      "zuì",
+      "程度最高"
+    ],
+    "小": [
+      "xiǎo",
+      "尺寸不大"
+    ],
+    "的": [
+      "de",
+      "表示修饰关系"
+    ],
+    "叫": [
+      "jiào",
+      "名字叫"
+    ],
+    "杰": [
+      "jié",
+      "名字用字"
+    ],
+    "克": [
+      "kè",
+      "名字用字"
+    ],
+    "父": [
+      "fù",
+      "父亲的父"
+    ],
+    "亲": [
+      "qīn",
+      "亲人的亲"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "世": [
+      "shì",
+      "世界的世"
+    ],
+    "后": [
+      "hòu",
+      "之后"
+    ],
+    "留": [
+      "liú",
+      "留下"
+    ],
+    "下": [
+      "xià",
+      "下面"
+    ],
+    "了": [
+      "le",
+      "表示动作完成或变化"
+    ],
+    "只": [
+      "zhī",
+      "动物的量词"
+    ],
+    "这": [
+      "zhè",
+      "指示词"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "所": [
+      "suǒ",
+      "表示处所"
+    ],
+    "得": [
+      "děi",
+      "必须"
+    ],
+    "到": [
+      "dào",
+      "看见"
+    ],
+    "全": [
+      "quán",
+      "全部"
+    ],
+    "部": [
+      "bù",
+      "部分的部"
+    ],
+    "东": [
+      "dōng",
+      "东西的东"
+    ],
+    "西": [
+      "xī",
+      "东西的西"
+    ],
+    "哥": [
+      "gē",
+      "哥哥的哥"
+    ],
+    "分": [
+      "fēn",
+      "分开的分"
+    ],
+    "面": [
+      "miàn",
+      "表面的面"
+    ],
+    "包": [
+      "bāo",
+      "面包的包"
+    ],
+    "驴": [
+      "lǘ",
+      "驴这种动物"
+    ],
+    "看": [
+      "kàn",
+      "看见"
+    ],
+    "着": [
+      "zhe",
+      "表示动作状态"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "你": [
+      "nǐ",
+      "第二人称"
+    ],
+    "可": [
+      "kě",
+      "可以的可"
+    ],
+    "以": [
+      "yǐ",
+      "用来连接"
+    ],
+    "帮": [
+      "bāng",
+      "帮助"
+    ],
+    "我": [
+      "wǒ",
+      "第一人称"
+    ],
+    "吗": [
+      "ma",
+      "疑问语气词"
+    ],
+    "点": [
+      "diǎn",
+      "点头的点"
+    ],
+    "头": [
+      "tóu",
+      "头部"
+    ],
+    "请": [
+      "qǐng",
+      "请求"
+    ],
+    "给": [
+      "gěi",
+      "给予"
+    ],
+    "双": [
+      "shuāng",
+      "一对"
+    ],
+    "袋": [
+      "dài",
+      "袋子的袋"
+    ],
+    "不": [
+      "bù",
+      "表示否定"
+    ],
+    "明": [
+      "míng",
+      "聪明的明"
+    ],
+    "白": [
+      "bai",
+      "白色的白"
+    ],
+    "但": [
+      "dàn",
+      "但是的但"
+    ],
+    "还": [
+      "hái",
+      "仍然"
+    ],
+    "它": [
+      "tā",
+      "指动物或物品"
+    ],
+    "上": [
+      "shàng",
+      "上面的上"
+    ],
+    "起": [
+      "qǐ",
+      "起来的起"
+    ],
+    "来": [
+      "lái",
+      "来到"
+    ],
+    "神": [
+      "shén",
+      "神奇的神"
+    ],
+    "气": [
+      "qì",
+      "气派的气"
+    ],
+    "现": [
+      "xiàn",
+      "现在的现"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "计": [
+      "jì",
+      "计划的计"
+    ],
+    "划": [
+      "huà",
+      "计划的划"
+    ],
+    "先": [
+      "xiān",
+      "首先"
+    ],
+    "抓": [
+      "zhuā",
+      "用手捉"
+    ],
+    "几": [
+      "jǐ",
+      "一些"
+    ],
+    "兔": [
+      "tù",
+      "兔子"
+    ],
+    "然": [
+      "rán",
+      "然后的然"
+    ],
+    "把": [
+      "bǎ",
+      "处置词"
+    ],
+    "们": [
+      "men",
+      "表示复数"
+    ],
+    "送": [
+      "sòng",
+      "送给"
+    ],
+    "国": [
+      "guó",
+      "国家"
+    ],
+    "王": [
+      "wáng",
+      "国王"
+    ],
+    "天": [
+      "tiān",
+      "日子或天空"
+    ],
+    "放": [
+      "fàng",
+      "放置"
+    ],
+    "进": [
+      "jìn",
+      "进入"
+    ],
+    "里": [
+      "lǐ",
+      "里面"
+    ],
+    "见": [
+      "jiàn",
+      "见面的见"
+    ],
+    "主": [
+      "zhǔ",
+      "主人"
+    ],
+    "您": [
+      "nín",
+      "礼貌的你"
+    ],
+    "高": [
+      "gāo",
+      "高度高"
+    ],
+    "兴": [
+      "xìng",
+      "高兴的兴"
+    ],
+    "谢": [
+      "xiè",
+      "谢谢的谢"
+    ],
+    "真": [
+      "zhēn",
+      "真的"
+    ],
+    "聪": [
+      "cōng",
+      "聪明的聪"
+    ],
+    "又": [
+      "yòu",
+      "再一次"
+    ],
+    "鸟": [
+      "niǎo",
+      "鸟类"
+    ],
+    "也": [
+      "yě",
+      "表示同样"
+    ],
+    "问": [
+      "wèn",
+      "提出问题"
+    ],
+    "谁": [
+      "shéi",
+      "哪一个人"
+    ],
+    "想": [
+      "xiǎng",
+      "希望或思考"
+    ],
+    "会": [
+      "huì",
+      "表示将来"
+    ],
+    "重": [
+      "zhòng",
+      "重要的重"
+    ],
+    "要": [
+      "yào",
+      "想要"
+    ],
+    "马": [
+      "mǎ",
+      "名字用字"
+    ],
+    "出": [
+      "chū",
+      "出去"
+    ],
+    "门": [
+      "mén",
+      "门"
+    ],
+    "好": [
+      "hǎo",
+      "好的"
+    ],
+    "衣": [
+      "yī",
+      "衣服的衣"
+    ],
+    "服": [
+      "fu",
+      "衣服的服"
+    ],
+    "坐": [
+      "zuò",
+      "坐下"
+    ],
+    "车": [
+      "chē",
+      "车辆"
+    ],
+    "跑": [
+      "pǎo",
+      "跑步"
+    ],
+    "那": [
+      "nà",
+      "指示词"
+    ],
+    "边": [
+      "biān",
+      "附近"
+    ],
+    "房": [
+      "fáng",
+      "房子的房"
+    ],
+    "片": [
+      "piàn",
+      "量词"
+    ],
+    "美": [
+      "měi",
+      "美丽"
+    ],
+    "丽": [
+      "lì",
+      "美丽的丽"
+    ],
+    "田": [
+      "tián",
+      "田地"
+    ],
+    "地": [
+      "dì",
+      "土地"
+    ],
+    "些": [
+      "xiē",
+      "一些"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "听": [
+      "tīng",
+      "听见"
+    ],
+    "惊": [
+      "jīng",
+      "惊讶的惊"
+    ],
+    "讶": [
+      "yà",
+      "惊讶的讶"
+    ],
+    "没": [
+      "méi",
+      "没有的没"
+    ],
+    "太": [
+      "tài",
+      "程度很高"
+    ],
+    "多": [
+      "duō",
+      "数量大"
+    ],
+    "过": [
+      "guò",
+      "过着"
+    ],
+    "条": [
+      "tiáo",
+      "细长物的量词"
+    ],
+    "河": [
+      "hé",
+      "河流"
+    ],
+    "等": [
+      "děng",
+      "等待"
+    ],
+    "停": [
+      "tíng",
+      "停止"
+    ],
+    "水": [
+      "shuǐ",
+      "水"
+    ],
+    "洗": [
+      "xǐ",
+      "清洗"
+    ],
+    "澡": [
+      "zǎo",
+      "洗澡的澡"
+    ],
+    "时": [
+      "shí",
+      "时间"
+    ],
+    "大": [
+      "dà",
+      "尺寸大"
+    ],
+    "声": [
+      "shēng",
+      "声音"
+    ],
+    "喊": [
+      "hǎn",
+      "大声叫"
+    ],
+    "救": [
+      "jiù",
+      "帮助脱离危险"
+    ],
+    "偷": [
+      "tōu",
+      "偷走"
+    ],
+    "走": [
+      "zǒu",
+      "离开"
+    ],
+    "让": [
+      "ràng",
+      "要求或允许"
+    ],
+    "拿": [
+      "ná",
+      "拿在手里"
+    ],
+    "干": [
+      "gān",
+      "干净的干"
+    ],
+    "净": [
+      "jìng",
+      "干净的净"
+    ],
+    "什": [
+      "shén",
+      "什么的什"
+    ],
+    "么": [
+      "me",
+      "什么的么"
+    ],
+    "就": [
+      "jiù",
+      "表示很快"
+    ],
+    "城": [
+      "chéng",
+      "城市或城堡"
+    ],
+    "堡": [
+      "bǎo",
+      "城堡的堡"
+    ],
+    "变": [
+      "biàn",
+      "变化"
+    ],
+    "成": [
+      "chéng",
+      "成为"
+    ],
+    "鼠": [
+      "shǔ",
+      "老鼠"
+    ],
+    "魔": [
+      "mó",
+      "魔法的魔"
+    ],
+    "法": [
+      "fǎ",
+      "方法或魔法"
+    ],
+    "师": [
+      "shī",
+      "老师或大师"
+    ],
+    "办": [
+      "bàn",
+      "办法的办"
+    ],
+    "笑": [
+      "xiào",
+      "笑"
+    ],
+    "容": [
+      "róng",
+      "容易的容"
+    ],
+    "易": [
+      "yì",
+      "容易的易"
+    ],
+    "此": [
+      "cǐ",
+      "从此的此"
+    ],
+    "朋": [
+      "péng",
+      "朋友的朋"
+    ],
+    "友": [
+      "yǒu",
+      "朋友的友"
+    ],
+    "幸": [
+      "xìng",
+      "幸福的幸"
+    ],
+    "福": [
+      "fú",
+      "幸福的福"
+    ],
+    "生": [
+      "shēng",
+      "生活的生"
+    ],
+    "活": [
+      "huó",
+      "生活的活"
+    ],
+    "温": [
+      "wēn",
+      "温暖的温"
+    ],
+    "暖": [
+      "nuǎn",
+      "温暖的暖"
+    ],
+    "家": [
+      "jiā",
+      "家庭或房屋"
+    ],
+    "间": [
+      "jiān",
+      "room; measure word for rooms"
+    ],
+    "二": [
+      "èr",
+      "two"
+    ],
+    "喜": [
+      "xǐ",
+      "like; joy"
+    ],
+    "欢": [
+      "huān",
+      "joy; used in 喜欢"
+    ],
+    "名": [
+      "míng",
+      "name"
+    ],
+    "字": [
+      "zì",
+      "character; name"
+    ],
+    "吧": [
+      "ba",
+      "suggestion particle"
+    ],
+    "答": [
+      "dā",
+      "answer"
+    ],
+    "应": [
+      "yìng",
+      "respond"
+    ],
+    "住": [
+      "zhù",
+      "stay; hold"
+    ],
+    "助": [
+      "zhù",
+      "help"
+    ],
+    "勇": [
+      "yǒng",
+      "brave"
+    ],
+    "找": [
+      "zhǎo",
+      "find"
+    ],
+    "新": [
+      "xīn",
+      "new"
+    ],
+    "机": [
+      "jī",
+      "opportunity"
+    ]
+  },
+  "lines": [
+    {
+      "id": "puss-l001",
+      "type": "heading",
+      "text": "穿靴子的猫",
+      "words": [
+        {
+          "text": "穿靴子的猫",
+          "pinyin": "Chuān xuēzi de māo",
+          "meaning": "Puss in Boots"
+        }
+      ],
+      "translation": "Puss in Boots"
+    },
+    {
+      "id": "puss-l002",
+      "text": "从前，有一位老人和三个儿子。",
+      "translation": "Once upon a time, there was an old man and his three sons.",
+      "words": [
+        {
+          "text": "从前",
+          "pinyin": "cóngqián",
+          "meaning": "once upon a time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "an; one"
+        },
+        {
+          "text": "老人",
+          "pinyin": "lǎorén",
+          "meaning": "old man"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "三个",
+          "pinyin": "sān ge",
+          "meaning": "three"
+        },
+        {
+          "text": "儿子",
+          "pinyin": "érzi",
+          "meaning": "sons"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l003",
+      "text": "他很穷。",
+      "translation": "He was very poor.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "穷",
+          "pinyin": "qióng",
+          "meaning": "poor"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l004",
+      "text": "老人去世后，把东西留给了三个儿子。",
+      "translation": "After the old man died, he left his things to his three sons.",
+      "words": [
+        {
+          "text": "老人",
+          "pinyin": "lǎorén",
+          "meaning": "old man"
+        },
+        {
+          "text": "去世",
+          "pinyin": "qùshì",
+          "meaning": "die"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object marker"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "things"
+        },
+        {
+          "text": "留给",
+          "pinyin": "liúgěi",
+          "meaning": "leave to"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "三个",
+          "pinyin": "sān ge",
+          "meaning": "three"
+        },
+        {
+          "text": "儿子",
+          "pinyin": "érzi",
+          "meaning": "sons"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l005",
+      "text": "大儿子得到了一间房子。",
+      "translation": "The oldest son got a house.",
+      "words": [
+        {
+          "text": "大儿子",
+          "pinyin": "dà érzi",
+          "meaning": "oldest son"
+        },
+        {
+          "text": "得到",
+          "pinyin": "dédào",
+          "meaning": "got"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一间",
+          "pinyin": "yì jiān",
+          "meaning": "a"
+        },
+        {
+          "text": "房子",
+          "pinyin": "fángzi",
+          "meaning": "house"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l006",
+      "text": "二儿子得到了一头驴。",
+      "translation": "The second son got a donkey.",
+      "words": [
+        {
+          "text": "二儿子",
+          "pinyin": "èr érzi",
+          "meaning": "second son"
+        },
+        {
+          "text": "得到",
+          "pinyin": "dédào",
+          "meaning": "got"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一头",
+          "pinyin": "yì tóu",
+          "meaning": "a"
+        },
+        {
+          "text": "驴",
+          "pinyin": "lǘ",
+          "meaning": "donkey"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l007",
+      "text": "最小的儿子马克只得到了一只猫。",
+      "translation": "The youngest son, Mark, got only a cat.",
+      "words": [
+        {
+          "text": "最小",
+          "pinyin": "zuì xiǎo",
+          "meaning": "youngest"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "儿子",
+          "pinyin": "érzi",
+          "meaning": "son"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "只",
+          "pinyin": "zhǐ",
+          "meaning": "only"
+        },
+        {
+          "text": "得到",
+          "pinyin": "dédào",
+          "meaning": "got"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "a"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l008",
+      "text": "马克看着猫，说：“你可以帮我吗？”",
+      "translation": "Mark looked at the cat and said, “Can you help me?”",
+      "words": [
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "看着",
+          "pinyin": "kànzhe",
+          "meaning": "looked at"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "can"
+        },
+        {
+          "text": "帮",
+          "pinyin": "bāng",
+          "meaning": "help"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "me"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "meaning": "question particle"
+        },
+        {
+          "text": "？”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l009",
+      "text": "猫点了点头，说：“请给我一双靴子和一个袋子。”",
+      "translation": "The cat nodded and said, “Please give me a pair of boots and a bag.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "meaning": "nod"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "meaning": "a little"
+        },
+        {
+          "text": "头",
+          "pinyin": "tóu",
+          "meaning": "head"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "please"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "give"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "me"
+        },
+        {
+          "text": "一双",
+          "pinyin": "yì shuāng",
+          "meaning": "a pair of"
+        },
+        {
+          "text": "靴子",
+          "pinyin": "xuēzi",
+          "meaning": "boots"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "袋子",
+          "pinyin": "dàizi",
+          "meaning": "bag"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l010",
+      "text": "马克不明白，但还是给了它靴子和袋子。",
+      "translation": "Mark did not understand, but he gave the cat boots and a bag.",
+      "words": [
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "不",
+          "pinyin": "bù",
+          "meaning": "not"
+        },
+        {
+          "text": "明白",
+          "pinyin": "míngbai",
+          "meaning": "understand"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但",
+          "pinyin": "dàn",
+          "meaning": "but"
+        },
+        {
+          "text": "还是",
+          "pinyin": "háishi",
+          "meaning": "still"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "gave"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "靴子",
+          "pinyin": "xuēzi",
+          "meaning": "boots"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "袋子",
+          "pinyin": "dàizi",
+          "meaning": "bag"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l011",
+      "text": "猫穿上靴子，看起来很神气。",
+      "translation": "The cat put on the boots and looked very grand.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "穿上",
+          "pinyin": "chuānshàng",
+          "meaning": "put on"
+        },
+        {
+          "text": "靴子",
+          "pinyin": "xuēzi",
+          "meaning": "boots"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看起来",
+          "pinyin": "kànqǐlái",
+          "meaning": "looked"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "神气",
+          "pinyin": "shénqì",
+          "meaning": "grand; smart"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l012",
+      "text": "它说：“现在，我有一个计划。”",
+      "translation": "It said, “Now I have a plan.”",
+      "words": [
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "现在",
+          "pinyin": "xiànzài",
+          "meaning": "now"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "I"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "have"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "计划",
+          "pinyin": "jìhuà",
+          "meaning": "plan"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l013",
+      "text": "猫先抓了几只兔子，然后把它们送给国王。",
+      "translation": "First, the cat caught some rabbits and then gave them to the king.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "meaning": "first"
+        },
+        {
+          "text": "抓",
+          "pinyin": "zhuā",
+          "meaning": "catch"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "几只",
+          "pinyin": "jǐ zhī",
+          "meaning": "some"
+        },
+        {
+          "text": "兔子",
+          "pinyin": "tùzi",
+          "meaning": "rabbits"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "然后",
+          "pinyin": "ránhòu",
+          "meaning": "then"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object marker"
+        },
+        {
+          "text": "它们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "送给",
+          "pinyin": "sònggěi",
+          "meaning": "gave to"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l014",
+      "text": "几天后，猫抓到了一只兔子。",
+      "translation": "A few days later, the cat caught a rabbit.",
+      "words": [
+        {
+          "text": "几天后",
+          "pinyin": "jǐ tiān hòu",
+          "meaning": "a few days later"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "抓到",
+          "pinyin": "zhuādào",
+          "meaning": "caught"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "a"
+        },
+        {
+          "text": "兔子",
+          "pinyin": "tùzi",
+          "meaning": "rabbit"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l015",
+      "text": "它把兔子放进袋子里，去见国王。",
+      "translation": "It put the rabbit into the bag and went to see the king.",
+      "words": [
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object marker"
+        },
+        {
+          "text": "兔子",
+          "pinyin": "tùzi",
+          "meaning": "rabbit"
+        },
+        {
+          "text": "放进",
+          "pinyin": "fàngjìn",
+          "meaning": "put into"
+        },
+        {
+          "text": "袋子",
+          "pinyin": "dàizi",
+          "meaning": "bag"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "meaning": "see"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l016",
+      "text": "猫说：“这是我的主人送给您的兔子。”",
+      "translation": "The cat said, “This is a rabbit from my master for you.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "meaning": "this"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "is"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "my"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "送给",
+          "pinyin": "sònggěi",
+          "meaning": "sent to"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "meaning": "you (polite)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "兔子",
+          "pinyin": "tùzi",
+          "meaning": "rabbit"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l017",
+      "text": "国王很高兴，说：“谢谢你！”",
+      "translation": "The king was very pleased and said, “Thank you!”",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "高兴",
+          "pinyin": "gāoxìng",
+          "meaning": "pleased"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "thank you"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l018",
+      "text": "国王也很喜欢这只聪明的猫。",
+      "translation": "The king also liked the clever cat very much.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning": "liked"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "meaning": "this"
+        },
+        {
+          "text": "只",
+          "pinyin": "zhī",
+          "meaning": "classifier for animals"
+        },
+        {
+          "text": "聪明",
+          "pinyin": "cōngming",
+          "meaning": "clever"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l019",
+      "text": "国王问：“你的主人是谁？”",
+      "translation": "The king asked, “Who is your master?”",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "meaning": "asked"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "your"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "is"
+        },
+        {
+          "text": "谁",
+          "pinyin": "shéi",
+          "meaning": "who"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l020",
+      "text": "猫想了一会儿，说：“他是一位很重要的人。”",
+      "translation": "The cat thought for a moment and said, “He is a very important person.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "thought"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一会儿",
+          "pinyin": "yíhuìr",
+          "meaning": "a moment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "is"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "重要",
+          "pinyin": "zhòngyào",
+          "meaning": "important"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "person"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l021",
+      "text": "他叫马克，国王很想见见这位主人。",
+      "translation": "His name is Mark, and the king very much wanted to meet this master.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "is called"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "见见",
+          "pinyin": "jiànjian",
+          "meaning": "meet"
+        },
+        {
+          "text": "这位",
+          "pinyin": "zhè wèi",
+          "meaning": "this"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l022",
+      "text": "一天，国王要出门，猫请他去看那边的房子。",
+      "translation": "One day, the king was going out, and the cat invited him to look at a house nearby.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "was going to"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chūmén",
+          "meaning": "go out"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "invited"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "to go"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "meaning": "look at"
+        },
+        {
+          "text": "那边",
+          "pinyin": "nàbiān",
+          "meaning": "over there"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "房子",
+          "pinyin": "fángzi",
+          "meaning": "house"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l023",
+      "text": "国王看见一片美丽的田地。",
+      "translation": "The king saw a beautiful field.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "一片",
+          "pinyin": "yí piàn",
+          "meaning": "a stretch of"
+        },
+        {
+          "text": "美丽",
+          "pinyin": "měilì",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "田地",
+          "pinyin": "tiándì",
+          "meaning": "field"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l024",
+      "text": "猫说：“这些田地都是我的主人马克的。”",
+      "translation": "The cat said, “All these fields belong to my master, Mark.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这些",
+          "pinyin": "zhèxiē",
+          "meaning": "these"
+        },
+        {
+          "text": "田地",
+          "pinyin": "tiándì",
+          "meaning": "fields"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "belong to"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "my"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l025",
+      "text": "国王听了很惊讶，但没有问太多。",
+      "translation": "The king was surprised to hear this, but he did not ask too many questions.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "听了",
+          "pinyin": "tīng le",
+          "meaning": "after hearing"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "惊讶",
+          "pinyin": "jīngyà",
+          "meaning": "surprised"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但",
+          "pinyin": "dàn",
+          "meaning": "but"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "meaning": "ask"
+        },
+        {
+          "text": "太多",
+          "pinyin": "tài duō",
+          "meaning": "too much"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l026",
+      "text": "猫又过了一会儿，请国王和马克来到一条河边。",
+      "translation": "After a little while, the cat asked the king and Mark to come to a river.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "meaning": "again"
+        },
+        {
+          "text": "过",
+          "pinyin": "guò",
+          "meaning": "pass"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一会儿",
+          "pinyin": "yíhuìr",
+          "meaning": "a little while"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "asked"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "come to"
+        },
+        {
+          "text": "一条",
+          "pinyin": "yì tiáo",
+          "meaning": "a"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hébiān",
+          "meaning": "riverside"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l027",
+      "text": "猫说：“请您在这里等一等。”",
+      "translation": "The cat said, “Please wait here for a moment.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "please"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "meaning": "you (polite)"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "at"
+        },
+        {
+          "text": "这里",
+          "pinyin": "zhèlǐ",
+          "meaning": "here"
+        },
+        {
+          "text": "等一等",
+          "pinyin": "děng yì děng",
+          "meaning": "wait a moment"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l028",
+      "text": "国王和马克停了下来。",
+      "translation": "The king and Mark stopped.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "停",
+          "pinyin": "tíng",
+          "meaning": "stop"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "下来",
+          "pinyin": "xiàlái",
+          "meaning": "indicates coming to a stop"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l029",
+      "text": "猫把主人的衣服放在水里。",
+      "translation": "The cat put its master's clothes into the water.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object marker"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "放在",
+          "pinyin": "fàngzài",
+          "meaning": "put into"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "meaning": "water"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l030",
+      "text": "猫说：“我的主人在河里洗澡。”",
+      "translation": "The cat said, “My master is bathing in the river.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "my"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "is"
+        },
+        {
+          "text": "河里",
+          "pinyin": "hélǐ",
+          "meaning": "in the river"
+        },
+        {
+          "text": "洗澡",
+          "pinyin": "xǐzǎo",
+          "meaning": "bathing"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l031",
+      "text": "这时，国王看到了河边的衣服。",
+      "translation": "Just then, the king saw the clothes beside the river.",
+      "words": [
+        {
+          "text": "这时",
+          "pinyin": "zhèshí",
+          "meaning": "just then"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàndào",
+          "meaning": "saw"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hébiān",
+          "meaning": "beside the river"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l032",
+      "text": "猫大声喊：“救救我的主人！",
+      "translation": "The cat shouted, “Help my master!",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "大声",
+          "pinyin": "dàshēng",
+          "meaning": "loudly"
+        },
+        {
+          "text": "喊",
+          "pinyin": "hǎn",
+          "meaning": "shouted"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "救救",
+          "pinyin": "jiùjiu",
+          "meaning": "please help"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "my"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "！"
+        }
+      ],
+      "sourcePassageId": "puss-l032"
+    },
+    {
+      "id": "puss-l032-2",
+      "text": "有人偷走了他的衣服！”",
+      "translation": "Someone has stolen his clothes!”",
+      "sourcePassageId": "puss-l032",
+      "words": [
+        {
+          "text": "有人",
+          "pinyin": "yǒu rén",
+          "meaning": "someone"
+        },
+        {
+          "text": "偷走",
+          "pinyin": "tōuzǒu",
+          "meaning": "stole"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l033",
+      "text": "国王让人拿来干净的衣服，给马克穿上。",
+      "translation": "The king had someone bring clean clothes for Mark to put on.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "had someone"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "person"
+        },
+        {
+          "text": "拿来",
+          "pinyin": "nálái",
+          "meaning": "bring"
+        },
+        {
+          "text": "干净",
+          "pinyin": "gānjìng",
+          "meaning": "clean"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "for"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "穿上",
+          "pinyin": "chuānshàng",
+          "meaning": "put on"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l034",
+      "text": "猫说：“谢谢国王，您救了我的主人。”",
+      "translation": "The cat said, “Thank you, King; you have saved my master.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "谢谢",
+          "pinyin": "xièxie",
+          "meaning": "thank you"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "meaning": "you (polite)"
+        },
+        {
+          "text": "救",
+          "pinyin": "jiù",
+          "meaning": "saved"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "my"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l035",
+      "text": "国王问：“你的主人叫什么名字？”",
+      "translation": "The king asked, “What is your master's name?”",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "问",
+          "pinyin": "wèn",
+          "meaning": "asked"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "your"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "master"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "is called"
+        },
+        {
+          "text": "什么",
+          "pinyin": "shénme",
+          "meaning": "what"
+        },
+        {
+          "text": "名字",
+          "pinyin": "míngzi",
+          "meaning": "name"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l036",
+      "text": "猫说：“他叫马克。”",
+      "translation": "The cat said, “His name is Mark.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "is called"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l037",
+      "text": "国王说：“我很想见见他。”",
+      "translation": "The king said, “I would very much like to meet him.”",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "I"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "would like"
+        },
+        {
+          "text": "见见",
+          "pinyin": "jiànjian",
+          "meaning": "meet"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l038",
+      "text": "猫说：“那就请他去您的城堡吧。”",
+      "translation": "The cat said, “Then please invite him to your castle.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "那",
+          "pinyin": "nà",
+          "meaning": "then"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "invite"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "go"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "meaning": "your (polite)"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "meaning": "suggestion particle"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l039",
+      "text": "国王点点头，答应了。",
+      "translation": "The king nodded and agreed.",
+      "words": [
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "点点头",
+          "pinyin": "diǎndiǎntóu",
+          "meaning": "nodded"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "答应",
+          "pinyin": "dāying",
+          "meaning": "agreed"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l040",
+      "text": "猫跑到另一座城堡前面，说：“大人来了。”",
+      "translation": "The cat ran to the front of another castle and said, “The great man has arrived.”",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "跑到",
+          "pinyin": "pǎodào",
+          "meaning": "ran to"
+        },
+        {
+          "text": "另一座",
+          "pinyin": "lìng yí zuò",
+          "meaning": "another"
+        },
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "前面",
+          "pinyin": "qiánmiàn",
+          "meaning": "in front"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "大人",
+          "pinyin": "dàrén",
+          "meaning": "great man; lord"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "is coming"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change particle"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l041",
+      "text": "城堡主人是一个很大的魔法师。",
+      "translation": "The castle's owner was a very powerful magician.",
+      "words": [
+        {
+          "text": "城堡",
+          "pinyin": "chéngbǎo",
+          "meaning": "castle"
+        },
+        {
+          "text": "主人",
+          "pinyin": "zhǔrén",
+          "meaning": "owner"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": "great; powerful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "魔法师",
+          "pinyin": "mófǎshī",
+          "meaning": "magician"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l042",
+      "text": "猫想了一个办法。",
+      "translation": "The cat thought of a plan.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "thought of"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "办法",
+          "pinyin": "bànfǎ",
+          "meaning": "plan; way"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l043",
+      "text": "它说：“您可以变成一只小老鼠吗？”",
+      "translation": "It said, “Can you turn into a little mouse?”",
+      "words": [
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "您",
+          "pinyin": "nín",
+          "meaning": "you (polite)"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "can"
+        },
+        {
+          "text": "变成",
+          "pinyin": "biànchéng",
+          "meaning": "turn into"
+        },
+        {
+          "text": "一只",
+          "pinyin": "yì zhī",
+          "meaning": "a"
+        },
+        {
+          "text": "小老鼠",
+          "pinyin": "xiǎo lǎoshǔ",
+          "meaning": "little mouse"
+        },
+        {
+          "text": "吗",
+          "pinyin": "ma",
+          "meaning": "question particle"
+        },
+        {
+          "text": "？"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l044",
+      "text": "魔法师笑了起来，说：“这很容易。”",
+      "translation": "The magician laughed and said, “That is very easy.”",
+      "words": [
+        {
+          "text": "魔法师",
+          "pinyin": "mófǎshī",
+          "meaning": "magician"
+        },
+        {
+          "text": "笑",
+          "pinyin": "xiào",
+          "meaning": "laughed"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "起来",
+          "pinyin": "qǐlái",
+          "meaning": "began to"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "meaning": "this"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "容易",
+          "pinyin": "róngyì",
+          "meaning": "easy"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "puss-l045",
+      "text": "魔法师变成了小老鼠。",
+      "translation": "The magician turned into a little mouse.",
+      "words": [
+        {
+          "text": "魔法师",
+          "pinyin": "mófǎshī",
+          "meaning": "magician"
+        },
+        {
+          "text": "变成",
+          "pinyin": "biànchéng",
+          "meaning": "turned into"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "小老鼠",
+          "pinyin": "xiǎo lǎoshǔ",
+          "meaning": "little mouse"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l046",
+      "text": "猫看到小老鼠，就跑过去抓住了它。",
+      "translation": "When the cat saw the little mouse, it ran over and caught it.",
+      "words": [
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàndào",
+          "meaning": "saw"
+        },
+        {
+          "text": "小老鼠",
+          "pinyin": "xiǎo lǎoshǔ",
+          "meaning": "little mouse"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "跑过去",
+          "pinyin": "pǎo guòqù",
+          "meaning": "ran over"
+        },
+        {
+          "text": "抓住",
+          "pinyin": "zhuāzhù",
+          "meaning": "caught"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l047",
+      "text": "从此以后，猫和马克成了好朋友。",
+      "translation": "From then on, the cat and Mark became good friends.",
+      "words": [
+        {
+          "text": "从此以后",
+          "pinyin": "cóngcǐ yǐhòu",
+          "meaning": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "成了",
+          "pinyin": "chéng le",
+          "meaning": "became"
+        },
+        {
+          "text": "好朋友",
+          "pinyin": "hǎo péngyou",
+          "meaning": "good friends"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l048",
+      "text": "马克过上了幸福的生活，猫也有了一个温暖的家。",
+      "translation": "Mark began a happy life, and the cat also had a warm home.",
+      "words": [
+        {
+          "text": "马克",
+          "pinyin": "Mǎkè",
+          "meaning": "Mark"
+        },
+        {
+          "text": "过上",
+          "pinyin": "guòshàng",
+          "meaning": "begin to live"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "幸福",
+          "pinyin": "xìngfú",
+          "meaning": "happy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "生活",
+          "pinyin": "shēnghuó",
+          "meaning": "life"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "猫",
+          "pinyin": "māo",
+          "meaning": "cat"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "had"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change particle"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "温暖",
+          "pinyin": "wēnnuǎn",
+          "meaning": "warm"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "puss-l049",
+      "text": "聪明和勇气可以帮助人们找到新的机会。",
+      "translation": "Cleverness and courage can help people find new opportunities.",
+      "words": [
+        {
+          "text": "聪明",
+          "pinyin": "cōngming",
+          "meaning": "cleverness"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "勇气",
+          "pinyin": "yǒngqì",
+          "meaning": "courage"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "can"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "help"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "找到",
+          "pinyin": "zhǎodào",
+          "meaning": "find"
+        },
+        {
+          "text": "新",
+          "pinyin": "xīn",
+          "meaning": "new"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "机会",
+          "pinyin": "jīhuì",
+          "meaning": "opportunities"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

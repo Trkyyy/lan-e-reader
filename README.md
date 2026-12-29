@@ -41,8 +41,8 @@ headings, and ending sentences appear as ordinary story lines. The first
 sentence from each source passage keeps that passage's
 stable ID so saved reading positions continue to resolve.
 The Mandarin books also contain contextual pinyin and character explanations.
-Irish words have explicit spacing and no pronunciation guide. The Dracula and
-El Cadejo Chinese texts were supplied by the user. Their English translations,
+Irish words have explicit spacing and no pronunciation guide. The Chinese
+stories were supplied by the user. Their English translations,
 word segmentation, word meanings, pinyin
 and character notes are labeled unreviewed drafts; requested A1 levels are not
 validated. No external dictionary data is included.
@@ -50,9 +50,10 @@ validated. No external dictionary data is included.
 To publish a revision, add a new versioned book file and update its catalog
 entry. Preserve existing book and line IDs so saved positions continue to work;
 changing or removing IDs requires an explicit migration. Keep historical
-versions as separate files. `npm run validate` checks the catalog and every
-book file, including historical versions, but cannot establish linguistic
-accuracy.
+versions as separate files. The `content/books/raw` directory is for unmodified
+input files and is not included in the published-book validation.
+`npm run validate` checks the catalog and every versioned book file, including
+historical versions, but cannot establish linguistic accuracy.
 
 The last-read story, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device

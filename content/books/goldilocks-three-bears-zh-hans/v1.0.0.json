@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "goldilocks-three-bears-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "金发姑娘和三只熊",
+  "englishTitle": "Goldilocks and the Three Bears",
+  "description": "一个金头发的小女孩走进森林里的熊家。她吃了他们的粥，坐了他们的椅子，还睡在他们的床上。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of the traditional Goldilocks and the Three Bears fairy tale.",
+    "review": "Unreviewed draft. The A1 level and all language annotations have not been independently validated. Imported annotations and structural edits remain unreviewed."
+  },
+  "characters": {
+    "金": [
+      "jīn",
+      "金子的金"
+    ],
+    "发": [
+      "fā / fà",
+      "fā: issue or discover; fà: hair"
+    ],
+    "姑": [
+      "gū",
+      "姑娘的姑"
+    ],
+    "娘": [
+      "niáng",
+      "姑娘的娘"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "三": [
+      "sān",
+      "数字三"
+    ],
+    "只": [
+      "zhī",
+      "动物量词"
+    ],
+    "熊": [
+      "xióng",
+      "熊的熊"
+    ],
+    "从": [
+      "cóng",
+      "从此"
+    ],
+    "前": [
+      "qián",
+      "以前的前"
+    ],
+    "有": [
+      "yǒu",
+      "拥有"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "小": [
+      "xiǎo",
+      "大小的小"
+    ],
+    "女": [
+      "nǚ",
+      "女性的女"
+    ],
+    "孩": [
+      "hái",
+      "孩子的孩"
+    ],
+    "她": [
+      "tā",
+      "指女性的她"
+    ],
+    "的": [
+      "de",
+      "所属关系"
+    ],
+    "头": [
+      "tóu",
+      "头部的头"
+    ],
+    "很": [
+      "hěn",
+      "非常"
+    ],
+    "长": [
+      "cháng",
+      "长度的长"
+    ],
+    "像": [
+      "xiàng",
+      "好像的像"
+    ],
+    "太": [
+      "tài",
+      "程度很高"
+    ],
+    "阳": [
+      "yáng",
+      "太阳的阳"
+    ],
+    "光": [
+      "guāng",
+      "光亮的光"
+    ],
+    "了": [
+      "le",
+      "表示变化"
+    ],
+    "天": [
+      "tiān",
+      "天空的天"
+    ],
+    "气": [
+      "qì",
+      "天气的气"
+    ],
+    "好": [
+      "hǎo",
+      "适合"
+    ],
+    "就": [
+      "jiù",
+      "于是"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "森": [
+      "sēn",
+      "森林的森"
+    ],
+    "林": [
+      "lín",
+      "树林的林"
+    ],
+    "里": [
+      "lǐ",
+      "里面"
+    ],
+    "走": [
+      "zǒu",
+      "行走"
+    ],
+    "看": [
+      "kàn",
+      "观看"
+    ],
+    "见": [
+      "jiàn",
+      "看见"
+    ],
+    "座": [
+      "zuò",
+      "房子的量词"
+    ],
+    "房": [
+      "fáng",
+      "房间"
+    ],
+    "子": [
+      "zi",
+      "椅子的子"
+    ],
+    "门": [
+      "mén",
+      "门"
+    ],
+    "开": [
+      "kāi",
+      "打开"
+    ],
+    "着": [
+      "zháo",
+      "进入睡眠"
+    ],
+    "没": [
+      "méi",
+      "没有"
+    ],
+    "人": [
+      "rén",
+      "人的人"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "家": [
+      "jiā",
+      "家庭的家"
+    ],
+    "桌": [
+      "zhuō",
+      "桌子"
+    ],
+    "上": [
+      "shàng",
+      "上面"
+    ],
+    "放": [
+      "fàng",
+      "放置"
+    ],
+    "碗": [
+      "wǎn",
+      "碗"
+    ],
+    "粥": [
+      "zhōu",
+      "米粥"
+    ],
+    "觉": [
+      "jué",
+      "觉得的觉"
+    ],
+    "得": [
+      "de",
+      "补语标记"
+    ],
+    "饿": [
+      "è",
+      "饥饿"
+    ],
+    "闻": [
+      "wén",
+      "闻气味"
+    ],
+    "到": [
+      "dào",
+      "到达"
+    ],
+    "香": [
+      "xiāng",
+      "香味"
+    ],
+    "味": [
+      "wèi",
+      "味道"
+    ],
+    "先": [
+      "xiān",
+      "首先"
+    ],
+    "尝": [
+      "cháng",
+      "尝味道"
+    ],
+    "第": [
+      "dì",
+      "序数标记"
+    ],
+    "热": [
+      "rè",
+      "温度高"
+    ],
+    "不": [
+      "bù",
+      "否定"
+    ],
+    "能": [
+      "néng",
+      "能够"
+    ],
+    "吃": [
+      "chī",
+      "吃东西"
+    ],
+    "二": [
+      "èr",
+      "数字二"
+    ],
+    "刚": [
+      "gāng",
+      "刚刚"
+    ],
+    "最": [
+      "zuì",
+      "程度最高"
+    ],
+    "喜": [
+      "xǐ",
+      "喜欢的喜"
+    ],
+    "欢": [
+      "huān",
+      "喜欢的欢"
+    ],
+    "把": [
+      "bǎ",
+      "量词"
+    ],
+    "它": [
+      "tā",
+      "指物品"
+    ],
+    "完": [
+      "wán",
+      "完成"
+    ],
+    "后": [
+      "hòu",
+      "最后"
+    ],
+    "又": [
+      "yòu",
+      "再次"
+    ],
+    "试": [
+      "shì",
+      "试一试"
+    ],
+    "冷": [
+      "lěng",
+      "温度低"
+    ],
+    "全": [
+      "quán",
+      "全部"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "喝": [
+      "hē",
+      "喝东西"
+    ],
+    "掉": [
+      "diào",
+      "掉落"
+    ],
+    "椅": [
+      "yǐ",
+      "椅子"
+    ],
+    "大": [
+      "dà",
+      "大小的大"
+    ],
+    "中": [
+      "zhōng",
+      "中间"
+    ],
+    "坐": [
+      "zuò",
+      "坐下"
+    ],
+    "高": [
+      "gāo",
+      "高度高"
+    ],
+    "正": [
+      "zhèng",
+      "正好"
+    ],
+    "适": [
+      "shì",
+      "合适"
+    ],
+    "可": [
+      "kě",
+      "可以"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "坏": [
+      "huài",
+      "损坏"
+    ],
+    "哎": [
+      "āi",
+      "表示惊讶"
+    ],
+    "呀": [
+      "ya",
+      "语气词"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "对": [
+      "duì",
+      "表示正确"
+    ],
+    "起": [
+      "qǐ",
+      "对不起的起"
+    ],
+    "但": [
+      "dàn",
+      "但是"
+    ],
+    "时": [
+      "shí",
+      "时间"
+    ],
+    "间": [
+      "jiān",
+      "房间"
+    ],
+    "留": [
+      "liú",
+      "留下"
+    ],
+    "下": [
+      "xià",
+      "下面"
+    ],
+    "来": [
+      "lái",
+      "到来"
+    ],
+    "楼": [
+      "lóu",
+      "楼房"
+    ],
+    "梯": [
+      "tī",
+      "楼梯"
+    ],
+    "张": [
+      "zhāng",
+      "床的量词"
+    ],
+    "床": [
+      "chuáng",
+      "睡觉的床"
+    ],
+    "进": [
+      "jìn",
+      "进入"
+    ],
+    "躺": [
+      "tǎng",
+      "躺下"
+    ],
+    "硬": [
+      "yìng",
+      "不软"
+    ],
+    "再": [
+      "zài",
+      "再次"
+    ],
+    "软": [
+      "ruǎn",
+      "不硬"
+    ],
+    "睡": [
+      "shuì",
+      "睡觉"
+    ],
+    "这": [
+      "zhè",
+      "这个"
+    ],
+    "回": [
+      "huí",
+      "返回"
+    ],
+    "爸": [
+      "bà",
+      "爸爸的爸"
+    ],
+    "过": [
+      "guò",
+      "经过"
+    ],
+    "妈": [
+      "mā",
+      "妈妈的妈"
+    ],
+    "宝": [
+      "bǎo",
+      "宝贝的宝"
+    ],
+    "现": [
+      "xiàn",
+      "发现的现"
+    ],
+    "少": [
+      "shǎo",
+      "数量少"
+    ],
+    "还": [
+      "hái",
+      "仍然"
+    ],
+    "叫": [
+      "jiào",
+      "叫喊"
+    ],
+    "声": [
+      "shēng",
+      "声音"
+    ],
+    "快": [
+      "kuài",
+      "快速"
+    ],
+    "醒": [
+      "xǐng",
+      "醒来"
+    ],
+    "吓": [
+      "xià",
+      "受到惊吓"
+    ],
+    "跳": [
+      "tiào",
+      "跳跃"
+    ],
+    "跑": [
+      "pǎo",
+      "跑步"
+    ],
+    "出": [
+      "chū",
+      "出去"
+    ],
+    "也": [
+      "yě",
+      "同样"
+    ],
+    "此": [
+      "cǐ",
+      "从此"
+    ],
+    "知": [
+      "zhī",
+      "知道"
+    ],
+    "道": [
+      "dào",
+      "知道的道"
+    ],
+    "随": [
+      "suí",
+      "随便的随"
+    ],
+    "便": [
+      "biàn",
+      "随便的便"
+    ],
+    "别": [
+      "bié",
+      "别人"
+    ],
+    "色": [
+      "sè",
+      "colour"
+    ],
+    "合": [
+      "hé",
+      "suitable; together"
+    ],
+    "我": [
+      "wǒ",
+      "I; me"
+    ],
+    "们": [
+      "men",
+      "plural marker"
+    ],
+    "自": [
+      "zì",
+      "self"
+    ],
+    "己": [
+      "jǐ",
+      "self"
+    ],
+    "入": [
+      "rù",
+      "enter"
+    ],
+    "要": [
+      "yào",
+      "should; need"
+    ],
+    "尊": [
+      "zūn",
+      "respect"
+    ],
+    "重": [
+      "zhòng",
+      "importance"
+    ],
+    "东": [
+      "dōng",
+      "part of 东西, things"
+    ],
+    "西": [
+      "xī",
+      "part of 东西, things"
+    ]
+  },
+  "lines": [
+    {
+      "id": "goldilocks-001",
+      "type": "heading",
+      "text": "金发姑娘和三只熊",
+      "translation": "Goldilocks and the Three Bears",
+      "words": [
+        {
+          "text": "金发姑娘",
+          "pinyin": "jīnfà gūniang",
+          "meaning": "Goldilocks"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "三只熊",
+          "pinyin": "sān zhī xióng",
+          "meaning": "the three bears"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-002",
+      "text": "从前，有一个小女孩。",
+      "translation": "Once upon a time, there was a little girl.",
+      "words": [
+        {
+          "text": "从前",
+          "pinyin": "cóngqián",
+          "meaning": "once upon a time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "小女孩",
+          "pinyin": "xiǎo nǚhái",
+          "meaning": "little girl"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-003",
+      "text": "她的头发很长，像金色的阳光。",
+      "translation": "Her hair was long and looked like golden sunlight.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "头发",
+          "pinyin": "tóufa",
+          "meaning": "hair"
+        },
+        {
+          "text": "很长",
+          "pinyin": "hěn cháng",
+          "meaning": "very long"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "像",
+          "pinyin": "xiàng",
+          "meaning": "like"
+        },
+        {
+          "text": "金色",
+          "pinyin": "jīnsè",
+          "meaning": "golden"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "阳光",
+          "pinyin": "yángguāng",
+          "meaning": "sunlight"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-004",
+      "text": "大家叫她金发姑娘。",
+      "translation": "Everyone called her Goldilocks.",
+      "words": [
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "金发姑娘",
+          "pinyin": "jīnfà gūniang",
+          "meaning": "Goldilocks"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-005",
+      "text": "有一天，天气很好，她去森林里走走。",
+      "translation": "One day, the weather was fine, and she went for a walk in the forest.",
+      "words": [
+        {
+          "text": "有一天",
+          "pinyin": "yǒu yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "天气",
+          "pinyin": "tiānqì",
+          "meaning": "weather"
+        },
+        {
+          "text": "很好",
+          "pinyin": "hěn hǎo",
+          "meaning": "very good"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "森林",
+          "pinyin": "sēnlín",
+          "meaning": "forest"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "in"
+        },
+        {
+          "text": "走走",
+          "pinyin": "zǒuzou",
+          "meaning": "take a walk"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-006",
+      "text": "她看见一座小房子，门开着。",
+      "translation": "She saw a little house with its door open.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "一座",
+          "pinyin": "yí zuò",
+          "meaning": "a"
+        },
+        {
+          "text": "小房子",
+          "pinyin": "xiǎo fángzi",
+          "meaning": "little house"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "开着",
+          "pinyin": "kāizhe",
+          "meaning": "was open"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-007",
+      "text": "她走进去，可是家里没有人。",
+      "translation": "She went inside, but nobody was home.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "走进去",
+          "pinyin": "zǒu jìnqù",
+          "meaning": "walked inside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiālǐ",
+          "meaning": "at home"
+        },
+        {
+          "text": "没有人",
+          "pinyin": "méiyǒu rén",
+          "meaning": "nobody"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-008",
+      "text": "桌子上放着三碗粥。",
+      "translation": "There were three bowls of porridge on the table.",
+      "words": [
+        {
+          "text": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "table"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "放着",
+          "pinyin": "fàngzhe",
+          "meaning": "were placed"
+        },
+        {
+          "text": "三碗",
+          "pinyin": "sān wǎn",
+          "meaning": "three bowls of"
+        },
+        {
+          "text": "粥",
+          "pinyin": "zhōu",
+          "meaning": "porridge"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-009",
+      "text": "她觉得饿了，闻到粥的香味。",
+      "translation": "She felt hungry and smelled the delicious porridge.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "felt"
+        },
+        {
+          "text": "饿了",
+          "pinyin": "è le",
+          "meaning": "was hungry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "闻到",
+          "pinyin": "wéndào",
+          "meaning": "smelled"
+        },
+        {
+          "text": "粥",
+          "pinyin": "zhōu",
+          "meaning": "porridge"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "香味",
+          "pinyin": "xiāngwèi",
+          "meaning": "delicious smell"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-010",
+      "text": "她先尝第一碗，可是太热了。",
+      "translation": "She tried the first bowl, but it was too hot.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "meaning": "first"
+        },
+        {
+          "text": "尝",
+          "pinyin": "cháng",
+          "meaning": "tasted"
+        },
+        {
+          "text": "第一碗",
+          "pinyin": "dì yī wǎn",
+          "meaning": "the first bowl"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "太热",
+          "pinyin": "tài rè",
+          "meaning": "too hot"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change marker"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-011",
+      "text": "她又尝第二碗，觉得刚刚好。",
+      "translation": "She tried the second bowl and thought it was just right.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "meaning": "again"
+        },
+        {
+          "text": "尝",
+          "pinyin": "cháng",
+          "meaning": "tasted"
+        },
+        {
+          "text": "第二碗",
+          "pinyin": "dì èr wǎn",
+          "meaning": "the second bowl"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "thought"
+        },
+        {
+          "text": "刚刚好",
+          "pinyin": "gānggāng hǎo",
+          "meaning": "just right"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-012",
+      "text": "这是她最喜欢的粥，她把它吃完了。",
+      "translation": "It was her favourite porridge, and she ate it all.",
+      "words": [
+        {
+          "text": "这",
+          "pinyin": "zhè",
+          "meaning": "this"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "最喜欢",
+          "pinyin": "zuì xǐhuan",
+          "meaning": "liked best"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "粥",
+          "pinyin": "zhōu",
+          "meaning": "porridge"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object marker"
+        },
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "吃完",
+          "pinyin": "chīwán",
+          "meaning": "ate up"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-013",
+      "text": "吃完粥后，她又看见三把椅子。",
+      "translation": "After eating the porridge, she saw three chairs.",
+      "words": [
+        {
+          "text": "吃完",
+          "pinyin": "chīwán",
+          "meaning": "finish eating"
+        },
+        {
+          "text": "粥",
+          "pinyin": "zhōu",
+          "meaning": "porridge"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "又",
+          "pinyin": "yòu",
+          "meaning": "again"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "三把",
+          "pinyin": "sān bǎ",
+          "meaning": "three"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chairs"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-014",
+      "text": "第一把椅子太高，第二把椅子正合适。",
+      "translation": "The first chair was too tall, and the second chair was just right.",
+      "words": [
+        {
+          "text": "第一把",
+          "pinyin": "dì yī bǎ",
+          "meaning": "the first"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair"
+        },
+        {
+          "text": "太高",
+          "pinyin": "tài gāo",
+          "meaning": "too tall"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "第二把",
+          "pinyin": "dì èr bǎ",
+          "meaning": "the second"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair"
+        },
+        {
+          "text": "正合适",
+          "pinyin": "zhèng héshì",
+          "meaning": "just right"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-015",
+      "text": "第三把椅子太小，她一坐上去，椅子就坏掉了。",
+      "translation": "The third chair was too small, and when she sat on it, it broke.",
+      "words": [
+        {
+          "text": "第三把",
+          "pinyin": "dì sān bǎ",
+          "meaning": "the third"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair"
+        },
+        {
+          "text": "太小",
+          "pinyin": "tài xiǎo",
+          "meaning": "too small"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "一",
+          "pinyin": "yī",
+          "meaning": "as soon as"
+        },
+        {
+          "text": "坐上去",
+          "pinyin": "zuò shàngqù",
+          "meaning": "sat on it"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "坏掉",
+          "pinyin": "huàidiào",
+          "meaning": "broke"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change marker"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-016",
+      "sourcePassageId": "goldilocks-016",
+      "text": "“哎呀！”她说，",
+      "translation": "“Oh no!” she said.",
+      "words": [
+        {
+          "text": "“"
+        },
+        {
+          "text": "哎呀",
+          "pinyin": "āiyā",
+          "meaning": "oh no"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "，"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-016-2",
+      "sourcePassageId": "goldilocks-016",
+      "text": "“对不起！”",
+      "translation": "“I'm sorry!”",
+      "words": [
+        {
+          "text": "“"
+        },
+        {
+          "text": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaning": "I'm sorry"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-017",
+      "text": "可是她没有时间留下来。",
+      "translation": "But she did not stay.",
+      "words": [
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "时间",
+          "pinyin": "shíjiān",
+          "meaning": "time"
+        },
+        {
+          "text": "留下来",
+          "pinyin": "liúxiàlái",
+          "meaning": "stay"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-018",
+      "text": "她走上楼梯，看见三张床。",
+      "translation": "She went upstairs and saw three beds.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "走上",
+          "pinyin": "zǒushàng",
+          "meaning": "walked up"
+        },
+        {
+          "text": "楼梯",
+          "pinyin": "lóutī",
+          "meaning": "stairs"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "三张",
+          "pinyin": "sān zhāng",
+          "meaning": "three"
+        },
+        {
+          "text": "床",
+          "pinyin": "chuáng",
+          "meaning": "beds"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-019",
+      "text": "她先躺在大床上，觉得太硬了。",
+      "translation": "She lay on the big bed first, but it felt too hard.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "先",
+          "pinyin": "xiān",
+          "meaning": "first"
+        },
+        {
+          "text": "躺在",
+          "pinyin": "tǎngzài",
+          "meaning": "lay on"
+        },
+        {
+          "text": "大床",
+          "pinyin": "dà chuáng",
+          "meaning": "big bed"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "felt"
+        },
+        {
+          "text": "太硬",
+          "pinyin": "tài yìng",
+          "meaning": "too hard"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change marker"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-020",
+      "text": "她再去中间的床，觉得太软了。",
+      "translation": "She tried the middle bed, but it was too soft.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "再",
+          "pinyin": "zài",
+          "meaning": "then; again"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went to"
+        },
+        {
+          "text": "中间",
+          "pinyin": "zhōngjiān",
+          "meaning": "middle"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "床",
+          "pinyin": "chuáng",
+          "meaning": "bed"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "felt"
+        },
+        {
+          "text": "太软",
+          "pinyin": "tài ruǎn",
+          "meaning": "too soft"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change marker"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-021",
+      "text": "最后，她在小床上睡着了。",
+      "translation": "At last, she fell asleep in the little bed.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "at last"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "in; on"
+        },
+        {
+          "text": "小床",
+          "pinyin": "xiǎo chuáng",
+          "meaning": "little bed"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "睡着",
+          "pinyin": "shuìzháo",
+          "meaning": "fell asleep"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-022",
+      "text": "这时，三只熊回到家，看见门开了。",
+      "translation": "Just then, the three bears came home and saw that the door was open.",
+      "words": [
+        {
+          "text": "这时",
+          "pinyin": "zhèshí",
+          "meaning": "just then"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "三只熊",
+          "pinyin": "sān zhī xióng",
+          "meaning": "the three bears"
+        },
+        {
+          "text": "回到家",
+          "pinyin": "huídào jiā",
+          "meaning": "came home"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "开了",
+          "pinyin": "kāi le",
+          "meaning": "was open"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-023",
+      "text": "熊爸爸说：“有人来过！”",
+      "translation": "Papa Bear said, “Someone has been here!”",
+      "words": [
+        {
+          "text": "熊爸爸",
+          "pinyin": "xióng bàba",
+          "meaning": "Papa Bear"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "有人",
+          "pinyin": "yǒu rén",
+          "meaning": "someone"
+        },
+        {
+          "text": "来过",
+          "pinyin": "láiguo",
+          "meaning": "has been here"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-024",
+      "text": "熊妈妈看了桌子，说：“我们的粥少了！”",
+      "translation": "Mama Bear looked at the table and said, “Some of our porridge is gone!”",
+      "words": [
+        {
+          "text": "熊妈妈",
+          "pinyin": "xióng māma",
+          "meaning": "Mama Bear"
+        },
+        {
+          "text": "看了",
+          "pinyin": "kàn le",
+          "meaning": "looked"
+        },
+        {
+          "text": "桌子",
+          "pinyin": "zhuōzi",
+          "meaning": "table"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我们",
+          "pinyin": "wǒmen",
+          "meaning": "our"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "粥",
+          "pinyin": "zhōu",
+          "meaning": "porridge"
+        },
+        {
+          "text": "少了",
+          "pinyin": "shǎo le",
+          "meaning": "some is missing"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-025",
+      "text": "熊宝宝发现自己的椅子坏了。",
+      "translation": "Baby Bear found that his chair was broken.",
+      "words": [
+        {
+          "text": "熊宝宝",
+          "pinyin": "xióng bǎobao",
+          "meaning": "Baby Bear"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "found"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "his own"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "椅子",
+          "pinyin": "yǐzi",
+          "meaning": "chair"
+        },
+        {
+          "text": "坏了",
+          "pinyin": "huài le",
+          "meaning": "was broken"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-026",
+      "text": "熊爸爸走进房间，看见小女孩睡在床上。",
+      "translation": "Papa Bear walked into the bedroom and saw the little girl sleeping in the bed.",
+      "words": [
+        {
+          "text": "熊爸爸",
+          "pinyin": "xióng bàba",
+          "meaning": "Papa Bear"
+        },
+        {
+          "text": "走进",
+          "pinyin": "zǒujìn",
+          "meaning": "walked into"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "room"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "小女孩",
+          "pinyin": "xiǎo nǚhái",
+          "meaning": "little girl"
+        },
+        {
+          "text": "睡在",
+          "pinyin": "shuìzài",
+          "meaning": "sleeping in"
+        },
+        {
+          "text": "床上",
+          "pinyin": "chuángshàng",
+          "meaning": "in the bed"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-027",
+      "text": "熊宝宝大叫一声：“快看，她醒了！”",
+      "translation": "Baby Bear cried out, “Look, she is awake!”",
+      "words": [
+        {
+          "text": "熊宝宝",
+          "pinyin": "xióng bǎobao",
+          "meaning": "Baby Bear"
+        },
+        {
+          "text": "大叫",
+          "pinyin": "dàjiào",
+          "meaning": "shouted"
+        },
+        {
+          "text": "一声",
+          "pinyin": "yì shēng",
+          "meaning": "once; a cry"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "快看",
+          "pinyin": "kuài kàn",
+          "meaning": "look quickly"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "醒了",
+          "pinyin": "xǐng le",
+          "meaning": "woke up"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-028",
+      "text": "金发姑娘看见三只熊，吓了一跳。",
+      "translation": "Goldilocks saw the three bears and was very surprised.",
+      "words": [
+        {
+          "text": "金发姑娘",
+          "pinyin": "jīnfà gūniang",
+          "meaning": "Goldilocks"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "三只熊",
+          "pinyin": "sān zhī xióng",
+          "meaning": "three bears"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "吓了一跳",
+          "pinyin": "xià le yí tiào",
+          "meaning": "was startled"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-029",
+      "text": "她从床上跳下来，跑出门去。",
+      "translation": "She jumped out of bed and ran out of the house.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "meaning": "from"
+        },
+        {
+          "text": "床上",
+          "pinyin": "chuángshàng",
+          "meaning": "the bed"
+        },
+        {
+          "text": "跳下来",
+          "pinyin": "tiào xiàlái",
+          "meaning": "jumped down"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "跑出",
+          "pinyin": "pǎochū",
+          "meaning": "ran out"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "away"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-030",
+      "text": "她再也没有回来过。",
+      "translation": "She never came back again.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "再也",
+          "pinyin": "zàiyě",
+          "meaning": "never again"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "回来",
+          "pinyin": "huílái",
+          "meaning": "come back"
+        },
+        {
+          "text": "过",
+          "pinyin": "guo",
+          "meaning": "experience marker"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-031",
+      "text": "从此，她知道不能随便进入别人的家。",
+      "translation": "From then on, she knew not to enter other people's homes without permission.",
+      "words": [
+        {
+          "text": "从此",
+          "pinyin": "cóngcǐ",
+          "meaning": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "knew"
+        },
+        {
+          "text": "不能",
+          "pinyin": "bù néng",
+          "meaning": "must not"
+        },
+        {
+          "text": "随便",
+          "pinyin": "suíbiàn",
+          "meaning": "without permission"
+        },
+        {
+          "text": "进入",
+          "pinyin": "jìnrù",
+          "meaning": "enter"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "other people's"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "goldilocks-032",
+      "text": "要尊重别人的家和东西。",
+      "translation": "We should respect other people's homes and belongings.",
+      "words": [
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "should"
+        },
+        {
+          "text": "尊重",
+          "pinyin": "zūnzhòng",
+          "meaning": "respect"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "other people"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "belongings"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

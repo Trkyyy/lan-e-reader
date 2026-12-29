@@ -1,0 +1,1671 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "king-arthur-sword-in-stone-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "亚瑟王和石中剑",
+  "englishTitle": "King Arthur and the Sword in the Stone",
+  "description": "很久以前，英国没有国王。一个男孩发现一把插在石头里的剑，后来成为了国王。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of the traditional King Arthur legend about the sword in the stone.",
+    "review": "Unreviewed draft. The A1 level and all language annotations have not been independently validated. Imported annotations and structural edits remain unreviewed."
+  },
+  "characters": {
+    "亚": [
+      "yà",
+      "亚瑟的亚"
+    ],
+    "瑟": [
+      "sè",
+      "亚瑟的瑟"
+    ],
+    "王": [
+      "wáng",
+      "国王的王"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "石": [
+      "shí",
+      "石头的石"
+    ],
+    "中": [
+      "zhōng",
+      "中间的中"
+    ],
+    "剑": [
+      "jiàn",
+      "宝剑的剑"
+    ],
+    "很": [
+      "hěn",
+      "表示程度"
+    ],
+    "久": [
+      "jiǔ",
+      "时间长"
+    ],
+    "以": [
+      "yǐ",
+      "可以的以"
+    ],
+    "前": [
+      "qián",
+      "前面的前"
+    ],
+    "英": [
+      "yīng",
+      "英国的英"
+    ],
+    "国": [
+      "guó",
+      "国家的国"
+    ],
+    "没": [
+      "méi",
+      "没有的没"
+    ],
+    "有": [
+      "yǒu",
+      "拥有"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "真": [
+      "zhēn",
+      "真的真"
+    ],
+    "正": [
+      "zhèng",
+      "真正的正"
+    ],
+    "的": [
+      "de",
+      "表示修饰"
+    ],
+    "皇": [
+      "huáng",
+      "皇家的皇"
+    ],
+    "帝": [
+      "dì",
+      "皇帝的帝"
+    ],
+    "大": [
+      "dà",
+      "大小的大"
+    ],
+    "家": [
+      "jiā",
+      "国家的家"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "想": [
+      "xiǎng",
+      "想要"
+    ],
+    "找": [
+      "zhǎo",
+      "寻找"
+    ],
+    "新": [
+      "xīn",
+      "新的新"
+    ],
+    "但": [
+      "dàn",
+      "但是的但"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "谁": [
+      "shuí",
+      "谁的谁"
+    ],
+    "也": [
+      "yě",
+      "同样"
+    ],
+    "不": [
+      "bù",
+      "否定"
+    ],
+    "知": [
+      "zhī",
+      "知道的知"
+    ],
+    "道": [
+      "dào",
+      "知道的道"
+    ],
+    "天": [
+      "tiān",
+      "日子的天"
+    ],
+    "空": [
+      "kōng",
+      "天空的空"
+    ],
+    "出": [
+      "chū",
+      "出来"
+    ],
+    "现": [
+      "xiàn",
+      "出现的现"
+    ],
+    "把": [
+      "bǎ",
+      "剑的量词"
+    ],
+    "插": [
+      "chā",
+      "插入的插"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "头": [
+      "tou",
+      "石头的头"
+    ],
+    "上": [
+      "shàng",
+      "过上"
+    ],
+    "牌": [
+      "pái",
+      "牌子的牌"
+    ],
+    "子": [
+      "zi",
+      "牌子的子"
+    ],
+    "写": [
+      "xiě",
+      "写字的写"
+    ],
+    "着": [
+      "zhe",
+      "表示状态"
+    ],
+    "只": [
+      "zhǐ",
+      "只有的只"
+    ],
+    "能": [
+      "néng",
+      "能够"
+    ],
+    "拔": [
+      "bá",
+      "拔出的拔"
+    ],
+    "它": [
+      "tā",
+      "指物品"
+    ],
+    "来": [
+      "lái",
+      "到来"
+    ],
+    "人": [
+      "rén",
+      "人的人"
+    ],
+    "们": [
+      "men",
+      "表示复数"
+    ],
+    "试": [
+      "shì",
+      "尝试的试"
+    ],
+    "过": [
+      "guò",
+      "度过"
+    ],
+    "可": [
+      "kě",
+      "可以"
+    ],
+    "成": [
+      "chéng",
+      "成为"
+    ],
+    "功": [
+      "gōng",
+      "成功的功"
+    ],
+    "这": [
+      "zhè",
+      "这个"
+    ],
+    "时": [
+      "shí",
+      "时间的时"
+    ],
+    "位": [
+      "wèi",
+      "人的量词"
+    ],
+    "骑": [
+      "qí",
+      "骑马的骑"
+    ],
+    "士": [
+      "shì",
+      "骑士的士"
+    ],
+    "看": [
+      "kàn",
+      "看的看"
+    ],
+    "见": [
+      "jiàn",
+      "看见的见"
+    ],
+    "男": [
+      "nán",
+      "男性的男"
+    ],
+    "孩": [
+      "hái",
+      "孩子的孩"
+    ],
+    "叫": [
+      "jiào",
+      "名字叫的叫"
+    ],
+    "他": [
+      "tā",
+      "指男性的他"
+    ],
+    "年": [
+      "nián",
+      "年龄的年"
+    ],
+    "轻": [
+      "qīng",
+      "轻轻的轻"
+    ],
+    "帮": [
+      "bāng",
+      "帮助"
+    ],
+    "拿": [
+      "ná",
+      "拿东西的拿"
+    ],
+    "东": [
+      "dōng",
+      "东方的东"
+    ],
+    "西": [
+      "xī",
+      "西方的西"
+    ],
+    "走": [
+      "zǒu",
+      "行走"
+    ],
+    "那": [
+      "nà",
+      "那个的那"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "多": [
+      "duō",
+      "数量多"
+    ],
+    "站": [
+      "zhàn",
+      "站立"
+    ],
+    "旁": [
+      "páng",
+      "旁边的旁"
+    ],
+    "边": [
+      "biān",
+      "旁边的边"
+    ],
+    "老": [
+      "lǎo",
+      "年老的老"
+    ],
+    "师": [
+      "shī",
+      "老师的师"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "得": [
+      "de",
+      "补语标记"
+    ],
+    "就": [
+      "jiù",
+      "于是"
+    ],
+    "做": [
+      "zuò",
+      "做"
+    ],
+    "到": [
+      "dào",
+      "到达"
+    ],
+    "次": [
+      "cì",
+      "次数的次"
+    ],
+    "又": [
+      "yòu",
+      "再次"
+    ],
+    "失": [
+      "shī",
+      "失败的失"
+    ],
+    "败": [
+      "bài",
+      "失败的败"
+    ],
+    "开": [
+      "kāi",
+      "开始的开"
+    ],
+    "始": [
+      "shǐ",
+      "开始的始"
+    ],
+    "怀": [
+      "huái",
+      "怀疑的怀"
+    ],
+    "疑": [
+      "yí",
+      "怀疑的疑"
+    ],
+    "朋": [
+      "péng",
+      "朋友的朋"
+    ],
+    "友": [
+      "yǒu",
+      "朋友的友"
+    ],
+    "握": [
+      "wò",
+      "握住的握"
+    ],
+    "住": [
+      "zhù",
+      "握住的住"
+    ],
+    "柄": [
+      "bǐng",
+      "剑柄的柄"
+    ],
+    "拉": [
+      "lā",
+      "拉动的拉"
+    ],
+    "从": [
+      "cóng",
+      "从里面"
+    ],
+    "里": [
+      "lǐ",
+      "里面"
+    ],
+    "了": [
+      "le",
+      "表示变化"
+    ],
+    "惊": [
+      "jīng",
+      "惊讶的惊"
+    ],
+    "讶": [
+      "yà",
+      "惊讶的讶"
+    ],
+    "属": [
+      "shǔ",
+      "属于的属"
+    ],
+    "于": [
+      "yú",
+      "属于的于"
+    ],
+    "让": [
+      "ràng",
+      "使得"
+    ],
+    "为": [
+      "wéi",
+      "成为的为"
+    ],
+    "我": [
+      "wǒ",
+      "我自己"
+    ],
+    "坏": [
+      "huài",
+      "不好的"
+    ],
+    "变": [
+      "biàn",
+      "变化"
+    ],
+    "更": [
+      "gèng",
+      "更加"
+    ],
+    "好": [
+      "hǎo",
+      "好的"
+    ],
+    "话": [
+      "huà",
+      "说的话"
+    ],
+    "喜": [
+      "xǐ",
+      "喜欢的喜"
+    ],
+    "欢": [
+      "huān",
+      "喜欢的欢"
+    ],
+    "后": [
+      "hòu",
+      "后来"
+    ],
+    "起": [
+      "qǐ",
+      "一起的起"
+    ],
+    "保": [
+      "bǎo",
+      "保护的保"
+    ],
+    "护": [
+      "hù",
+      "保护的护"
+    ],
+    "安": [
+      "ān",
+      "安全的安"
+    ],
+    "全": [
+      "quán",
+      "安全的全"
+    ],
+    "生": [
+      "shēng",
+      "生活的生"
+    ],
+    "活": [
+      "huó",
+      "生活的活"
+    ],
+    "哪": [
+      "nǎ",
+      "which; where"
+    ],
+    "城": [
+      "chéng",
+      "town; city"
+    ],
+    "块": [
+      "kuài",
+      "measure word for pieces"
+    ],
+    "常": [
+      "cháng",
+      "often"
+    ],
+    "助": [
+      "zhù",
+      "help"
+    ],
+    "别": [
+      "bié",
+      "other"
+    ],
+    "带": [
+      "dài",
+      "bring"
+    ],
+    "领": [
+      "lǐng",
+      "lead"
+    ],
+    "导": [
+      "dǎo",
+      "guide"
+    ],
+    "者": [
+      "zhě",
+      "person"
+    ],
+    "要": [
+      "yào",
+      "need; should"
+    ],
+    "勇": [
+      "yǒng",
+      "courage"
+    ],
+    "气": [
+      "qì",
+      "spirit"
+    ],
+    "善": [
+      "shàn",
+      "kind"
+    ],
+    "待": [
+      "dài",
+      "treat"
+    ]
+  },
+  "lines": [
+    {
+      "id": "arthur-001",
+      "type": "heading",
+      "text": "亚瑟王和石中剑",
+      "translation": "King Arthur and the Sword in the Stone",
+      "words": [
+        {
+          "text": "亚瑟王",
+          "pinyin": "Yàsè wáng",
+          "meaning": "King Arthur"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "石中剑",
+          "pinyin": "shí zhōng jiàn",
+          "meaning": "the sword in the stone"
+        }
+      ]
+    },
+    {
+      "id": "arthur-002",
+      "text": "很久以前，英国没有国王。",
+      "translation": "Long ago, England had no king.",
+      "words": [
+        {
+          "text": "很久以前",
+          "pinyin": "hěn jiǔ yǐqián",
+          "meaning": "long ago"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "英国",
+          "pinyin": "Yīngguó",
+          "meaning": "England"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not have"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-003",
+      "text": "大家都想找一位新的国王。",
+      "translation": "Everyone wanted to find a new king.",
+      "words": [
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "meaning": "find"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "新的",
+          "pinyin": "xīn de",
+          "meaning": "new"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-004",
+      "text": "但是，谁也不知道国王在哪里。",
+      "translation": "But nobody knew where the king was.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "谁也",
+          "pinyin": "shuí yě",
+          "meaning": "nobody"
+        },
+        {
+          "text": "不知道",
+          "pinyin": "bù zhīdào",
+          "meaning": "did not know"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "在哪里",
+          "pinyin": "zài nǎlǐ",
+          "meaning": "where"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-005",
+      "text": "有一天，大家在城里看见一把剑。",
+      "translation": "One day, people saw a sword in the town.",
+      "words": [
+        {
+          "text": "有一天",
+          "pinyin": "yǒu yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "people"
+        },
+        {
+          "text": "在",
+          "pinyin": "zài",
+          "meaning": "in"
+        },
+        {
+          "text": "城里",
+          "pinyin": "chénglǐ",
+          "meaning": "in the town"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "一把剑",
+          "pinyin": "yì bǎ jiàn",
+          "meaning": "a sword"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-006",
+      "text": "剑插在一块大石头上。",
+      "translation": "The sword was stuck in a large stone.",
+      "words": [
+        {
+          "text": "剑",
+          "pinyin": "jiàn",
+          "meaning": "sword"
+        },
+        {
+          "text": "插在",
+          "pinyin": "chāzài",
+          "meaning": "was stuck in"
+        },
+        {
+          "text": "一块",
+          "pinyin": "yí kuài",
+          "meaning": "a piece of"
+        },
+        {
+          "text": "大石头",
+          "pinyin": "dà shítou",
+          "meaning": "large stone"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "in; on"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-007",
+      "text": "石头上有一个牌子，写着：“只有国王能拔出这把剑。”",
+      "translation": "There was a sign on the stone that said, “Only the king can pull out this sword.”",
+      "words": [
+        {
+          "text": "石头",
+          "pinyin": "shítou",
+          "meaning": "stone"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "牌子",
+          "pinyin": "páizi",
+          "meaning": "sign"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "写着",
+          "pinyin": "xiězhe",
+          "meaning": "said; was written"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "只有",
+          "pinyin": "zhǐyǒu",
+          "meaning": "only"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "meaning": "can"
+        },
+        {
+          "text": "拔出",
+          "pinyin": "báchū",
+          "meaning": "pull out"
+        },
+        {
+          "text": "这把剑",
+          "pinyin": "zhè bǎ jiàn",
+          "meaning": "this sword"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "arthur-008",
+      "text": "很多人来试，可是没有人成功。",
+      "translation": "Many people came to try, but nobody succeeded.",
+      "words": [
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "people"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "came"
+        },
+        {
+          "text": "试",
+          "pinyin": "shì",
+          "meaning": "try"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "没有人",
+          "pinyin": "méiyǒu rén",
+          "meaning": "nobody"
+        },
+        {
+          "text": "成功",
+          "pinyin": "chénggōng",
+          "meaning": "succeeded"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-009",
+      "text": "这时，一位骑士看见一个男孩。",
+      "translation": "Just then, a knight saw a boy.",
+      "words": [
+        {
+          "text": "这时",
+          "pinyin": "zhèshí",
+          "meaning": "just then"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "骑士",
+          "pinyin": "qíshì",
+          "meaning": "knight"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "男孩",
+          "pinyin": "nánhái",
+          "meaning": "boy"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-010",
+      "text": "这个男孩叫亚瑟。",
+      "translation": "The boy's name was Arthur.",
+      "words": [
+        {
+          "text": "这个",
+          "pinyin": "zhège",
+          "meaning": "this"
+        },
+        {
+          "text": "男孩",
+          "pinyin": "nánhái",
+          "meaning": "boy"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "was called"
+        },
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-011",
+      "text": "他是一个年轻的男孩，常常帮助别人。",
+      "translation": "He was a young boy who often helped other people.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "年轻",
+          "pinyin": "niánqīng",
+          "meaning": "young"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "男孩",
+          "pinyin": "nánhái",
+          "meaning": "boy"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "常常",
+          "pinyin": "chángcháng",
+          "meaning": "often"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "helped"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "other people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-012",
+      "text": "那天，他和一位骑士来到石头前。",
+      "translation": "That day, he came to the stone with a knight.",
+      "words": [
+        {
+          "text": "那天",
+          "pinyin": "nà tiān",
+          "meaning": "that day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "with"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "骑士",
+          "pinyin": "qíshì",
+          "meaning": "knight"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "石头",
+          "pinyin": "shítou",
+          "meaning": "stone"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "meaning": "in front of"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-013",
+      "text": "骑士想拿东西，可是没有带剑。",
+      "translation": "The knight needed a sword, but he had not brought one.",
+      "words": [
+        {
+          "text": "骑士",
+          "pinyin": "qíshì",
+          "meaning": "knight"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "拿",
+          "pinyin": "ná",
+          "meaning": "take"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "things"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "had not"
+        },
+        {
+          "text": "带",
+          "pinyin": "dài",
+          "meaning": "brought"
+        },
+        {
+          "text": "剑",
+          "pinyin": "jiàn",
+          "meaning": "sword"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-014",
+      "text": "亚瑟走到石头前，握住剑柄。",
+      "translation": "Arthur walked up to the stone and held the sword's handle.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒudào",
+          "meaning": "walked to"
+        },
+        {
+          "text": "石头",
+          "pinyin": "shítou",
+          "meaning": "stone"
+        },
+        {
+          "text": "前",
+          "pinyin": "qián",
+          "meaning": "in front of"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "握住",
+          "pinyin": "wòzhù",
+          "meaning": "held firmly"
+        },
+        {
+          "text": "剑柄",
+          "pinyin": "jiànbǐng",
+          "meaning": "sword handle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-015",
+      "text": "他轻轻一拉，剑就从石头里出来了。",
+      "translation": "He gave it a gentle pull, and the sword came out of the stone.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "轻轻",
+          "pinyin": "qīngqīng",
+          "meaning": "gently"
+        },
+        {
+          "text": "一拉",
+          "pinyin": "yì lā",
+          "meaning": "with one pull"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "剑",
+          "pinyin": "jiàn",
+          "meaning": "sword"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "meaning": "from"
+        },
+        {
+          "text": "石头",
+          "pinyin": "shítou",
+          "meaning": "stone"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "出来",
+          "pinyin": "chūlái",
+          "meaning": "came out"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-016",
+      "text": "大家都很惊讶。",
+      "translation": "Everyone was very surprised.",
+      "words": [
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "all"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "惊讶",
+          "pinyin": "jīngyà",
+          "meaning": "surprised"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-017",
+      "text": "这把剑真的属于亚瑟。",
+      "translation": "The sword truly belonged to Arthur.",
+      "words": [
+        {
+          "text": "这把剑",
+          "pinyin": "zhè bǎ jiàn",
+          "meaning": "this sword"
+        },
+        {
+          "text": "真的",
+          "pinyin": "zhēn de",
+          "meaning": "truly"
+        },
+        {
+          "text": "属于",
+          "pinyin": "shǔyú",
+          "meaning": "belonged to"
+        },
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-018",
+      "text": "人们让他成为国王。",
+      "translation": "The people made him king.",
+      "words": [
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "the people"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "made"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "成为",
+          "pinyin": "chéngwéi",
+          "meaning": "become"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-019",
+      "text": "亚瑟说：“我不想做一个坏国王。”",
+      "translation": "Arthur said, “I do not want to be a bad king.”",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "I"
+        },
+        {
+          "text": "不想",
+          "pinyin": "bù xiǎng",
+          "meaning": "do not want"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "meaning": "be"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "坏",
+          "pinyin": "huài",
+          "meaning": "bad"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "arthur-020",
+      "text": "我想帮助大家，让国家变得更好。",
+      "translation": "I want to help everyone and make the country better.",
+      "words": [
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "I"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "want"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "help"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "make"
+        },
+        {
+          "text": "国家",
+          "pinyin": "guójiā",
+          "meaning": "country"
+        },
+        {
+          "text": "变得",
+          "pinyin": "biànde",
+          "meaning": "become"
+        },
+        {
+          "text": "更好",
+          "pinyin": "gèng hǎo",
+          "meaning": "better"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-021",
+      "text": "他后来成为一位好国王。",
+      "translation": "He later became a good king.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "后来",
+          "pinyin": "hòulái",
+          "meaning": "later"
+        },
+        {
+          "text": "成为",
+          "pinyin": "chéngwéi",
+          "meaning": "became"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "meaning": "good"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-022",
+      "text": "他和骑士一起保护国家，让人们过上安全的生活。",
+      "translation": "He and his knights protected the country and helped people live safely.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "骑士",
+          "pinyin": "qíshì",
+          "meaning": "knights"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "保护",
+          "pinyin": "bǎohù",
+          "meaning": "protect"
+        },
+        {
+          "text": "国家",
+          "pinyin": "guójiā",
+          "meaning": "country"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "help; allow"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "过上",
+          "pinyin": "guòshàng",
+          "meaning": "live"
+        },
+        {
+          "text": "安全",
+          "pinyin": "ānquán",
+          "meaning": "safe"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "生活",
+          "pinyin": "shēnghuó",
+          "meaning": "life"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "arthur-023",
+      "text": "真正的领导者要有勇气，也要善待别人。",
+      "translation": "A true leader needs courage and must treat others kindly.",
+      "words": [
+        {
+          "text": "真正",
+          "pinyin": "zhēnzhèng",
+          "meaning": "true"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "领导者",
+          "pinyin": "lǐngdǎozhě",
+          "meaning": "leader"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "needs to"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "have"
+        },
+        {
+          "text": "勇气",
+          "pinyin": "yǒngqì",
+          "meaning": "courage"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "must"
+        },
+        {
+          "text": "善待",
+          "pinyin": "shàndài",
+          "meaning": "treat kindly"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "others"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

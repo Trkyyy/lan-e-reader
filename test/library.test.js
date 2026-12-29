@@ -19,10 +19,9 @@ test('all catalog entries and current books validate', () => {
 });
 
 test('active catalog contains the retained stories', () => {
-  assert.deepEqual(catalog.books.map(item => item.id), [
-    'dracula-zh-hans-a1',
-    'el-cadejo-zh-hans'
-  ]);
+  for (const id of ['dracula-zh-hans-a1', 'el-cadejo-zh-hans']) {
+    assert.ok(catalog.books.some(item => item.id === id), id);
+  }
 });
 
 test('both books end with their original ending sentences as aligned story lines', () => {
@@ -36,7 +35,9 @@ test('both books end with their original ending sentences as aligned story lines
       ['ec04-s13', 4, '谢谢你读这个故事！', 'Thank you for reading this story!']
     ]
   };
-  for (const item of catalog.books) {
+  for (const id of Object.keys(expected)) {
+    const item = catalog.books.find(entry => entry.id === id);
+    assert.ok(item, id);
     const content = JSON.parse(readFileSync(new URL(item.file, catalogUrl), 'utf8'));
     assert.equal(content.endMessage, '');
     assert.equal(content.endTranslation, '');

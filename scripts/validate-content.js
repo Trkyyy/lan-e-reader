@@ -9,6 +9,7 @@ try {
   const seen = new Set();
   for (const directory of await readdir(booksUrl, { withFileTypes: true })) {
     if (!directory.isDirectory()) throw new Error(`Unexpected item in books: ${directory.name}`);
+    if (directory.name === 'raw') continue;
     const directoryUrl = new URL(`${directory.name}/`, booksUrl);
     for (const file of await readdir(directoryUrl, { withFileTypes: true })) {
       if (!file.isFile()) throw new Error(`Unexpected item in ${directory.name}: ${file.name}`);

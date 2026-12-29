@@ -1,0 +1,2788 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "bluebeard-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "蓝胡子",
+  "englishTitle": "Bluebeard",
+  "description": "一个年轻女子嫁给了一个有钱的男人。她发现一扇不能打开的门，也发现了丈夫可怕的秘密。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of Charles Perrault's traditional Bluebeard fairy tale.",
+    "review": "Unreviewed draft. Translations, editorial corrections, pinyin, vocabulary, character notes and the A1 target have not been independently reviewed or validated."
+  },
+  "characters": {
+    "蓝": [
+      "lán",
+      "蓝色"
+    ],
+    "胡": [
+      "hú",
+      "胡子的胡"
+    ],
+    "子": [
+      "zi",
+      "常见名词后缀"
+    ],
+    "从": [
+      "cóng",
+      "从此的从"
+    ],
+    "前": [
+      "qián",
+      "以前的前"
+    ],
+    "有": [
+      "yǒu",
+      "存在"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "钱": [
+      "qián",
+      "金钱"
+    ],
+    "的": [
+      "de",
+      "表示修饰关系"
+    ],
+    "男": [
+      "nán",
+      "男性"
+    ],
+    "人": [
+      "rén",
+      "人"
+    ],
+    "他": [
+      "tā",
+      "指男性"
+    ],
+    "很": [
+      "hěn",
+      "表示程度"
+    ],
+    "富": [
+      "fù",
+      "富有"
+    ],
+    "但": [
+      "dàn",
+      "但是"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "色": [
+      "sè",
+      "颜色"
+    ],
+    "们": [
+      "men",
+      "表示复数"
+    ],
+    "叫": [
+      "jiào",
+      "称呼"
+    ],
+    "住": [
+      "zhù",
+      "居住"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "座": [
+      "zuò",
+      "建筑物量词"
+    ],
+    "大": [
+      "dà",
+      "尺寸大"
+    ],
+    "房": [
+      "fáng",
+      "房子的房"
+    ],
+    "里": [
+      "lǐ",
+      "里面"
+    ],
+    "多": [
+      "duō",
+      "数量大"
+    ],
+    "间": [
+      "jiān",
+      "房间的间"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "美": [
+      "měi",
+      "美丽"
+    ],
+    "丽": [
+      "lì",
+      "美丽"
+    ],
+    "花": [
+      "huā",
+      "花朵"
+    ],
+    "园": [
+      "yuán",
+      "花园的园"
+    ],
+    "想": [
+      "xiǎng",
+      "希望或思考"
+    ],
+    "找": [
+      "zhǎo",
+      "寻找"
+    ],
+    "位": [
+      "wèi",
+      "人的量词"
+    ],
+    "妻": [
+      "qī",
+      "妻子的妻"
+    ],
+    "天": [
+      "tiān",
+      "日子或天空"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "拜": [
+      "bài",
+      "拜访"
+    ],
+    "访": [
+      "fǎng",
+      "访问"
+    ],
+    "家": [
+      "jiā",
+      "家庭或房屋"
+    ],
+    "两": [
+      "liǎng",
+      "数字二"
+    ],
+    "女": [
+      "nǚ",
+      "女性"
+    ],
+    "儿": [
+      "ér",
+      "孩子的儿"
+    ],
+    "她": [
+      "tā",
+      "指女性"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "漂": [
+      "piào",
+      "漂亮的漂"
+    ],
+    "亮": [
+      "liang",
+      "漂亮的亮"
+    ],
+    "送": [
+      "sòng",
+      "给予或赠送"
+    ],
+    "礼": [
+      "lǐ",
+      "礼物的礼"
+    ],
+    "物": [
+      "wù",
+      "物品"
+    ],
+    "请": [
+      "qǐng",
+      "请求"
+    ],
+    "玩": [
+      "wán",
+      "玩耍"
+    ],
+    "妹": [
+      "mèi",
+      "妹妹的妹"
+    ],
+    "觉": [
+      "jué",
+      "觉得的觉"
+    ],
+    "得": [
+      "de",
+      "表示结果"
+    ],
+    "奇": [
+      "qí",
+      "奇怪的奇"
+    ],
+    "怪": [
+      "guài",
+      "奇怪的怪"
+    ],
+    "母": [
+      "mǔ",
+      "母亲的母"
+    ],
+    "亲": [
+      "qīn",
+      "亲人的亲"
+    ],
+    "可": [
+      "kě",
+      "可以的可"
+    ],
+    "以": [
+      "yǐ",
+      "用来连接"
+    ],
+    "做": [
+      "zuò",
+      "成为或进行"
+    ],
+    "好": [
+      "hǎo",
+      "好的"
+    ],
+    "丈": [
+      "zhàng",
+      "丈夫的丈"
+    ],
+    "夫": [
+      "fū",
+      "丈夫的夫"
+    ],
+    "最": [
+      "zuì",
+      "程度最高"
+    ],
+    "后": [
+      "hòu",
+      "之后"
+    ],
+    "同": [
+      "tóng",
+      "一起"
+    ],
+    "意": [
+      "yì",
+      "同意的意"
+    ],
+    "嫁": [
+      "jià",
+      "女子结婚"
+    ],
+    "给": [
+      "gěi",
+      "给予"
+    ],
+    "了": [
+      "le",
+      "表示动作完成"
+    ],
+    "婚": [
+      "hūn",
+      "结婚的婚"
+    ],
+    "进": [
+      "jìn",
+      "进入"
+    ],
+    "对": [
+      "duì",
+      "面对或对待"
+    ],
+    "衣": [
+      "yī",
+      "衣服的衣"
+    ],
+    "服": [
+      "fu",
+      "衣服的服"
+    ],
+    "吃": [
+      "chī",
+      "吃东西"
+    ],
+    "食": [
+      "shí",
+      "食物的食"
+    ],
+    "还": [
+      "hái",
+      "仍然"
+    ],
+    "没": [
+      "méi",
+      "not; used in 没有"
+    ],
+    "点": [
+      "diǎn",
+      "一点"
+    ],
+    "害": [
+      "hài",
+      "伤害"
+    ],
+    "怕": [
+      "pà",
+      "害怕"
+    ],
+    "要": [
+      "yào",
+      "需要"
+    ],
+    "出": [
+      "chū",
+      "拿出来"
+    ],
+    "门": [
+      "mén",
+      "门"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "我": [
+      "wǒ",
+      "第一人称"
+    ],
+    "几": [
+      "jǐ",
+      "一些"
+    ],
+    "你": [
+      "nǐ",
+      "第二人称"
+    ],
+    "自": [
+      "zì",
+      "自己"
+    ],
+    "由": [
+      "yóu",
+      "自由的由"
+    ],
+    "用": [
+      "yòng",
+      "使用"
+    ],
+    "东": [
+      "dōng",
+      "东西的东"
+    ],
+    "西": [
+      "xī",
+      "东西的西"
+    ],
+    "不": [
+      "bù",
+      "表示否定"
+    ],
+    "打": [
+      "dǎ",
+      "打开的打"
+    ],
+    "开": [
+      "kāi",
+      "打开"
+    ],
+    "楼": [
+      "lóu",
+      "楼房的楼"
+    ],
+    "上": [
+      "shàng",
+      "上面的上"
+    ],
+    "面": [
+      "miàn",
+      "表面的面"
+    ],
+    "把": [
+      "bǎ",
+      "量词"
+    ],
+    "小": [
+      "xiǎo",
+      "尺寸不大"
+    ],
+    "钥": [
+      "yào",
+      "钥匙的钥"
+    ],
+    "匙": [
+      "shi",
+      "钥匙的匙"
+    ],
+    "这": [
+      "zhè",
+      "指示词"
+    ],
+    "每": [
+      "měi",
+      "每一个"
+    ],
+    "扇": [
+      "shàn",
+      "门窗的量词"
+    ],
+    "那": [
+      "nà",
+      "指示词"
+    ],
+    "秘": [
+      "mì",
+      "秘密的秘"
+    ],
+    "密": [
+      "mì",
+      "秘密的密"
+    ],
+    "千": [
+      "qiān",
+      "数字一千"
+    ],
+    "万": [
+      "wàn",
+      "数字一万"
+    ],
+    "也": [
+      "yě",
+      "表示同样"
+    ],
+    "看": [
+      "kàn",
+      "看见"
+    ],
+    "完": [
+      "wán",
+      "完成"
+    ],
+    "就": [
+      "jiù",
+      "表示很快"
+    ],
+    "走": [
+      "zǒu",
+      "离开"
+    ],
+    "回": [
+      "huí",
+      "回来"
+    ],
+    "到": [
+      "dào",
+      "到达"
+    ],
+    "见": [
+      "jiàn",
+      "看见"
+    ],
+    "手": [
+      "shǒu",
+      "帮助者"
+    ],
+    "红": [
+      "hóng",
+      "红色"
+    ],
+    "印": [
+      "yìn",
+      "印记的印"
+    ],
+    "知": [
+      "zhī",
+      "知道"
+    ],
+    "道": [
+      "dào",
+      "知道的道"
+    ],
+    "吓": [
+      "xià",
+      "吓人的吓"
+    ],
+    "坏": [
+      "huài",
+      "坏掉或不好"
+    ],
+    "关": [
+      "guān",
+      "关闭"
+    ],
+    "快": [
+      "kuài",
+      "速度快"
+    ],
+    "离": [
+      "lí",
+      "离开"
+    ],
+    "怎": [
+      "zěn",
+      "怎么的怎"
+    ],
+    "么": [
+      "me",
+      "怎么的么"
+    ],
+    "擦": [
+      "cā",
+      "擦掉"
+    ],
+    "掉": [
+      "diào",
+      "去掉"
+    ],
+    "会": [
+      "huì",
+      "将会"
+    ],
+    "发": [
+      "fā",
+      "发现"
+    ],
+    "现": [
+      "xiàn",
+      "发现的现"
+    ],
+    "极": [
+      "jí",
+      "非常"
+    ],
+    "写": [
+      "xiě",
+      "写字"
+    ],
+    "信": [
+      "xìn",
+      "信件"
+    ],
+    "来": [
+      "lái",
+      "来到"
+    ],
+    "帮": [
+      "bāng",
+      "帮助"
+    ],
+    "忙": [
+      "máng",
+      "帮忙的忙"
+    ],
+    "收": [
+      "shōu",
+      "收到"
+    ],
+    "立": [
+      "lì",
+      "立刻的立"
+    ],
+    "刻": [
+      "kè",
+      "立刻的刻"
+    ],
+    "起": [
+      "qǐ",
+      "一起的起"
+    ],
+    "办": [
+      "bàn",
+      "办法的办"
+    ],
+    "法": [
+      "fǎ",
+      "方法"
+    ],
+    "跑": [
+      "pǎo",
+      "跑步"
+    ],
+    "着": [
+      "zhe",
+      "表示状态"
+    ],
+    "生": [
+      "shēng",
+      "生活的生"
+    ],
+    "气": [
+      "qì",
+      "生气的气"
+    ],
+    "已": [
+      "yǐ",
+      "已经的已"
+    ],
+    "经": [
+      "jīng",
+      "已经的经"
+    ],
+    "能": [
+      "néng",
+      "有能力"
+    ],
+    "再": [
+      "zài",
+      "再次"
+    ],
+    "伤": [
+      "shāng",
+      "伤害"
+    ],
+    "任": [
+      "rèn",
+      "任何的任"
+    ],
+    "何": [
+      "hé",
+      "任何的何"
+    ],
+    "拿": [
+      "ná",
+      "拿在手里"
+    ],
+    "刀": [
+      "dāo",
+      "刀"
+    ],
+    "及": [
+      "jí",
+      "以及"
+    ],
+    "时": [
+      "shí",
+      "时间"
+    ],
+    "赶": [
+      "gǎn",
+      "赶到"
+    ],
+    "阻": [
+      "zǔ",
+      "阻止的阻"
+    ],
+    "止": [
+      "zhǐ",
+      "停止"
+    ],
+    "救": [
+      "jiù",
+      "救助"
+    ],
+    "此": [
+      "cǐ",
+      "从此的此"
+    ],
+    "安": [
+      "ān",
+      "安全的安"
+    ],
+    "全": [
+      "quán",
+      "全部"
+    ],
+    "地": [
+      "de",
+      "表示方式"
+    ],
+    "活": [
+      "huó",
+      "生活的活"
+    ],
+    "所": [
+      "suǒ",
+      "place; used in 所以"
+    ],
+    "因": [
+      "yīn",
+      "cause"
+    ],
+    "为": [
+      "wèi",
+      "for; used in 因为"
+    ],
+    "遇": [
+      "yù",
+      "encounter"
+    ],
+    "危": [
+      "wēi",
+      "danger"
+    ],
+    "险": [
+      "xiǎn",
+      "danger"
+    ],
+    "相": [
+      "xiāng",
+      "mutual; used in 相信"
+    ],
+    "己": [
+      "jǐ",
+      "self"
+    ],
+    "判": [
+      "pàn",
+      "judge"
+    ],
+    "断": [
+      "duàn",
+      "decide"
+    ],
+    "并": [
+      "bìng",
+      "and; also"
+    ],
+    "向": [
+      "xiàng",
+      "toward"
+    ],
+    "求": [
+      "qiú",
+      "seek"
+    ],
+    "助": [
+      "zhù",
+      "help"
+    ]
+  },
+  "lines": [
+    {
+      "id": "bluebeard-l001",
+      "type": "heading",
+      "text": "蓝胡子",
+      "words": [
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        }
+      ],
+      "translation": "Bluebeard"
+    },
+    {
+      "id": "bluebeard-l002",
+      "text": "从前，有一个有钱的男人。",
+      "translation": "Once upon a time, there was a rich man.",
+      "words": [
+        {
+          "text": "从前",
+          "pinyin": "cóngqián",
+          "meaning": "once upon a time"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "有钱",
+          "pinyin": "yǒuqián",
+          "meaning": "rich"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "男人",
+          "pinyin": "nánrén",
+          "meaning": "man"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l003",
+      "text": "他的胡子是蓝色的，所以人们叫他蓝胡子。",
+      "translation": "His beard was blue, so people called him Bluebeard.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "胡子",
+          "pinyin": "húzi",
+          "meaning": "beard"
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "meaning": "was"
+        },
+        {
+          "text": "蓝色",
+          "pinyin": "lánsè",
+          "meaning": "blue"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "所以",
+          "pinyin": "suǒyǐ",
+          "meaning": "so"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l004",
+      "text": "他住在一座大房子里，里面有很多房间和美丽的花园。",
+      "translation": "He lived in a large house with many rooms and a beautiful garden.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "住在",
+          "pinyin": "zhùzài",
+          "meaning": "lived in"
+        },
+        {
+          "text": "一座",
+          "pinyin": "yí zuò",
+          "meaning": "a"
+        },
+        {
+          "text": "大房子",
+          "pinyin": "dà fángzi",
+          "meaning": "large house"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "里面",
+          "pinyin": "lǐmiàn",
+          "meaning": "inside"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there were"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "rooms"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "美丽",
+          "pinyin": "měilì",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "花园",
+          "pinyin": "huāyuán",
+          "meaning": "garden"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l005",
+      "text": "他想找一位妻子。",
+      "translation": "He wanted to find a wife.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "meaning": "find"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "妻子",
+          "pinyin": "qīzi",
+          "meaning": "wife"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l006",
+      "text": "一天，他去拜访一家人。",
+      "translation": "One day, he visited a family.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "拜访",
+          "pinyin": "bàifǎng",
+          "meaning": "visit"
+        },
+        {
+          "text": "一家人",
+          "pinyin": "yì jiā rén",
+          "meaning": "a family"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l007",
+      "text": "这家人有两个女儿，她们都很漂亮。",
+      "translation": "The family had two daughters, and both were very beautiful.",
+      "words": [
+        {
+          "text": "这家人",
+          "pinyin": "zhè jiā rén",
+          "meaning": "this family"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "had"
+        },
+        {
+          "text": "两个",
+          "pinyin": "liǎng ge",
+          "meaning": "two"
+        },
+        {
+          "text": "女儿",
+          "pinyin": "nǚ'ér",
+          "meaning": "daughters"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "both"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l008",
+      "text": "蓝胡子送给她们很多礼物，请她们去他家玩。",
+      "translation": "Bluebeard gave them many gifts and invited them to visit his home.",
+      "words": [
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "送给",
+          "pinyin": "sònggěi",
+          "meaning": "gave"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "礼物",
+          "pinyin": "lǐwù",
+          "meaning": "gifts"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "invited"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "go"
+        },
+        {
+          "text": "他家",
+          "pinyin": "tājiā",
+          "meaning": "his home"
+        },
+        {
+          "text": "玩",
+          "pinyin": "wán",
+          "meaning": "visit; have fun"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l009",
+      "text": "一个妹妹觉得他很奇怪。",
+      "translation": "One of the sisters thought he was very strange.",
+      "words": [
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "one"
+        },
+        {
+          "text": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "younger sister"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "thought"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "奇怪",
+          "pinyin": "qíguài",
+          "meaning": "strange"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l010",
+      "text": "但她们的母亲觉得他可以做一个好丈夫。",
+      "translation": "But their mother thought he could be a good husband.",
+      "words": [
+        {
+          "text": "但",
+          "pinyin": "dàn",
+          "meaning": "but"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "their"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "母亲",
+          "pinyin": "mǔqīn",
+          "meaning": "mother"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "thought"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "could"
+        },
+        {
+          "text": "做",
+          "pinyin": "zuò",
+          "meaning": "become"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "meaning": "good"
+        },
+        {
+          "text": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaning": "husband"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l011",
+      "text": "最后，一个女儿同意嫁给了蓝胡子。",
+      "translation": "At last, one daughter agreed to marry Bluebeard.",
+      "words": [
+        {
+          "text": "最后",
+          "pinyin": "zuìhòu",
+          "meaning": "at last"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "one"
+        },
+        {
+          "text": "女儿",
+          "pinyin": "nǚ'ér",
+          "meaning": "daughter"
+        },
+        {
+          "text": "同意",
+          "pinyin": "tóngyì",
+          "meaning": "agreed"
+        },
+        {
+          "text": "嫁给",
+          "pinyin": "jiàgěi",
+          "meaning": "marry"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l012",
+      "text": "婚后，她住进了大房子。",
+      "translation": "After the wedding, she moved into the large house.",
+      "words": [
+        {
+          "text": "婚后",
+          "pinyin": "hūnhòu",
+          "meaning": "after the wedding"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "住进",
+          "pinyin": "zhùjìn",
+          "meaning": "moved into"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "大房子",
+          "pinyin": "dà fángzi",
+          "meaning": "large house"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l013",
+      "text": "她的丈夫对她很好。",
+      "translation": "Her husband treated her very well.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaning": "husband"
+        },
+        {
+          "text": "对",
+          "pinyin": "duì",
+          "meaning": "toward"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "好",
+          "pinyin": "hǎo",
+          "meaning": "kindly"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l014",
+      "text": "他给她漂亮的衣服和很多好吃的食物。",
+      "translation": "He gave her beautiful clothes and lots of delicious food.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "gave"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "漂亮",
+          "pinyin": "piàoliang",
+          "meaning": "beautiful"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "衣服",
+          "pinyin": "yīfu",
+          "meaning": "clothes"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "lots of"
+        },
+        {
+          "text": "好吃",
+          "pinyin": "hǎochī",
+          "meaning": "delicious"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "食物",
+          "pinyin": "shíwù",
+          "meaning": "food"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l015",
+      "text": "但是，她还是有一点害怕。",
+      "translation": "But she was still a little afraid.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "还是",
+          "pinyin": "háishi",
+          "meaning": "still"
+        },
+        {
+          "text": "有一点",
+          "pinyin": "yǒu yìdiǎn",
+          "meaning": "a little"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l016",
+      "text": "一天，蓝胡子要出门。",
+      "translation": "One day, Bluebeard had to go away.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "was going to"
+        },
+        {
+          "text": "出门",
+          "pinyin": "chūmén",
+          "meaning": "go away"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l017",
+      "text": "他说：“我要出去几天，你可以自由用家里的东西。”",
+      "translation": "He said, “I will be away for a few days, and you may use anything in the house freely.”",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "我",
+          "pinyin": "wǒ",
+          "meaning": "I"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "will"
+        },
+        {
+          "text": "出去",
+          "pinyin": "chūqù",
+          "meaning": "go away"
+        },
+        {
+          "text": "几天",
+          "pinyin": "jǐ tiān",
+          "meaning": "a few days"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "may"
+        },
+        {
+          "text": "自由",
+          "pinyin": "zìyóu",
+          "meaning": "freely"
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "meaning": "use"
+        },
+        {
+          "text": "家里",
+          "pinyin": "jiālǐ",
+          "meaning": "in the house"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "things"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l018",
+      "text": "但是，不要打开楼上最里面的门。",
+      "translation": "But do not open the door at the far end upstairs.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bú yào",
+          "meaning": "do not"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "open"
+        },
+        {
+          "text": "楼上",
+          "pinyin": "lóushàng",
+          "meaning": "upstairs"
+        },
+        {
+          "text": "最里面",
+          "pinyin": "zuì lǐmiàn",
+          "meaning": "at the far end"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l019",
+      "text": "他给她一把小钥匙。",
+      "translation": "He gave her a small key.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "gave"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "一把",
+          "pinyin": "yì bǎ",
+          "meaning": "a"
+        },
+        {
+          "text": "小",
+          "pinyin": "xiǎo",
+          "meaning": "small"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yàoshi",
+          "meaning": "key"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l020",
+      "text": "他说：“这把钥匙可以打开每一扇门，但是不要打开最里面的那扇门。”",
+      "translation": "He said, “This key can open every door, but do not open the one at the far end.”",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "这把",
+          "pinyin": "zhè bǎ",
+          "meaning": "this"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yàoshi",
+          "meaning": "key"
+        },
+        {
+          "text": "可以",
+          "pinyin": "kěyǐ",
+          "meaning": "can"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "open"
+        },
+        {
+          "text": "每一扇",
+          "pinyin": "měi yí shàn",
+          "meaning": "every"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bú yào",
+          "meaning": "do not"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "open"
+        },
+        {
+          "text": "最里面",
+          "pinyin": "zuì lǐmiàn",
+          "meaning": "at the far end"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "那扇",
+          "pinyin": "nà shàn",
+          "meaning": "that"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "。”"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l021",
+      "text": "说完后，他就走了。",
+      "translation": "After saying this, he left.",
+      "words": [
+        {
+          "text": "说完",
+          "pinyin": "shuōwán",
+          "meaning": "finish speaking"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "走",
+          "pinyin": "zǒu",
+          "meaning": "left"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l022",
+      "text": "几天后，蓝胡子还没有回到家。",
+      "translation": "A few days later, Bluebeard had not yet returned home.",
+      "words": [
+        {
+          "text": "几天后",
+          "pinyin": "jǐ tiān hòu",
+          "meaning": "a few days later"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "meaning": "still"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "had not"
+        },
+        {
+          "text": "回到",
+          "pinyin": "huídào",
+          "meaning": "return to"
+        },
+        {
+          "text": "家",
+          "pinyin": "jiā",
+          "meaning": "home"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l024",
+      "text": "她很害怕，因为她觉得秘密房间里有可怕的秘密。",
+      "translation": "She was very afraid because she thought the secret room held a terrible secret.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "害怕",
+          "pinyin": "hàipà",
+          "meaning": "afraid"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "因为",
+          "pinyin": "yīnwèi",
+          "meaning": "because"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "thought"
+        },
+        {
+          "text": "秘密",
+          "pinyin": "mìmì",
+          "meaning": "secret"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "room"
+        },
+        {
+          "text": "里",
+          "pinyin": "lǐ",
+          "meaning": "inside"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "可怕",
+          "pinyin": "kěpà",
+          "meaning": "terrible"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "秘密",
+          "pinyin": "mìmì",
+          "meaning": "secret"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l025",
+      "text": "她打开了那扇门，看到了很多女人的东西。",
+      "translation": "She opened the door and saw the belongings of many women.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "opened"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "那扇",
+          "pinyin": "nà shàn",
+          "meaning": "that"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看到",
+          "pinyin": "kàndào",
+          "meaning": "saw"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "女人",
+          "pinyin": "nǚrén",
+          "meaning": "women"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "belongings"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l026",
+      "text": "她吓坏了。",
+      "translation": "She was terrified.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "吓坏",
+          "pinyin": "xiàhuài",
+          "meaning": "terrify"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "change particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l027",
+      "text": "她想关上门，快点离开。",
+      "translation": "She wanted to close the door and get away quickly.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "关上",
+          "pinyin": "guānshàng",
+          "meaning": "close"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "快点",
+          "pinyin": "kuài diǎn",
+          "meaning": "quickly"
+        },
+        {
+          "text": "离开",
+          "pinyin": "líkāi",
+          "meaning": "leave"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l028",
+      "text": "但是，钥匙上的红色印子怎么也擦不掉。",
+      "translation": "But the red mark on the key would not come off.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "钥匙",
+          "pinyin": "yàoshi",
+          "meaning": "key"
+        },
+        {
+          "text": "上",
+          "pinyin": "shàng",
+          "meaning": "on"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "红色",
+          "pinyin": "hóngsè",
+          "meaning": "red"
+        },
+        {
+          "text": "印子",
+          "pinyin": "yìnzi",
+          "meaning": "mark"
+        },
+        {
+          "text": "怎么也",
+          "pinyin": "zěnme yě",
+          "meaning": "no matter how"
+        },
+        {
+          "text": "擦不掉",
+          "pinyin": "cā bu diào",
+          "meaning": "could not be rubbed off"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l029",
+      "text": "她知道丈夫会发现她打开了门。",
+      "translation": "She knew her husband would discover that she had opened the door.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "knew"
+        },
+        {
+          "text": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaning": "husband"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "would"
+        },
+        {
+          "text": "发现",
+          "pinyin": "fāxiàn",
+          "meaning": "discover"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "打开",
+          "pinyin": "dǎkāi",
+          "meaning": "opened"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l030",
+      "text": "她害怕极了，给妹妹写信，请她们快点来帮忙。",
+      "translation": "She was terribly afraid and wrote to her sisters, asking them to come and help quickly.",
+      "words": [
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "she"
+        },
+        {
+          "text": "害怕极了",
+          "pinyin": "hàipà jí le",
+          "meaning": "was terribly afraid"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "给",
+          "pinyin": "gěi",
+          "meaning": "to"
+        },
+        {
+          "text": "妹妹",
+          "pinyin": "mèimei",
+          "meaning": "sisters"
+        },
+        {
+          "text": "写信",
+          "pinyin": "xiěxìn",
+          "meaning": "write a letter"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "ask"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "them"
+        },
+        {
+          "text": "快点",
+          "pinyin": "kuài diǎn",
+          "meaning": "quickly"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "come"
+        },
+        {
+          "text": "帮忙",
+          "pinyin": "bāngmáng",
+          "meaning": "help"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l031",
+      "text": "妹妹们收到信后，立刻去找帮手。",
+      "translation": "When her sisters received the letter, they immediately went to find help.",
+      "words": [
+        {
+          "text": "妹妹们",
+          "pinyin": "mèimeimen",
+          "meaning": "sisters"
+        },
+        {
+          "text": "收到",
+          "pinyin": "shōudào",
+          "meaning": "received"
+        },
+        {
+          "text": "信",
+          "pinyin": "xìn",
+          "meaning": "letter"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "立刻",
+          "pinyin": "lìkè",
+          "meaning": "immediately"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "找",
+          "pinyin": "zhǎo",
+          "meaning": "find"
+        },
+        {
+          "text": "帮手",
+          "pinyin": "bāngshǒu",
+          "meaning": "help"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l032",
+      "text": "妹妹们很快来了，她们一起想办法。",
+      "translation": "Her sisters arrived quickly, and they thought of a plan together.",
+      "words": [
+        {
+          "text": "妹妹们",
+          "pinyin": "mèimeimen",
+          "meaning": "sisters"
+        },
+        {
+          "text": "很快",
+          "pinyin": "hěn kuài",
+          "meaning": "quickly"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "came"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "一起",
+          "pinyin": "yìqǐ",
+          "meaning": "together"
+        },
+        {
+          "text": "想办法",
+          "pinyin": "xiǎng bànfǎ",
+          "meaning": "think of a plan"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l033",
+      "text": "蓝胡子回来后，看见房间的门开着。",
+      "translation": "When Bluebeard returned, he saw that the room's door was open.",
+      "words": [
+        {
+          "text": "蓝胡子",
+          "pinyin": "Lán húzi",
+          "meaning": "Bluebeard"
+        },
+        {
+          "text": "回来",
+          "pinyin": "huílái",
+          "meaning": "return"
+        },
+        {
+          "text": "后",
+          "pinyin": "hòu",
+          "meaning": "after"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "房间",
+          "pinyin": "fángjiān",
+          "meaning": "room"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "门",
+          "pinyin": "mén",
+          "meaning": "door"
+        },
+        {
+          "text": "开着",
+          "pinyin": "kāizhe",
+          "meaning": "was open"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l023",
+      "text": "他看见妻子的手上有红色的印子。",
+      "translation": "He saw a red mark on his wife's hand.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "看见",
+          "pinyin": "kànjiàn",
+          "meaning": "saw"
+        },
+        {
+          "text": "妻子",
+          "pinyin": "qīzi",
+          "meaning": "wife"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "手上",
+          "pinyin": "shǒushang",
+          "meaning": "on the hand"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "红色",
+          "pinyin": "hóngsè",
+          "meaning": "red"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "印子",
+          "pinyin": "yìnzi",
+          "meaning": "mark"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l034",
+      "text": "他知道妻子看到了秘密。",
+      "translation": "He knew that his wife had seen the secret.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "knew"
+        },
+        {
+          "text": "妻子",
+          "pinyin": "qīzi",
+          "meaning": "wife"
+        },
+        {
+          "text": "看到了",
+          "pinyin": "kàndào le",
+          "meaning": "had seen"
+        },
+        {
+          "text": "秘密",
+          "pinyin": "mìmì",
+          "meaning": "secret"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l035",
+      "text": "他很生气，想伤害她。",
+      "translation": "He was very angry and wanted to hurt her.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "很",
+          "pinyin": "hěn",
+          "meaning": "very"
+        },
+        {
+          "text": "生气",
+          "pinyin": "shēngqì",
+          "meaning": "angry"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "hurt"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l036",
+      "text": "但是，妹妹们和帮手及时赶到，阻止了他。",
+      "translation": "But her sisters and their helpers arrived in time and stopped him.",
+      "words": [
+        {
+          "text": "但是",
+          "pinyin": "dànshì",
+          "meaning": "but"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "妹妹们",
+          "pinyin": "mèimeimen",
+          "meaning": "sisters"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "帮手",
+          "pinyin": "bāngshǒu",
+          "meaning": "helpers"
+        },
+        {
+          "text": "及时",
+          "pinyin": "jíshí",
+          "meaning": "in time"
+        },
+        {
+          "text": "赶到",
+          "pinyin": "gǎndào",
+          "meaning": "arrived"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "阻止",
+          "pinyin": "zǔzhǐ",
+          "meaning": "stopped"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l037",
+      "text": "他们救了她，从此以后，她们安全地生活。",
+      "translation": "They saved her, and from then on, the women lived safely.",
+      "words": [
+        {
+          "text": "他们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "救",
+          "pinyin": "jiù",
+          "meaning": "saved"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "她",
+          "pinyin": "tā",
+          "meaning": "her"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "从此以后",
+          "pinyin": "cóngcǐ yǐhòu",
+          "meaning": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "她们",
+          "pinyin": "tāmen",
+          "meaning": "they"
+        },
+        {
+          "text": "安全",
+          "pinyin": "ānquán",
+          "meaning": "safely"
+        },
+        {
+          "text": "地",
+          "pinyin": "de",
+          "meaning": "adverb marker"
+        },
+        {
+          "text": "生活",
+          "pinyin": "shēnghuó",
+          "meaning": "lived"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "bluebeard-l038",
+      "text": "遇到危险时，要相信自己的判断，并向可信的人求助。",
+      "translation": "When you are in danger, trust your judgment and seek help from people you can trust.",
+      "words": [
+        {
+          "text": "遇到",
+          "pinyin": "yùdào",
+          "meaning": "encounter"
+        },
+        {
+          "text": "危险",
+          "pinyin": "wēixiǎn",
+          "meaning": "danger"
+        },
+        {
+          "text": "时",
+          "pinyin": "shí",
+          "meaning": "when"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "should"
+        },
+        {
+          "text": "相信",
+          "pinyin": "xiāngxìn",
+          "meaning": "trust"
+        },
+        {
+          "text": "自己",
+          "pinyin": "zìjǐ",
+          "meaning": "oneself"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "判断",
+          "pinyin": "pànduàn",
+          "meaning": "judgment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "并",
+          "pinyin": "bìng",
+          "meaning": "and"
+        },
+        {
+          "text": "向",
+          "pinyin": "xiàng",
+          "meaning": "to"
+        },
+        {
+          "text": "可信",
+          "pinyin": "kěxìn",
+          "meaning": "trustworthy"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "人",
+          "pinyin": "rén",
+          "meaning": "people"
+        },
+        {
+          "text": "求助",
+          "pinyin": "qiúzhù",
+          "meaning": "seek help"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

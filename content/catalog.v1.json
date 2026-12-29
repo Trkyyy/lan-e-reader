@@ -18,6 +18,60 @@
       "languageLabel": "简体中文",
       "title": "神秘的黑狗和白狗",
       "englishTitle": "El Cadejo: The Mysterious Black and White Dogs"
+    },
+    {
+      "id": "goldilocks-three-bears-zh-hans",
+      "version": "1.0.0",
+      "file": "books/goldilocks-three-bears-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "金发姑娘和三只熊",
+      "englishTitle": "Goldilocks and the Three Bears"
+    },
+    {
+      "id": "king-arthur-sword-in-stone-zh-hans",
+      "version": "1.0.0",
+      "file": "books/king-arthur-sword-in-stone-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "亚瑟王和石中剑",
+      "englishTitle": "King Arthur and the Sword in the Stone"
+    },
+    {
+      "id": "merlin-the-wizard-zh-hans",
+      "version": "1.0.0",
+      "file": "books/merlin-the-wizard-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "魔法师梅林",
+      "englishTitle": "Merlin the Wizard"
+    },
+    {
+      "id": "bluebeard-zh-hans",
+      "version": "1.0.0",
+      "file": "books/bluebeard-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "蓝胡子",
+      "englishTitle": "Bluebeard"
+    },
+    {
+      "id": "cinderella-zh-hans",
+      "version": "1.0.0",
+      "file": "books/cinderella-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "灰姑娘",
+      "englishTitle": "Cinderella"
+    },
+    {
+      "id": "puss-in-boots-zh-hans",
+      "version": "1.0.0",
+      "file": "books/puss-in-boots-zh-hans/v1.0.0.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "穿靴子的猫",
+      "englishTitle": "Puss in Boots"
     }
   ]
 }
