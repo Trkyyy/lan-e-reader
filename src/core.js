@@ -111,11 +111,18 @@ export function readContinueStory(storage, stories) {
   }
 }
 
+function resolveSavedLine(story, position) {
+  if (typeof position !== 'string') return null;
+  const alias = story.lineIdAliases && Object.prototype.hasOwnProperty.call(story.lineIdAliases, position)
+    ? story.lineIdAliases[position] : position;
+  return story.lines.some(line => line.id === alias) ? alias : null;
+}
+
 export function readSavedLine(storage, story) {
   try {
     const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
     const position = saved.positions?.[story.id] || (saved.storyId === story.id ? saved.lineId : null);
-    return story.lines.some(line => line.id === position) ? position : null;
+    return resolveSavedLine(story, position);
   } catch {
     return null;
   }
@@ -125,8 +132,9 @@ export function readSavedOffset(storage, story, lineId) {
   try {
     const saved = JSON.parse(storage.getItem(STORAGE_KEY) || '{}');
     const offset = saved.positionOffsets?.[story.id];
+    const position = saved.positions?.[story.id] || (saved.storyId === story.id ? saved.lineId : null);
     const line = story.lines.find(item => item.id === lineId);
-    return line && Number.isInteger(offset) && offset >= 0 && offset < wordGroups(line.words).length ? offset : 0;
+    return position === lineId && line && Number.isInteger(offset) && offset >= 0 && offset < wordGroups(line.words).length ? offset : 0;
   } catch {
     return 0;
   }
@@ -139,7 +147,7 @@ export function readState(storage, story) {
     return {
       pinyin: saved.pinyin === true,
       readingSpaceCollapsed: saved.readingSpaceCollapsed === true,
-      lineId: story.lines.some(line => line.id === position) ? position : story.lines[0].id,
+      lineId: resolveSavedLine(story, position) || story.lines[0].id,
       available: true
     };
   } catch {

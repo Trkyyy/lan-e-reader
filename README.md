@@ -1,4 +1,4 @@
-# Little Lantern
+# 中阅 / Middle reader
 
 A small, mobile-friendly Mandarin and Irish reader for complete beginners.
 Choose a language, browse its story shelf and open a book, tapping words for
@@ -20,12 +20,20 @@ Open `http://localhost:8000/`. A server is required to load the catalog and
 books. Run `npm run validate` to validate all book versions and `npm test` for
 the reader and library checks.
 
+The unlinked `/storydetails/` page exports catalog stories as plain text in
+the target language, English, or both. It is publicly accessible and provides
+no authentication or privacy; on GitHub Pages use
+`/lan-e-reader/storydetails/`.
+
 ## Deploy
 
 GitHub Pages can publish the repository's static files from a branch root.
 Select the publishing branch in **Settings → Pages** and run `npm run validate`
 and `npm test` before publishing updates. Asset and book URLs are relative, so
 the site also works under `/lan-e-reader/`.
+When a reader update depends on changed core behavior, advance the version
+queries on the `app.js` script in `index.html` and its `core.js` import so
+returning browsers load the updated modules.
 
 ## Content and storage
 
@@ -49,8 +57,9 @@ validated. No external dictionary data is included.
 
 To publish a revision, add a new versioned book file and update its catalog
 entry. Preserve existing book and line IDs so saved positions continue to work;
-changing or removing IDs requires an explicit migration. Keep historical
-versions as separate files. The `content/books/raw` directory is for unmodified
+when removing a line, map its old ID to an existing line in the new book's
+`lineIdAliases` so saved positions can migrate. Keep historical versions as
+separate files. The `content/books/raw` directory is for unmodified
 input files and is not included in the published-book validation.
 `npm run validate` checks the catalog and every versioned book file, including
 historical versions, but cannot establish linguistic accuracy.

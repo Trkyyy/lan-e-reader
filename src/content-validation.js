@@ -102,5 +102,12 @@ export function validateBook(book, entry) {
       requireValue(indices.every(index => book.lines[index].translation === line.translation), `${line.id} has inconsistent sentence translations`);
     }
   }
+  if (book.lineIdAliases !== undefined) {
+    requireValue(isObject(book.lineIdAliases), 'Book lineIdAliases must be an object');
+    for (const [oldId, newId] of Object.entries(book.lineIdAliases)) {
+      requireValue(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oldId) && !ids.has(oldId), `Invalid previous line id: ${oldId}`);
+      requireValue(typeof newId === 'string' && ids.has(newId), `Invalid replacement line id for ${oldId}`);
+    }
+  }
   return book;
 }

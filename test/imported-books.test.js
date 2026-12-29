@@ -21,8 +21,8 @@ const expected = {
     annotations: '7751272a15f69b27a207da3eab9ae7281e4dfedcab5aba0942c1c1d2a0e8787b'
   },
   'merlin-the-wizard-zh-hans': {
-    source: '2a67b218c6489a5169893d966180fdab348d53b1e232e9ca473c012bf91405d0',
-    english: 'f448104b8573e2f86f987fc71d959108db22ea6eda2af8d78957730d56bba2c6',
+    source: '1154fa53da534010593ea1b9330ab78bd48062aeabd93c383ff2b0a1706b46b8',
+    english: '86d2958631087fff8ffeb84d2f933b8b4232a0e444974c79c80d14ae51f2c1e2',
     annotations: '6351d303763525f1ae35f1c03b387a5a5ea9a6f52903ab10e25d74c6cd66e08f'
   }
 };
@@ -36,7 +36,8 @@ test('imported books preserve the supplied text, translations, and word annotati
     const book = load(entry);
     assert.equal(hash(book.lines.map(line => sentenceText(line.words)).join('')), fingerprints.source, id);
     assert.equal(hash(book.lines.map(line => line.translation).join(' ')), fingerprints.english, id);
-    const annotations = book.lines.slice(1, -1).flatMap(line =>
+    const annotatedLines = id === 'merlin-the-wizard-zh-hans' ? book.lines.slice(1) : book.lines.slice(1, -1);
+    const annotations = annotatedLines.flatMap(line =>
       line.words.filter(word => word.meaning).map(word => [word.text, word.pinyin, word.meaning]));
     assert.equal(hash(JSON.stringify(annotations)), fingerprints.annotations, id);
     assert.equal(book.reviewStatus, 'unreviewed-draft');
@@ -44,6 +45,17 @@ test('imported books preserve the supplied text, translations, and word annotati
     assert.equal(book.endMessage, '');
     assert.equal(book.endTranslation, '');
   }
+});
+
+test('Merlin keeps the source ending once and preserves the previous version', () => {
+  const entry = catalog.books.find(item => item.id === 'merlin-the-wizard-zh-hans');
+  const current = load(entry);
+  const previous = JSON.parse(readFileSync(new URL('../content/books/merlin-the-wizard-zh-hans/v1.0.0.json', import.meta.url), 'utf8'));
+  assert.equal(entry.version, '1.0.1');
+  assert.equal(previous.lines.at(-1).id, 'merlin-024');
+  assert.equal(current.lines.at(-1).id, 'merlin-023');
+  assert.deepEqual(current.lines, previous.lines.slice(0, -1));
+  assert.equal(current.lineIdAliases['merlin-024'], 'merlin-023');
 });
 
 test('Goldilocks dialogue retains its source passage and aligned sentence translations', () => {
@@ -151,7 +163,7 @@ test('content validation ignores raw input but still checks uncatalogued version
     copyFileSync(new URL('../src/content-validation.js', import.meta.url), path.join(temp, 'src', 'content-validation.js'));
     writeFileSync(path.join(temp, 'package.json'), '{"type":"module"}');
     writeFileSync(path.join(temp, 'content', 'catalog.v1.json'), JSON.stringify({ schemaVersion: 1, books: [entry] }));
-    writeFileSync(path.join(temp, 'content', 'books', entry.id, 'v1.0.0.json'), JSON.stringify(book));
+    writeFileSync(path.join(temp, 'content', 'books', entry.id, `v${entry.version}.json`), JSON.stringify(book));
     writeFileSync(path.join(temp, 'content', 'books', 'raw', 'source', 'story.json'), 'not reader JSON');
     assert.doesNotThrow(() => execFileSync(process.execPath, [path.join(temp, 'scripts', 'validate-content.js')]));
     writeFileSync(path.join(temp, 'content', 'books', entry.id, 'v2.0.0.json'), JSON.stringify(book));

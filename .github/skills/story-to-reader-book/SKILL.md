@@ -27,6 +27,7 @@ Use this skill when creating or importing a story for this repository's reader. 
 - Give each source sentence line exactly one matching English sentence in `translation`. Keep translation sentence count and order aligned one-to-one; do not attach a paragraph translation to every line.
 - Keep chapter titles or other non-sentence text separate and mark it with `type: "heading"`. Do not use headings to evade sentence alignment.
 - Put any ending sentences in the final story lines with aligned translations and annotations. Leave `endMessage` and `endTranslation` as empty strings; the reader does not display a separate ending message.
+- Compare any supplied ending message with the final story lines before importing it. Flag exact or near-duplicate endings for editorial review; do not automatically remove intentional repetition or rewrite user text without authorization.
 - Tokenize each source line into reader words and punctuation. Preserve the exact source line when `(prefix || "") + text` is concatenated across its tokens. `prefix`, when present, may contain spaces only. Punctuation tokens have no meaning or pronunciation annotation.
 - Give each line a stable lowercase hyphenated `id`. When splitting an existing passage, preserve its original line ID for the first sentence when possible; use `sourcePassageId` to group related sentence lines.
 
@@ -56,6 +57,7 @@ Create the book at `content/books/<id>/v<version>.json` using the current schema
 - Top-level fields: `schemaVersion: 1`, `version`, `id`, `language`, `languageLabel`, `hasPinyin`, `title`, `englishTitle`, `description`, `endMessage`, `endTranslation`, `provenance` (`source` and `review`), and `lines`.
 - Include `reviewStatus`, `levelLabel`, and `characters` when applicable. Chinese books require `characters`; Irish books do not.
 - Each line has a unique slug `id`, a nonempty `translation`, and a nonempty `words` array of tokens with `text`, optional space-only `prefix`, and a `meaning` for every word token. Sentence lines have a one-sentence English translation; heading lines have a short matching heading translation. Meaningful Mandarin tokens also need `pinyin`; punctuation tokens have no meaning or Pinyin. Optional line fields are `type: "heading"` and `sourcePassageId`.
+- If a revision removes a previously published line, add a `lineIdAliases` object mapping its old ID directly to an appropriate current line ID so saved positions continue to work.
 - Catalog metadata (`id`, `version`, `language`, `languageLabel`, `title`, and `englishTitle`) must exactly match the book. Follow `src/content-validation.js` as the authoritative schema validator; do not invent extra required fields.
 
 ## Verify and report

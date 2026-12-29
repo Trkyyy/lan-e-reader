@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Story export | Little Lantern</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell header-content">
+      <a href="../" class="brand">Little Lantern</a>
+      <span class="header-label">CONTENT TOOLS / STORY EXPORT</span>
+    </div>
+  </header>
+  <main class="shell">
+    <p class="eyebrow">CONTENT TOOLS</p>
+    <h1>Story export</h1>
+    <p class="intro">Export the complete story text from the current catalog.</p>
+    <p class="notice">This page is unlinked, not private. Anyone with its address can access it.</p>
+
+    <section class="panel" aria-labelledby="export-heading">
+      <div class="panel-heading">
+        <h2 id="export-heading">Export settings</h2>
+        <span>PLAIN TEXT</span>
+      </div>
+      <div class="settings">
+        <div class="field">
+          <label for="story">Story</label>
+          <select id="story" disabled>
+            <option value="">Loading stories…</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="format">Include</label>
+          <select id="format" disabled>
+            <option value="target">Target language</option>
+            <option value="english">English translation</option>
+            <option value="both">Both, aligned by line</option>
+          </select>
+        </div>
+      </div>
+      <p id="review-notice" class="review-notice" hidden></p>
+      <p id="status" role="status" aria-live="polite">Loading the catalog…</p>
+      <p id="error" class="error" role="alert" hidden></p>
+      <button id="retry" class="secondary" type="button" hidden>Try again</button>
+      <noscript><p class="error">JavaScript is required to load and export stories.</p></noscript>
+    </section>
+
+    <section class="panel" aria-labelledby="output-heading">
+      <div class="panel-heading">
+        <h2 id="output-heading">Plain-text output</h2>
+        <button id="copy" type="button" disabled>Copy text</button>
+      </div>
+      <p class="hint">With both languages selected, each target line is followed by its English translation.</p>
+      <label class="visually-hidden" for="output">Story text</label>
+      <textarea id="output" readonly spellcheck="false" placeholder="Choose a story to see its text."></textarea>
+    </section>
+  </main>
+</body>
+</html>

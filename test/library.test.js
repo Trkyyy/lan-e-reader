@@ -120,6 +120,19 @@ test('book validation rejects missing annotations, provenance, references and mi
   assert.throws(() => validateBook(invalid, entry), /version does not match/);
 });
 
+test('saved-position aliases target current lines without suppressing repeated dialogue', () => {
+  const repeated = structuredClone(book);
+  repeated.lines.push({ ...structuredClone(repeated.lines[1]), id: 'repeated-dialogue' });
+  repeated.lineIdAliases = { 'retired-line': repeated.lines[1].id };
+  assert.doesNotThrow(() => validateBook(repeated, entry));
+  repeated.lineIdAliases = { 'retired-line': 'missing-line' };
+  assert.throws(() => validateBook(repeated, entry), /Invalid replacement line id/);
+  repeated.lineIdAliases = { [repeated.lines[1].id]: 'repeated-dialogue' };
+  assert.throws(() => validateBook(repeated, entry), /Invalid previous line id/);
+  repeated.lineIdAliases = [];
+  assert.throws(() => validateBook(repeated, entry), /lineIdAliases must be an object/);
+});
+
 test('ending fields accept empty text but reject non-string values', () => {
   const invalid = structuredClone(book);
   assert.doesNotThrow(() => validateBook(invalid, entry));

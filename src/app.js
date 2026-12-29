@@ -1,4 +1,4 @@
-import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js';
+import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js?v=2';
 import { loadBook, loadCatalog } from './library.js';
 
 const $ = selector => document.querySelector(selector);
@@ -7,7 +7,9 @@ const storyElement = $('#story');
 const home = $('#home');
 const details = $('#details');
 const reader = $('#reader');
-const languageSelect = $('#target-language-select');
+const languageControl = $('#target-language');
+const languageInputs = [...languageControl.querySelectorAll('input')];
+const selectedLanguage = () => languageInputs.find(input => input.checked).value;
 const bookShelf = $('#book-shelf');
 const libraryStatus = $('#library-status');
 const libraryError = $('#library-error');
@@ -291,8 +293,9 @@ toggle.addEventListener('change', () => {
   persist();
   paginate();
 });
-languageSelect.addEventListener('change', () => {
-  renderHome();
+languageControl.addEventListener('change', () => {
+  if (!details.hidden) $('#close-details').click();
+  else renderHome();
 });
 previousPage.addEventListener('click', () => {
   moveToPage(currentPage - 1);
@@ -345,7 +348,7 @@ $('#restart').addEventListener('click', () => {
 });
 
 function startLoading(message) {
-  languageSelect.disabled = true;
+  languageControl.disabled = true;
   home.querySelectorAll('.book-card').forEach(button => { button.disabled = true; });
   libraryStatus.hidden = false;
   libraryStatus.textContent = message;
@@ -360,7 +363,7 @@ function showLibraryError(error, retry) {
   libraryError.textContent = error.message;
   libraryRetry.hidden = false;
   retryAction = retry;
-  languageSelect.disabled = !catalog;
+  languageControl.disabled = !catalog;
   home.querySelectorAll('.book-card').forEach(button => { button.disabled = false; });
 }
 
@@ -391,7 +394,7 @@ async function chooseBook(entry) {
   home.hidden = true;
   details.hidden = false;
   document.body.classList.add('reading-mode');
-  languageSelect.disabled = false;
+  languageControl.disabled = false;
   libraryStatus.hidden = true;
   libraryError.hidden = true;
   libraryRetry.hidden = true;
@@ -409,6 +412,7 @@ function savedPosition() {
 function renderDetails() {
   $('#details-cover-title').textContent = story.title;
   $('#details-cover-title').lang = story.language;
+  $('.details-cover').dataset.tone = String(catalog.books.findIndex(book => book.id === story.id) % 8);
   $('#details-title').textContent = story.title;
   $('#details-title').lang = story.language;
   $('#details-subtitle').textContent = story.englishTitle;
@@ -453,6 +457,7 @@ function createBookCard(entry, continued = false) {
   button.setAttribute('aria-label', `View story details for ${entry.englishTitle}`);
   const cover = document.createElement('span');
   cover.className = 'book-cover';
+  cover.dataset.tone = String(catalog.books.findIndex(book => book.id === entry.id) % 8);
   cover.setAttribute('aria-hidden', 'true');
   const coverTitle = document.createElement('span');
   coverTitle.lang = entry.language;
@@ -478,7 +483,9 @@ function createBookCard(entry, continued = false) {
 }
 
 function renderHome() {
-  const books = booksForLanguage(catalog.books, languageSelect.value);
+  const language = selectedLanguage();
+  const books = booksForLanguage(catalog.books, language);
+  $('#library-count').textContent = `${books.length} ${books.length === 1 ? 'story' : 'stories'} to read in ${language === 'ga' ? 'Irish' : 'Chinese'}`;
   const continued = readContinueStory(storage, books);
   const others = books.filter(book => book.id !== continued?.id);
   $('#continue-section').hidden = !continued;
@@ -487,7 +494,7 @@ function renderHome() {
   bookShelf.replaceChildren(...others.map(entry => createBookCard(entry)));
   $('#no-other-books').hidden = others.length > 0;
   libraryStatus.hidden = books.length > 0;
-  if (!books.length) libraryStatus.textContent = `No ${languageSelect.value === 'ga' ? 'Irish' : 'Chinese'} stories are available yet.`;
+  if (!books.length) libraryStatus.textContent = `No ${language === 'ga' ? 'Irish' : 'Chinese'} stories are available yet.`;
   libraryError.hidden = true;
   libraryRetry.hidden = true;
 }
@@ -522,8 +529,10 @@ async function initializeLibrary() {
     showLibraryError(error, initializeLibrary);
     return;
   }
-  languageSelect.disabled = false;
-  languageSelect.value = readSelectedStory(storage, catalog.books).language;
+  languageControl.disabled = false;
+  const language = readSelectedStory(storage, catalog.books).language;
+  const input = languageInputs.find(item => item.value === language);
+  if (input) input.checked = true;
   renderHome();
 }
 

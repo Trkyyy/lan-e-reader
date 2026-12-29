@@ -1,0 +1,1676 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.1",
+  "id": "merlin-the-wizard-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "魔法师梅林",
+  "englishTitle": "Merlin the Wizard",
+  "description": "魔法师梅林住在森林里。他帮助亚瑟王学习怎样成为一位好国王。",
+  "endMessage": "",
+  "endTranslation": "",
+  "lineIdAliases": {
+    "merlin-024": "merlin-023"
+  },
+  "provenance": {
+    "source": "A beginner-friendly retelling inspired by traditional Merlin legends from Arthurian folklore.",
+    "review": "Unreviewed draft. The A1 level and all language annotations have not been independently validated. Imported annotations and structural edits remain unreviewed."
+  },
+  "characters": {
+    "魔": [
+      "mó",
+      "魔法的魔"
+    ],
+    "法": [
+      "fǎ",
+      "魔法的法"
+    ],
+    "师": [
+      "shī",
+      "老师的师"
+    ],
+    "梅": [
+      "méi",
+      "梅林的梅"
+    ],
+    "林": [
+      "lín",
+      "梅林的林"
+    ],
+    "很": [
+      "hěn",
+      "表示程度"
+    ],
+    "久": [
+      "jiǔ",
+      "时间长"
+    ],
+    "以": [
+      "yǐ",
+      "以前的以"
+    ],
+    "前": [
+      "qián",
+      "以前的前"
+    ],
+    "有": [
+      "yǒu",
+      "拥有或存在"
+    ],
+    "一": [
+      "yī",
+      "数字一"
+    ],
+    "位": [
+      "wèi",
+      "人的量词"
+    ],
+    "老": [
+      "lǎo",
+      "年老的老"
+    ],
+    "人": [
+      "rén",
+      "人的人"
+    ],
+    "住": [
+      "zhù",
+      "居住的住"
+    ],
+    "在": [
+      "zài",
+      "表示位置"
+    ],
+    "森": [
+      "sēn",
+      "森林的森"
+    ],
+    "里": [
+      "lǐ",
+      "里面的里"
+    ],
+    "他": [
+      "tā",
+      "指男性的他"
+    ],
+    "知": [
+      "zhī",
+      "知道的知"
+    ],
+    "道": [
+      "dào",
+      "知道的道"
+    ],
+    "许": [
+      "xǔ",
+      "许多的许"
+    ],
+    "多": [
+      "duō",
+      "数量多"
+    ],
+    "神": [
+      "shén",
+      "神奇的神"
+    ],
+    "奇": [
+      "qí",
+      "奇妙的奇"
+    ],
+    "的": [
+      "de",
+      "表示修饰或所属"
+    ],
+    "事": [
+      "shì",
+      "事情的事"
+    ],
+    "也": [
+      "yě",
+      "同样"
+    ],
+    "会": [
+      "huì",
+      "能够"
+    ],
+    "用": [
+      "yòng",
+      "使用"
+    ],
+    "帮": [
+      "bāng",
+      "帮助"
+    ],
+    "别": [
+      "bié",
+      "别人"
+    ],
+    "天": [
+      "tiān",
+      "日子的天"
+    ],
+    "个": [
+      "gè",
+      "常用量词"
+    ],
+    "男": [
+      "nán",
+      "男性的男"
+    ],
+    "孩": [
+      "hái",
+      "孩子的孩"
+    ],
+    "叫": [
+      "jiào",
+      "名字叫的叫"
+    ],
+    "亚": [
+      "yà",
+      "亚瑟的亚"
+    ],
+    "瑟": [
+      "sè",
+      "亚瑟的瑟"
+    ],
+    "王": [
+      "wáng",
+      "国王的王"
+    ],
+    "还": [
+      "hái",
+      "仍然"
+    ],
+    "不": [
+      "bù",
+      "否定"
+    ],
+    "是": [
+      "shì",
+      "表示判断"
+    ],
+    "国": [
+      "guó",
+      "国家的国"
+    ],
+    "想": [
+      "xiǎng",
+      "想要"
+    ],
+    "成": [
+      "chéng",
+      "成为"
+    ],
+    "为": [
+      "wéi",
+      "成为的为"
+    ],
+    "好": [
+      "hǎo",
+      "好的好"
+    ],
+    "时": [
+      "shí",
+      "时间的时"
+    ],
+    "来": [
+      "lái",
+      "到来的来"
+    ],
+    "到": [
+      "dào",
+      "到达"
+    ],
+    "城": [
+      "chéng",
+      "城市的城"
+    ],
+    "堡": [
+      "bǎo",
+      "城堡的堡"
+    ],
+    "找": [
+      "zhǎo",
+      "寻找"
+    ],
+    "说": [
+      "shuō",
+      "说话"
+    ],
+    "你": [
+      "nǐ",
+      "指对方"
+    ],
+    "学": [
+      "xué",
+      "学习"
+    ],
+    "习": [
+      "xí",
+      "学习的习"
+    ],
+    "重": [
+      "zhòng",
+      "重要的重"
+    ],
+    "要": [
+      "yào",
+      "需要的要"
+    ],
+    "东": [
+      "dōng",
+      "东西的东"
+    ],
+    "西": [
+      "xī",
+      "东西的西"
+    ],
+    "但": [
+      "dàn",
+      "但是的但"
+    ],
+    "只": [
+      "zhǐ",
+      "不只是的只"
+    ],
+    "善": [
+      "shàn",
+      "善良的善"
+    ],
+    "良": [
+      "liáng",
+      "善良的良"
+    ],
+    "和": [
+      "hé",
+      "连接词"
+    ],
+    "勇": [
+      "yǒng",
+      "勇敢的勇"
+    ],
+    "敢": [
+      "gǎn",
+      "勇敢的敢"
+    ],
+    "听": [
+      "tīng",
+      "听见的听"
+    ],
+    "了": [
+      "le",
+      "表示完成或变化"
+    ],
+    "后": [
+      "hòu",
+      "之后的后"
+    ],
+    "每": [
+      "měi",
+      "每一个的每"
+    ],
+    "都": [
+      "dōu",
+      "全部"
+    ],
+    "去": [
+      "qù",
+      "前往"
+    ],
+    "见": [
+      "jiàn",
+      "看见的见"
+    ],
+    "看": [
+      "kàn",
+      "观看"
+    ],
+    "书": [
+      "shū",
+      "书本的书"
+    ],
+    "故": [
+      "gù",
+      "故事的故"
+    ],
+    "怎": [
+      "zěn",
+      "怎样的怎"
+    ],
+    "样": [
+      "yàng",
+      "样子的样"
+    ],
+    "助": [
+      "zhù",
+      "帮助"
+    ],
+    "穷": [
+      "qióng",
+      "贫穷的穷"
+    ],
+    "苦": [
+      "kǔ",
+      "辛苦的苦"
+    ],
+    "们": [
+      "men",
+      "表示复数"
+    ],
+    "教": [
+      "jiāo",
+      "教导的教"
+    ],
+    "话": [
+      "huà",
+      "说的话"
+    ],
+    "条": [
+      "tiáo",
+      "细长物品的量词"
+    ],
+    "大": [
+      "dà",
+      "大小的大"
+    ],
+    "龙": [
+      "lóng",
+      "龙的龙"
+    ],
+    "它": [
+      "tā",
+      "指动物或物品"
+    ],
+    "山": [
+      "shān",
+      "山的山"
+    ],
+    "上": [
+      "shàng",
+      "上面的上"
+    ],
+    "害": [
+      "hài",
+      "伤害的害"
+    ],
+    "怕": [
+      "pà",
+      "害怕的怕"
+    ],
+    "走": [
+      "zǒu",
+      "行走"
+    ],
+    "下": [
+      "xià",
+      "下面"
+    ],
+    "对": [
+      "duì",
+      "表示正确"
+    ],
+    "请": [
+      "qǐng",
+      "请求或邀请"
+    ],
+    "伤": [
+      "shāng",
+      "伤害的伤"
+    ],
+    "着": [
+      "zhe",
+      "表示状态持续"
+    ],
+    "觉": [
+      "jué",
+      "觉得的觉"
+    ],
+    "得": [
+      "de",
+      "补语标记"
+    ],
+    "这": [
+      "zhè",
+      "这个的这"
+    ],
+    "答": [
+      "dá",
+      "回答的答"
+    ],
+    "应": [
+      "yìng",
+      "答应的应"
+    ],
+    "从": [
+      "cóng",
+      "从此的从"
+    ],
+    "此": [
+      "cǐ",
+      "从此的此"
+    ],
+    "再": [
+      "zài",
+      "再次"
+    ],
+    "家": [
+      "jiā",
+      "大家"
+    ],
+    "件": [
+      "jiàn",
+      "事情的量词"
+    ],
+    "让": [
+      "ràng",
+      "使得"
+    ],
+    "更": [
+      "gèng",
+      "更加"
+    ],
+    "喜": [
+      "xǐ",
+      "喜欢的喜"
+    ],
+    "欢": [
+      "huān",
+      "喜欢的欢"
+    ],
+    "直": [
+      "zhí",
+      "一直的直"
+    ],
+    "真": [
+      "zhēn",
+      "真的真"
+    ],
+    "正": [
+      "zhèng",
+      "真正的正"
+    ],
+    "智": [
+      "zhì",
+      "智慧的智"
+    ],
+    "慧": [
+      "huì",
+      "智慧的慧"
+    ],
+    "包": [
+      "bāo",
+      "包括的包"
+    ],
+    "括": [
+      "kuò",
+      "包括的括"
+    ],
+    "名": [
+      "míng",
+      "name"
+    ],
+    "字": [
+      "zì",
+      "character; name"
+    ],
+    "身": [
+      "shēn",
+      "body; oneself"
+    ],
+    "边": [
+      "biān",
+      "side"
+    ],
+    "告": [
+      "gào",
+      "tell"
+    ],
+    "诉": [
+      "sù",
+      "tell; speak"
+    ]
+  },
+  "lines": [
+    {
+      "id": "merlin-001",
+      "type": "heading",
+      "text": "魔法师梅林",
+      "translation": "Merlin the Wizard",
+      "words": [
+        {
+          "text": "魔法师",
+          "pinyin": "mófǎshī",
+          "meaning": "wizard"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méilín",
+          "meaning": "Merlin"
+        }
+      ]
+    },
+    {
+      "id": "merlin-002",
+      "text": "很久以前，有一位老人住在森林里。",
+      "translation": "Long ago, an old man lived in a forest.",
+      "words": [
+        {
+          "text": "很久以前",
+          "pinyin": "hěn jiǔ yǐqián",
+          "meaning": "long ago"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "an"
+        },
+        {
+          "text": "老人",
+          "pinyin": "lǎorén",
+          "meaning": "old man"
+        },
+        {
+          "text": "住在",
+          "pinyin": "zhùzài",
+          "meaning": "lived in"
+        },
+        {
+          "text": "森林里",
+          "pinyin": "sēnlín lǐ",
+          "meaning": "in the forest"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-003",
+      "text": "他的名字叫梅林。",
+      "translation": "His name was Merlin.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "his"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "名字",
+          "pinyin": "míngzi",
+          "meaning": "name"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "was called"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-004",
+      "text": "他知道许多神奇的事，也会用魔法帮助别人。",
+      "translation": "He knew many wonderful things and could use magic to help others.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "knew"
+        },
+        {
+          "text": "许多",
+          "pinyin": "xǔduō",
+          "meaning": "many"
+        },
+        {
+          "text": "神奇",
+          "pinyin": "shénqí",
+          "meaning": "wonderful; magical"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "meaning": "things"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "could"
+        },
+        {
+          "text": "用",
+          "pinyin": "yòng",
+          "meaning": "use"
+        },
+        {
+          "text": "魔法",
+          "pinyin": "mófǎ",
+          "meaning": "magic"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "help"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "others"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-005",
+      "text": "有一天，一个男孩叫亚瑟，他来到森林里。",
+      "translation": "One day, a boy named Arthur came to the forest.",
+      "words": [
+        {
+          "text": "有一天",
+          "pinyin": "yǒu yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a"
+        },
+        {
+          "text": "男孩",
+          "pinyin": "nánhái",
+          "meaning": "boy"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "called"
+        },
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "森林里",
+          "pinyin": "sēnlín lǐ",
+          "meaning": "in the forest"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-006",
+      "text": "亚瑟还不是国王，只想成为一位好人。",
+      "translation": "Arthur was not yet a king; he simply wanted to become a good person.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "还不是",
+          "pinyin": "hái bú shì",
+          "meaning": "was not yet"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "只想",
+          "pinyin": "zhǐ xiǎng",
+          "meaning": "only wanted"
+        },
+        {
+          "text": "成为",
+          "pinyin": "chéngwéi",
+          "meaning": "become"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "好人",
+          "pinyin": "hǎorén",
+          "meaning": "good person"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-007",
+      "text": "梅林来到他身边，说：“你会学习很重要的东西。”",
+      "translation": "Merlin came to him and said, “You will learn something very important.”",
+      "words": [
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "身边",
+          "pinyin": "shēnbiān",
+          "meaning": "beside"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "will"
+        },
+        {
+          "text": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "learn"
+        },
+        {
+          "text": "很重要",
+          "pinyin": "hěn zhòngyào",
+          "meaning": "very important"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "东西",
+          "pinyin": "dōngxi",
+          "meaning": "thing"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "merlin-008",
+      "text": "“你不只要学习魔法，还要学习善良和勇敢。”",
+      "translation": "“You must learn not only magic, but also kindness and courage.”",
+      "words": [
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "不只",
+          "pinyin": "bù zhǐ",
+          "meaning": "not only"
+        },
+        {
+          "text": "要",
+          "pinyin": "yào",
+          "meaning": "must"
+        },
+        {
+          "text": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "learn"
+        },
+        {
+          "text": "魔法",
+          "pinyin": "mófǎ",
+          "meaning": "magic"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "还要",
+          "pinyin": "hái yào",
+          "meaning": "also must"
+        },
+        {
+          "text": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "learn"
+        },
+        {
+          "text": "善良",
+          "pinyin": "shànliáng",
+          "meaning": "kindness"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "勇敢",
+          "pinyin": "yǒnggǎn",
+          "meaning": "courage"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "merlin-009",
+      "text": "亚瑟听了梅林的话。",
+      "translation": "Arthur listened to Merlin's words.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "听了",
+          "pinyin": "tīng le",
+          "meaning": "listened to"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "possessive particle"
+        },
+        {
+          "text": "话",
+          "pinyin": "huà",
+          "meaning": "words"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-010",
+      "text": "后来，他每天都去森林里见梅林。",
+      "translation": "After that, he went to the forest to see Merlin every day.",
+      "words": [
+        {
+          "text": "后来",
+          "pinyin": "hòulái",
+          "meaning": "after that"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "每天",
+          "pinyin": "měitiān",
+          "meaning": "every day"
+        },
+        {
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "always"
+        },
+        {
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "森林里",
+          "pinyin": "sēnlín lǐ",
+          "meaning": "in the forest"
+        },
+        {
+          "text": "见",
+          "pinyin": "jiàn",
+          "meaning": "see"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-011",
+      "text": "梅林教他看书，也教他听故事。",
+      "translation": "Merlin taught him to read books and listen to stories.",
+      "words": [
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "meaning": "taught"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "看书",
+          "pinyin": "kàn shū",
+          "meaning": "read books"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "meaning": "taught"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "听故事",
+          "pinyin": "tīng gùshi",
+          "meaning": "listen to stories"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-012",
+      "text": "亚瑟学习怎样帮助穷苦的人们。",
+      "translation": "Arthur learned how to help people in need.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "learned"
+        },
+        {
+          "text": "怎样",
+          "pinyin": "zěnyàng",
+          "meaning": "how"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "help"
+        },
+        {
+          "text": "穷苦",
+          "pinyin": "qióngkǔ",
+          "meaning": "poor; in need"
+        },
+        {
+          "text": "的人们",
+          "pinyin": "de rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-013",
+      "text": "梅林还教他怎样听别人的话。",
+      "translation": "Merlin also taught him how to listen to other people.",
+      "words": [
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "还",
+          "pinyin": "hái",
+          "meaning": "also"
+        },
+        {
+          "text": "教",
+          "pinyin": "jiāo",
+          "meaning": "taught"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "怎样",
+          "pinyin": "zěnyàng",
+          "meaning": "how"
+        },
+        {
+          "text": "听",
+          "pinyin": "tīng",
+          "meaning": "listen to"
+        },
+        {
+          "text": "别人的话",
+          "pinyin": "biérén de huà",
+          "meaning": "other people's words"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-014",
+      "text": "有一天，国王来到森林里。",
+      "translation": "One day, the king came to the forest.",
+      "words": [
+        {
+          "text": "有一天",
+          "pinyin": "yǒu yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "森林里",
+          "pinyin": "sēnlín lǐ",
+          "meaning": "in the forest"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-015",
+      "text": "他告诉梅林，国家里来了一条大龙。",
+      "translation": "He told Merlin that a great dragon had come to the kingdom.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "告诉",
+          "pinyin": "gàosu",
+          "meaning": "told"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "国家里",
+          "pinyin": "guójiā lǐ",
+          "meaning": "in the kingdom"
+        },
+        {
+          "text": "来",
+          "pinyin": "lái",
+          "meaning": "come"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一条",
+          "pinyin": "yì tiáo",
+          "meaning": "a"
+        },
+        {
+          "text": "大龙",
+          "pinyin": "dà lóng",
+          "meaning": "great dragon"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-016",
+      "text": "龙住在山上，人们很害怕。",
+      "translation": "The dragon lived on a mountain, and the people were afraid.",
+      "words": [
+        {
+          "text": "龙",
+          "pinyin": "lóng",
+          "meaning": "dragon"
+        },
+        {
+          "text": "住在",
+          "pinyin": "zhùzài",
+          "meaning": "lived on"
+        },
+        {
+          "text": "山上",
+          "pinyin": "shān shàng",
+          "meaning": "on the mountain"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "the people"
+        },
+        {
+          "text": "很害怕",
+          "pinyin": "hěn hàipà",
+          "meaning": "were very afraid"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-017",
+      "text": "梅林走到山下，对龙说：“请你不要伤害人们。”",
+      "translation": "Merlin went to the foot of the mountain and said to the dragon, “Please do not hurt the people.”",
+      "words": [
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "走到",
+          "pinyin": "zǒudào",
+          "meaning": "walked to"
+        },
+        {
+          "text": "山下",
+          "pinyin": "shānxià",
+          "meaning": "foot of the mountain"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "对",
+          "pinyin": "duì",
+          "meaning": "to"
+        },
+        {
+          "text": "龙",
+          "pinyin": "lóng",
+          "meaning": "dragon"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "请",
+          "pinyin": "qǐng",
+          "meaning": "please"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "不要",
+          "pinyin": "bú yào",
+          "meaning": "do not"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "hurt"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "the people"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "merlin-018",
+      "text": "龙看着他，觉得这个人很不一样。",
+      "translation": "The dragon looked at him and thought this man was different.",
+      "words": [
+        {
+          "text": "龙",
+          "pinyin": "lóng",
+          "meaning": "dragon"
+        },
+        {
+          "text": "看着",
+          "pinyin": "kànzhe",
+          "meaning": "looked at"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "觉得",
+          "pinyin": "juéde",
+          "meaning": "thought"
+        },
+        {
+          "text": "这个人",
+          "pinyin": "zhège rén",
+          "meaning": "this person"
+        },
+        {
+          "text": "很不一样",
+          "pinyin": "hěn bù yíyàng",
+          "meaning": "very different"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-019",
+      "text": "它答应了梅林，不再伤害人们。",
+      "translation": "It promised Merlin that it would not hurt people again.",
+      "words": [
+        {
+          "text": "它",
+          "pinyin": "tā",
+          "meaning": "it"
+        },
+        {
+          "text": "答应",
+          "pinyin": "dāying",
+          "meaning": "promised"
+        },
+        {
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "不再",
+          "pinyin": "bú zài",
+          "meaning": "no longer"
+        },
+        {
+          "text": "伤害",
+          "pinyin": "shānghài",
+          "meaning": "hurt"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-020",
+      "text": "这件事让大家更喜欢梅林。",
+      "translation": "This made everyone like Merlin even more.",
+      "words": [
+        {
+          "text": "这件事",
+          "pinyin": "zhè jiàn shì",
+          "meaning": "this event"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "made"
+        },
+        {
+          "text": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone"
+        },
+        {
+          "text": "更",
+          "pinyin": "gèng",
+          "meaning": "even more"
+        },
+        {
+          "text": "喜欢",
+          "pinyin": "xǐhuan",
+          "meaning": "like"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-021",
+      "text": "亚瑟后来成为国王，梅林一直帮助他。",
+      "translation": "Arthur later became king, and Merlin continued to help him.",
+      "words": [
+        {
+          "text": "亚瑟",
+          "pinyin": "Yàsè",
+          "meaning": "Arthur"
+        },
+        {
+          "text": "后来",
+          "pinyin": "hòulái",
+          "meaning": "later"
+        },
+        {
+          "text": "成为",
+          "pinyin": "chéngwéi",
+          "meaning": "became"
+        },
+        {
+          "text": "国王",
+          "pinyin": "guówáng",
+          "meaning": "king"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "一直",
+          "pinyin": "yìzhí",
+          "meaning": "always"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "helped"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-022",
+      "text": "梅林让他成为一位好国王。",
+      "translation": "Merlin helped him become a good king.",
+      "words": [
+        {
+          "text": "梅林",
+          "pinyin": "Méi lín",
+          "meaning": "Merlin"
+        },
+        {
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "helped; enabled"
+        },
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "him"
+        },
+        {
+          "text": "成为",
+          "pinyin": "chéngwéi",
+          "meaning": "become"
+        },
+        {
+          "text": "一位",
+          "pinyin": "yí wèi",
+          "meaning": "a"
+        },
+        {
+          "text": "好国王",
+          "pinyin": "hǎo guówáng",
+          "meaning": "good king"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "merlin-023",
+      "text": "真正的智慧不只是知道很多事，也包括帮助别人。",
+      "translation": "True wisdom is not only knowing many things; it also includes helping others.",
+      "words": [
+        {
+          "text": "真正",
+          "pinyin": "zhēnzhèng",
+          "meaning": "true"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "智慧",
+          "pinyin": "zhìhuì",
+          "meaning": "wisdom"
+        },
+        {
+          "text": "不只是",
+          "pinyin": "bù zhǐ shì",
+          "meaning": "is not only"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "knowing"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "meaning": "things"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "包括",
+          "pinyin": "bāokuò",
+          "meaning": "includes"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "helping"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "others"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

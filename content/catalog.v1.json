@@ -39,8 +39,8 @@
     },
     {
       "id": "merlin-the-wizard-zh-hans",
-      "version": "1.0.0",
-      "file": "books/merlin-the-wizard-zh-hans/v1.0.0.json",
+      "version": "1.0.1",
+      "file": "books/merlin-the-wizard-zh-hans/v1.0.1.json",
       "language": "zh-Hans",
       "languageLabel": "Simplified Chinese",
       "title": "魔法师梅林",

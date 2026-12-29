@@ -3,33 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3eb">
+  <meta name="theme-color" content="#f3f4f8">
   <meta name="description" content="A gentle language reader for beginners.">
-  <title>Little Lantern — language reader</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./src/app.js"></script>
+  <title>中阅 / Middle reader</title>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script type="module" src="./src/app.js?v=3"></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Little Lantern home">
-      <span class="brand-mark" aria-hidden="true">✳</span>
-      <span>little lantern <small>LANGUAGE READER</small></span>
+    <a class="brand" href="./" aria-label="Middle reader home">
+      <img class="brand-mark" src="./assets/middle-reader-mark.png" alt="">
+      <span><span lang="zh-Hans">中阅</span><small>Middle reader</small></span>
     </a>
-    <div class="target-language">
-      <label for="target-language-select">TARGET LANGUAGE</label>
-      <select id="target-language-select" disabled>
-        <option value="zh-Hans" lang="zh-Hans">中文</option>
-        <option value="ga" lang="ga">Gaeilge</option>
-      </select>
-    </div>
+    <fieldset id="target-language" class="target-language" disabled>
+      <legend class="visually-hidden">Target language</legend>
+      <label><input type="radio" name="target-language" value="zh-Hans" checked><span lang="zh-Hans">中文</span></label>
+      <label><input type="radio" name="target-language" value="ga"><span lang="ga">Gaeilge</span></label>
+    </fieldset>
   </header>
 
   <main>
     <section id="home" class="home" aria-labelledby="home-title">
       <div class="home-intro">
-        <p class="eyebrow">YOUR READING SPACE <span aria-hidden="true">✳</span></p>
-        <h1 id="home-title">A little story.<br><em>A lot to discover.</em></h1>
-        <p>Make yourself comfortable and find a story to explore.</p>
+        <h1 id="home-title">Library</h1>
+        <p id="library-count"></p>
       </div>
       <div class="library-messages">
         <p id="library-status" role="status">Loading the library… If this does not finish, check your connection and reload.</p>
@@ -59,12 +56,12 @@
           <h1 id="details-title"></h1>
           <p id="details-subtitle" class="subtitle"></p>
           <p id="details-description" class="details-description"></p>
-          <p id="details-review-status" class="review-status" hidden></p>
           <div class="details-actions">
             <button id="continue-story" class="primary-action" type="button" aria-describedby="continue-hint" hidden>Continue where you left off</button>
             <p id="continue-hint" class="continue-hint" hidden></p>
             <button id="start-story" class="secondary-action" type="button">Start from beginning</button>
           </div>
+          <p id="details-review-status" class="review-status" hidden></p>
         </div>
       </article>
     </section>
@@ -98,7 +95,7 @@
 
   <div id="lookup-status" class="visually-hidden" role="status" aria-atomic="true"></div>
   <section id="lookup" class="lookup-card" aria-labelledby="lookup-label lookup-title" lang="en" hidden>
-    <div class="lookup-header"><span id="lookup-label">WORD NOTES <span aria-hidden="true">✳</span></span><button id="close-lookup" type="button" aria-label="Close word details">×</button></div>
+    <div class="lookup-header"><span id="lookup-label">WORD NOTES</span><button id="close-lookup" type="button" aria-label="Close word details">×</button></div>
     <div class="lookup-heading"><h2 id="lookup-title" lang="zh-Hans"></h2><p id="lookup-pinyin"></p></div>
     <div class="tabs" role="tablist" aria-label="Word details">
       <button id="tab-word" type="button" role="tab" aria-selected="true" aria-controls="panel-word" tabindex="0">Word</button>

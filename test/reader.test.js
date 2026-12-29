@@ -97,6 +97,19 @@ test('book details can distinguish absent, legacy, and stale saved positions', (
   assert.equal(readSavedLine({ getItem() { throw new Error('blocked'); } }, story), null);
 });
 
+test('removed Merlin ending resumes at its retained equivalent without a stale word offset', () => {
+  const merlin = book('merlin-the-wizard-zh-hans');
+  const device = storage();
+  assert.equal(saveState(device, merlin.id, 'merlin-024', true, false, 3), true);
+  assert.equal(readSavedLine(device, merlin), 'merlin-023');
+  assert.equal(readState(device, merlin).lineId, 'merlin-023');
+  assert.equal(readSavedOffset(device, merlin, 'merlin-023'), 0);
+  assert.equal(saveState(device, merlin.id, 'merlin-023', true, false, 2), true);
+  assert.equal(readSavedOffset(device, merlin, 'merlin-023'), 2);
+  const legacy = storage({ [STORAGE_KEY]: JSON.stringify({ storyId: merlin.id, lineId: 'merlin-024' }) });
+  assert.equal(readSavedLine(legacy, merlin), 'merlin-023');
+});
+
 test('starting again saves the first line without changing another book position or preferences', () => {
   const device = storage();
   saveState(device, irish.id, 'garden', true, true);
