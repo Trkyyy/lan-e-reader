@@ -1,0 +1,1149 @@
+
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "an-cat-i-mbróga",
+  "language": "ga",
+  "languageLabel": "Irish",
+  "hasPinyin": false,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "An Cat i mBróga",
+  "englishTitle": "Puss in Boots",
+  "description": "Scéal traidisiúnta faoi chat cliste a chuidíonn lena mháistir bocht saol nua a fháil. Le mála, péire buataisí agus plean cliste, athraíonn an cat todhchaí an fhir óig.",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "Original simplified Irish retelling of the traditional Puss in Boots story, based on the Charles Perrault version published in 1697.",
+    "review": "The Irish text, English translations, word segmentation and word meanings are unreviewed. The A1 target level is unvalidated. This draft requires review by a qualified Irish-language editor before publication."
+  },
+  "lines": [
+    {
+      "id": "heading-1",
+      "type": "heading",
+      "translation": "Chapter 1: The Three Brothers",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"1","meaning":"one"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Triúr","meaning":"three people"},
+        {"prefix":" ","text":"Deartháireacha","meaning":"brothers"}
+      ]
+    },
+    {
+      "id": "line-1",
+      "translation": "Once upon a time, there was a poor man.",
+      "words": [
+        {"prefix":"","text":"Fadó","meaning":"long ago"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"bocht","meaning":"poor"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-2",
+      "translation": "He had three sons.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"triúr","meaning":"three people"},
+        {"prefix":" ","text":"mac","meaning":"sons"},
+        {"prefix":" ","text":"aige","meaning":"he had"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-3",
+      "translation": "The oldest son received the family house.",
+      "words": [
+        {"prefix":"","text":"Fuair","meaning":"received"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"mac","meaning":"son"},
+        {"prefix":" ","text":"ba","meaning":"most"},
+        {"prefix":" ","text":"shine","meaning":"oldest"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"prefix":" ","text":"teaghlaigh","meaning":"family"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-4",
+      "translation": "The second son received a donkey.",
+      "words": [
+        {"prefix":"","text":"Fuair","meaning":"received"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"dara","meaning":"second"},
+        {"prefix":" ","text":"mac","meaning":"son"},
+        {"prefix":" ","text":"asal","meaning":"donkey"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-5",
+      "translation": "The youngest son received only a cat.",
+      "words": [
+        {"prefix":"","text":"Fuair","meaning":"received"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"mac","meaning":"son"},
+        {"prefix":" ","text":"ab","meaning":"most"},
+        {"prefix":" ","text":"óige","meaning":"youngest"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"amháin","meaning":"only"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-6",
+      "translation": "The young man was very sad.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"an-bhrónach","meaning":"very sad"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-7",
+      "translation": "He thought that he had received nothing useful.",
+      "words": [
+        {"prefix":"","text":"Shíl","meaning":"thought"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"nach","meaning":"that not"},
+        {"prefix":" ","text":"bhfuair","meaning":"received"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"aon","meaning":"any"},
+        {"prefix":" ","text":"rud","meaning":"thing"},
+        {"prefix":" ","text":"úsáideach","meaning":"useful"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-8",
+      "translation": "But the cat was not an ordinary cat.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"ní","meaning":"not"},
+        {"prefix":" ","text":"gnáthchat","meaning":"ordinary cat"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"ann","meaning":"there"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-9",
+      "translation": "The cat was very clever.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"an-chliste","meaning":"very clever"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-2",
+      "type": "heading",
+      "translation": "Chapter 2: The Cat's Plan",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"2","meaning":"two"},
+        {"text":":"},
+        {"prefix":" ","text":"Plean","meaning":"plan"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"Chait","meaning":"cat's"}
+      ]
+    },
+    {
+      "id": "line-10",
+      "translation": "The cat spoke to his new master.",
+      "words": [
+        {"prefix":"","text":"Labhair","meaning":"spoke"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"lena","meaning":"to his"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"prefix":" ","text":"nua","meaning":"new"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-11",
+      "translation": "Do not be sad, my master.",
+      "words": [
+        {"prefix":"","text":"Ná","meaning":"do not"},
+        {"prefix":" ","text":"bí","meaning":"be"},
+        {"prefix":" ","text":"brónach","meaning":"sad"},
+        {"prefix":" ","text":"a","meaning":"oh"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-12",
+      "translation": "Give me a bag and a pair of boots.",
+      "words": [
+        {"prefix":"","text":"Tabhair","meaning":"give"},
+        {"prefix":" ","text":"mála","meaning":"bag"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"péire","meaning":"pair"},
+        {"prefix":" ","text":"buataisí","meaning":"boots"},
+        {"prefix":" ","text":"dom","meaning":"to me"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-13",
+      "translation": "The young man gave the cat what he wanted.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"mála","meaning":"bag"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"buataisí","meaning":"boots"},
+        {"prefix":" ","text":"don","meaning":"to the"},
+        {"prefix":" ","text":"chat","meaning":"cat"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-14",
+      "translation": "The cat put on his boots.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"put"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"air","meaning":"on"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"bhuataisí","meaning":"boots"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-15",
+      "translation": "Then he took his bag and went outside.",
+      "words": [
+        {"prefix":"","text":"Ansin","meaning":"then"},
+        {"prefix":" ","text":"thóg","meaning":"took"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"mhála","meaning":"bag"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"chuaigh","meaning":"went"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"amach","meaning":"outside"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-16",
+      "translation": "He had a clever plan.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"plean","meaning":"plan"},
+        {"prefix":" ","text":"cliste","meaning":"clever"},
+        {"prefix":" ","text":"aige","meaning":"he had"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-17",
+      "translation": "He put some food in the bag.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"put"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"bia","meaning":"food"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"mhála","meaning":"bag"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-18",
+      "translation": "Then he went into the forest.",
+      "words": [
+        {"prefix":"","text":"Ansin","meaning":"then"},
+        {"prefix":" ","text":"chuaigh","meaning":"went"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"isteach","meaning":"inside"},
+        {"prefix":" ","text":"san","meaning":"in the"},
+        {"prefix":" ","text":"fhoraois","meaning":"forest"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-3",
+      "type": "heading",
+      "translation": "Chapter 3: The Rabbit",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"3","meaning":"three"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Coinín","meaning":"rabbit"}
+      ]
+    },
+    {
+      "id": "line-19",
+      "translation": "The cat put food inside his bag.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"put"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"bia","meaning":"food"},
+        {"prefix":" ","text":"isteach","meaning":"inside"},
+        {"prefix":" ","text":"ina","meaning":"in his"},
+        {"prefix":" ","text":"mhála","meaning":"bag"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-20",
+      "translation": "He waited near a tree.",
+      "words": [
+        {"prefix":"","text":"D'fhan","meaning":"waited"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"in","meaning":"in"},
+        {"prefix":" ","text":"aice","meaning":"near"},
+        {"prefix":" ","text":"crainn","meaning":"tree"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-21",
+      "translation": "Soon, a rabbit came near the bag.",
+      "words": [
+        {"prefix":"","text":"Go","meaning":"soon"},
+        {"prefix":" ","text":"luath","meaning":"early"},
+        {"prefix":" ","text":"tháinig","meaning":"came"},
+        {"prefix":" ","text":"coinín","meaning":"rabbit"},
+        {"prefix":" ","text":"in","meaning":"in"},
+        {"prefix":" ","text":"aice","meaning":"near"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"mhála","meaning":"bag"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-22",
+      "translation": "The rabbit wanted to eat the food.",
+      "words": [
+        {"prefix":"","text":"Theastaigh","meaning":"wanted"},
+        {"prefix":" ","text":"ón","meaning":"from the"},
+        {"prefix":" ","text":"gcoinín","meaning":"rabbit"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bia","meaning":"food"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"ithe","meaning":"eat"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-23",
+      "translation": "The cat caught the rabbit.",
+      "words": [
+        {"prefix":"","text":"Rug","meaning":"caught"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"gcoinín","meaning":"rabbit"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-24",
+      "translation": "He brought the rabbit to the king.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"brought"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"coinín","meaning":"rabbit"},
+        {"prefix":" ","text":"chuig","meaning":"to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-25",
+      "translation": "The king was very pleased.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"an-sásta","meaning":"very pleased"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-26",
+      "translation": "The cat said that the rabbit was a gift from his master.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"bronntanas","meaning":"gift"},
+        {"prefix":" ","text":"ón","meaning":"from the"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"ann","meaning":"there"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-27",
+      "translation": "The king thanked the cat.",
+      "words": [
+        {"prefix":"","text":"Ghabh","meaning":"gave"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"buíochas","meaning":"thanks"},
+        {"prefix":" ","text":"leis","meaning":"to him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-4",
+      "type": "heading",
+      "translation": "Chapter 4: The Cat Meets the King",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"4","meaning":"four"},
+        {"text":":"},
+        {"prefix":" ","text":"Casann","meaning":"meets"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"Cat","meaning":"cat"},
+        {"prefix":" ","text":"leis","meaning":"with the"},
+        {"prefix":" ","text":"Rí","meaning":"king"}
+      ]
+    },
+    {
+      "id": "line-28",
+      "translation": "A few days later, the cat visited the king again.",
+      "words": [
+        {"prefix":"","text":"Cúpla","meaning":"a few"},
+        {"prefix":" ","text":"lá","meaning":"days"},
+        {"prefix":" ","text":"ina","meaning":"after"},
+        {"prefix":" ","text":"dhiaidh","meaning":"that"},
+        {"text":","},
+        {"prefix":" ","text":"thug","meaning":"made"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"cuairt","meaning":"visit"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"arís","meaning":"again"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-29",
+      "translation": "This time, he brought a beautiful bird.",
+      "words": [
+        {"prefix":"","text":"An","meaning":"the"},
+        {"prefix":" ","text":"uair","meaning":"time"},
+        {"prefix":" ","text":"seo","meaning":"this"},
+        {"text":","},
+        {"prefix":" ","text":"thug","meaning":"brought"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"éan","meaning":"bird"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-30",
+      "translation": "The king was happy with the gift.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"sásta","meaning":"happy"},
+        {"prefix":" ","text":"leis","meaning":"with the"},
+        {"prefix":" ","text":"mbronntanas","meaning":"gift"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-31",
+      "translation": "He wanted to meet the cat's master.",
+      "words": [
+        {"prefix":"","text":"Theastaigh","meaning":"wanted"},
+        {"prefix":" ","text":"uaidh","meaning":"from him"},
+        {"prefix":" ","text":"bualadh","meaning":"meeting"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"máistir","meaning":"master"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"chait","meaning":"cat"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-32",
+      "translation": "The cat told the king that his master was a rich lord.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"leis","meaning":"to him"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"tiarna","meaning":"lord"},
+        {"prefix":" ","text":"saibhir","meaning":"rich"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"ina","meaning":"his"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-33",
+      "translation": "But this was not true.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"ní","meaning":"not"},
+        {"prefix":" ","text":"raibh","meaning":"was"},
+        {"prefix":" ","text":"sé","meaning":"it"},
+        {"prefix":" ","text":"seo","meaning":"this"},
+        {"prefix":" ","text":"fíor","meaning":"true"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-34",
+      "translation": "The young man was still poor.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"fós","meaning":"still"},
+        {"prefix":" ","text":"bocht","meaning":"poor"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-5",
+      "type": "heading",
+      "translation": "Chapter 5: A Meeting by the River",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"5","meaning":"five"},
+        {"text":":"},
+        {"prefix":" ","text":"Cruinniú","meaning":"meeting"},
+        {"prefix":" ","text":"cois","meaning":"beside the"},
+        {"prefix":" ","text":"Abhann","meaning":"river"}
+      ]
+    },
+    {
+      "id": "line-35",
+      "translation": "One day, the king went for a drive with his daughter.",
+      "words": [
+        {"prefix":"","text":"Lá","meaning":"day"},
+        {"prefix":" ","text":"amháin","meaning":"one"},
+        {"text":","},
+        {"prefix":" ","text":"chuaigh","meaning":"went"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"ag","meaning":"for"},
+        {"prefix":" ","text":"tiomáint","meaning":"a drive"},
+        {"prefix":" ","text":"lena","meaning":"with his"},
+        {"prefix":" ","text":"iníon","meaning":"daughter"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-36",
+      "translation": "The cat heard about the journey.",
+      "words": [
+        {"prefix":"","text":"Chuala","meaning":"heard"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"faoin","meaning":"about the"},
+        {"prefix":" ","text":"turas","meaning":"journey"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-37",
+      "translation": "He told his master to go to the river.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"lena","meaning":"to his"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"prefix":" ","text":"dul","meaning":"to go"},
+        {"prefix":" ","text":"chuig","meaning":"to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"abhainn","meaning":"river"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-38",
+      "translation": "The young man did what the cat said.",
+      "words": [
+        {"prefix":"","text":"Rinne","meaning":"did"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rud","meaning":"thing"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-39",
+      "translation": "He went into the river.",
+      "words": [
+        {"prefix":"","text":"Chuaigh","meaning":"went"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"isteach","meaning":"inside"},
+        {"prefix":" ","text":"san","meaning":"in the"},
+        {"prefix":" ","text":"abhainn","meaning":"river"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-40",
+      "translation": "The cat hid his clothes.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"put"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"éadaí","meaning":"clothes"},
+        {"prefix":" ","text":"i","meaning":"in"},
+        {"prefix":" ","text":"bhfolach","meaning":"hiding"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-41",
+      "translation": "Then the king's carriage arrived.",
+      "words": [
+        {"prefix":"","text":"Ansin","meaning":"then"},
+        {"prefix":" ","text":"tháinig","meaning":"came"},
+        {"prefix":" ","text":"cóiste","meaning":"carriage"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-42",
+      "translation": "The cat shouted for help.",
+      "words": [
+        {"prefix":"","text":"Ghlaoigh","meaning":"shouted"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"ar","meaning":"for"},
+        {"prefix":" ","text":"chabhair","meaning":"help"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-43",
+      "translation": "The king stopped his carriage.",
+      "words": [
+        {"prefix":"","text":"Stop","meaning":"stopped"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"chóiste","meaning":"carriage"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-44",
+      "translation": "The cat said that his master was drowning.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"go","meaning":"that"},
+        {"prefix":" ","text":"raibh","meaning":"was"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"bá","meaning":"drowning"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-45",
+      "translation": "The king helped the young man out of the water.",
+      "words": [
+        {"prefix":"","text":"Chabhraigh","meaning":"helped"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"leis","meaning":"with"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhfear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"teacht","meaning":"coming"},
+        {"prefix":" ","text":"amach","meaning":"out"},
+        {"prefix":" ","text":"as","meaning":"from"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"uisce","meaning":"water"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-46",
+      "translation": "The king gave him beautiful clothes.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"éadaí","meaning":"clothes"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"prefix":" ","text":"dó","meaning":"to him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-47",
+      "translation": "The king's daughter liked the young man.",
+      "words": [
+        {"prefix":"","text":"Thaitin","meaning":"pleased"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"hiníon","meaning":"daughter"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-6",
+      "type": "heading",
+      "translation": "Chapter 6: The Castle",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"6","meaning":"six"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Caisleán","meaning":"castle"}
+      ]
+    },
+    {
+      "id": "line-48",
+      "translation": "The cat ran ahead to a large castle.",
+      "words": [
+        {"prefix":"","text":"Rith","meaning":"ran"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"chun","meaning":"towards"},
+        {"prefix":" ","text":"caisleán","meaning":"castle"},
+        {"prefix":" ","text":"mór","meaning":"large"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-49",
+      "translation": "A powerful giant lived in the castle.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"cumhachtach","meaning":"powerful"},
+        {"prefix":" ","text":"ina","meaning":"in his"},
+        {"prefix":" ","text":"chónaí","meaning":"living"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"chaisleán","meaning":"castle"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-50",
+      "translation": "The cat knocked on the castle door.",
+      "words": [
+        {"prefix":"","text":"Bhuail","meaning":"knocked"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"dhoras","meaning":"door"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"chaisleáin","meaning":"castle"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-51",
+      "translation": "The giant opened the door.",
+      "words": [
+        {"prefix":"","text":"D'oscail","meaning":"opened"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-52",
+      "translation": "The cat said that he had heard about the giant's magic.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"chuala","meaning":"heard"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"faoi","meaning":"about"},
+        {"prefix":" ","text":"dhraíocht","meaning":"magic"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fhathaigh","meaning":"giant"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-53",
+      "translation": "The giant was proud of his powers.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"bródúil","meaning":"proud"},
+        {"prefix":" ","text":"as","meaning":"of"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"chumhachtaí","meaning":"powers"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-54",
+      "translation": "He could become a lion.",
+      "words": [
+        {"prefix":"","text":"D'fhéadfadh","meaning":"could"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"éirí","meaning":"become"},
+        {"prefix":" ","text":"ina","meaning":"into a"},
+        {"prefix":" ","text":"leon","meaning":"lion"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-55",
+      "translation": "The cat asked him to show his power.",
+      "words": [
+        {"prefix":"","text":"D'iarr","meaning":"asked"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"air","meaning":"on him"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"chumhacht","meaning":"power"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"thaispeáint","meaning":"show"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-56",
+      "translation": "The giant became a huge lion.",
+      "words": [
+        {"prefix":"","text":"D'éirigh","meaning":"became"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"ina","meaning":"into a"},
+        {"prefix":" ","text":"leon","meaning":"lion"},
+        {"prefix":" ","text":"ollmhór","meaning":"huge"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-57",
+      "translation": "The cat was frightened but stayed calm.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"eagla","meaning":"fear"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"gcat","meaning":"cat"},
+        {"text":","},
+        {"prefix":" ","text":"ach","meaning":"but"},
+        {"prefix":" ","text":"d'fhan","meaning":"stayed"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"socair","meaning":"calm"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-58",
+      "translation": "Then the cat asked the giant to become a small animal.",
+      "words": [
+        {"prefix":"","text":"Ansin","meaning":"then"},
+        {"prefix":" ","text":"d'iarr","meaning":"asked"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhfathach","meaning":"giant"},
+        {"prefix":" ","text":"éirí","meaning":"to become"},
+        {"prefix":" ","text":"ina","meaning":"into a"},
+        {"prefix":" ","text":"ainmhí","meaning":"animal"},
+        {"prefix":" ","text":"beag","meaning":"small"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-59",
+      "translation": "The giant became a tiny mouse.",
+      "words": [
+        {"prefix":"","text":"D'éirigh","meaning":"became"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"ina","meaning":"into a"},
+        {"prefix":" ","text":"luch","meaning":"mouse"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-60",
+      "translation": "The cat quickly caught the mouse.",
+      "words": [
+        {"prefix":"","text":"Rug","meaning":"caught"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"go","meaning":"very"},
+        {"prefix":" ","text":"tapaidh","meaning":"quickly"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"luch","meaning":"mouse"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-61",
+      "translation": "The giant was gone.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fathach","meaning":"giant"},
+        {"prefix":" ","text":"imithe","meaning":"gone"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-62",
+      "translation": "The cat now owned the beautiful castle.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"caisleán","meaning":"castle"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"gcat","meaning":"cat"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-7",
+      "type": "heading",
+      "translation": "Chapter 7: A New Life",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"7","meaning":"seven"},
+        {"text":":"},
+        {"prefix":" ","text":"Saol","meaning":"life"},
+        {"prefix":" ","text":"Nua","meaning":"new"}
+      ]
+    },
+    {
+      "id": "line-63",
+      "translation": "Soon, the king arrived at the castle.",
+      "words": [
+        {"prefix":"","text":"Go","meaning":"soon"},
+        {"prefix":" ","text":"luath","meaning":"early"},
+        {"prefix":" ","text":"tháinig","meaning":"arrived"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"chuig","meaning":"to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"gcaisleán","meaning":"castle"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-64",
+      "translation": "He saw the beautiful building.",
+      "words": [
+        {"prefix":"","text":"Chonaic","meaning":"saw"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"foirgneamh","meaning":"building"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-65",
+      "translation": "The cat welcomed the king.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"gave"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"fáilte","meaning":"welcome"},
+        {"prefix":" ","text":"roimh","meaning":"before"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-66",
+      "translation": "The cat said that his master owned the castle.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"le","meaning":"belonged to"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"mháistir","meaning":"master"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"caisleán","meaning":"castle"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-67",
+      "translation": "The king was impressed.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"prefix":" ","text":"an-tógtha","meaning":"very impressed"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-68",
+      "translation": "He invited the young man to live at the castle.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"cuireadh","meaning":"invitation"},
+        {"prefix":" ","text":"don","meaning":"to the"},
+        {"prefix":" ","text":"bhfear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"cónaí","meaning":"living"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"dhéanamh","meaning":"do"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"chaisleán","meaning":"castle"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-69",
+      "translation": "The young man was very happy.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"an-sásta","meaning":"very happy"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-70",
+      "translation": "He married the king's daughter.",
+      "words": [
+        {"prefix":"","text":"Phós","meaning":"married"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"iníon","meaning":"daughter"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"rí","meaning":"king"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-71",
+      "translation": "The young man and the princess lived happily together.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"banphrionsa","meaning":"princess"},
+        {"prefix":" ","text":"ina","meaning":"in their"},
+        {"prefix":" ","text":"gcónaí","meaning":"living"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"chéile","meaning":"each other"},
+        {"prefix":" ","text":"go","meaning":"very"},
+        {"prefix":" ","text":"sona","meaning":"happy"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-72",
+      "translation": "The clever cat lived in the castle too.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"cat","meaning":"cat"},
+        {"prefix":" ","text":"cliste","meaning":"clever"},
+        {"prefix":" ","text":"ina","meaning":"in his"},
+        {"prefix":" ","text":"chónaí","meaning":"living"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"chaisleán","meaning":"castle"},
+        {"prefix":" ","text":"freisin","meaning":"also"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-73",
+      "translation": "He became a famous cat in the kingdom.",
+      "words": [
+        {"prefix":"","text":"D'éirigh","meaning":"became"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"ina","meaning":"a"},
+        {"prefix":" ","text":"chat","meaning":"cat"},
+        {"prefix":" ","text":"cáiliúil","meaning":"famous"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"ríocht","meaning":"kingdom"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-74",
+      "translation": "And they all lived happily ever after.",
+      "words": [
+        {"prefix":"","text":"Agus","meaning":"and"},
+        {"prefix":" ","text":"mhair","meaning":"lived"},
+        {"prefix":" ","text":"siad","meaning":"they"},
+        {"prefix":" ","text":"go","meaning":"very"},
+        {"prefix":" ","text":"sona","meaning":"happy"},
+        {"prefix":" ","text":"go","meaning":"until"},
+        {"prefix":" ","text":"deo","meaning":"forever"},
+        {"text":"."}
+      ]
+    }
+  ]
+}

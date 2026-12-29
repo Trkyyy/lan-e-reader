@@ -1,0 +1,1100 @@
+
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "luaithriona-cinderella",
+  "language": "ga",
+  "languageLabel": "Irish",
+  "hasPinyin": false,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "Luaithríona",
+  "englishTitle": "Cinderella",
+  "description": "Scéal simplí Gaeilge faoi chailín cineálta darb ainm Luaithríona. Tá leasmháthair agus beirt leasdheirfiúracha aici. Lá amháin, faigheann sí deis dul chuig cóisir sa phálás agus buaileann sí leis an bprionsa.",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "Original simplified retelling of the traditional Cinderella story, following the Perrault version, including the fairy godmother, pumpkin carriage, glass slippers, midnight deadline and prince.",
+    "review": "The Irish text, English translations, word segmentation, word meanings and any character notes are unreviewed. The A1 target level is unvalidated. This is an educational draft and has not been professionally reviewed."
+  },
+  "characters": {},
+  "lines": [
+    {
+      "id": "heading-1",
+      "type": "heading",
+      "translation": "Chapter 1: The Kind Girl",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "1", "meaning": "one"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "An", "meaning": "the"},
+        {"text": "Cailín", "meaning": "girl"},
+        {"text": "Cineálta", "meaning": "kind"}
+      ]
+    },
+    {
+      "id": "line-1",
+      "translation": "There was once a girl named Cinderella.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "cailín", "meaning": "girl"},
+        {"text": "ann", "meaning": "there"},
+        {"text": "fadó", "meaning": "long ago"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "a", "meaning": "her"},
+        {"text": "ainm", "meaning": "name"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-2",
+      "translation": "She was a kind and gentle girl.",
+      "words": [
+        {"text": "Cailín", "meaning": "girl"},
+        {"text": "cineálta", "meaning": "kind"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "séimh", "meaning": "gentle"},
+        {"text": "a", "meaning": "her"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "sí", "meaning": "she"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-3",
+      "translation": "She lived in a big house with her father.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "ina", "meaning": "in her"},
+        {"text": "cónaí", "meaning": "living"},
+        {"text": "i", "meaning": "in"},
+        {"text": "dteach", "meaning": "house"},
+        {"text": "mór", "meaning": "big"},
+        {"text": "lena", "meaning": "with her"},
+        {"text": "hathair", "meaning": "father"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-4",
+      "translation": "Her mother died when Cinderella was young.",
+      "words": [
+        {"text": "Fuair", "meaning": "got"},
+        {"text": "a", "meaning": "her"},
+        {"text": "máthair", "meaning": "mother"},
+        {"text": "bás", "meaning": "death"},
+        {"text": "nuair", "meaning": "when"},
+        {"text": "a", "meaning": "that"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "óg", "meaning": "young"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-5",
+      "translation": "Later, her father married another woman.",
+      "words": [
+        {"text": "Níos", "meaning": "more"},
+        {"text": "déanaí", "meaning": "later"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "phós", "meaning": "married"},
+        {"text": "a", "meaning": "her"},
+        {"text": "hathair", "meaning": "father"},
+        {"text": "bean", "meaning": "woman"},
+        {"text": "eile", "meaning": "another"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-6",
+      "translation": "The woman had two daughters.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "beirt", "meaning": "two people"},
+        {"text": "iníonacha", "meaning": "daughters"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "an", "meaning": "the"},
+        {"text": "mbean", "meaning": "woman"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-7",
+      "translation": "They were proud and unkind.",
+      "words": [
+        {"text": "Bhí", "meaning": "were"},
+        {"text": "siad", "meaning": "they"},
+        {"text": "bródúil", "meaning": "proud"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "míchineálta", "meaning": "unkind"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-8",
+      "translation": "The woman became Cinderella's stepmother.",
+      "words": [
+        {"text": "Tháinig", "meaning": "became"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhean", "meaning": "woman"},
+        {"text": "ina", "meaning": "as her"},
+        {"text": "leasmháthair", "meaning": "stepmother"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-9",
+      "translation": "Soon, the stepmother was cruel to Cinderella.",
+      "words": [
+        {"text": "Go", "meaning": "soon"},
+        {"text": "luath", "meaning": "early"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "an", "meaning": "the"},
+        {"text": "leasmháthair", "meaning": "stepmother"},
+        {"text": "cruálach", "meaning": "cruel"},
+        {"text": "le", "meaning": "to"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-10",
+      "translation": "She made Cinderella clean the house every day.",
+      "words": [
+        {"text": "D'iarr", "meaning": "asked"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "an", "meaning": "the"},
+        {"text": "teach", "meaning": "house"},
+        {"text": "a", "meaning": "to"},
+        {"text": "ghlanadh", "meaning": "clean"},
+        {"text": "gach", "meaning": "every"},
+        {"text": "lá", "meaning": "day"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-11",
+      "translation": "Cinderella also cooked and washed the clothes.",
+      "words": [
+        {"text": "Chócaráil", "meaning": "cooked"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "ní", "meaning": "washed"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "na", "meaning": "the"},
+        {"text": "héadaí", "meaning": "clothes"},
+        {"text": "freisin", "meaning": "also"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-12",
+      "translation": "Her two stepsisters did not help her.",
+      "words": [
+        {"text": "Ní", "meaning": "not"},
+        {"text": "chabhraigh", "meaning": "helped"},
+        {"text": "a", "meaning": "her"},
+        {"text": "leasdheirfiúracha", "meaning": "stepsisters"},
+        {"text": "léi", "meaning": "with her"},
+        {"text": "riamh", "meaning": "ever"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-13",
+      "translation": "They laughed at her old clothes.",
+      "words": [
+        {"text": "Rinne", "meaning": "made"},
+        {"text": "siad", "meaning": "they"},
+        {"text": "gáire", "meaning": "laughter"},
+        {"text": "faoina", "meaning": "about her"},
+        {"text": "seanéadaí", "meaning": "old clothes"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-14",
+      "translation": "Cinderella was often sad, but she stayed kind.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "brónach", "meaning": "sad"},
+        {"text": "go", "meaning": "to"},
+        {"text": "minic", "meaning": "often"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "ach", "meaning": "but"},
+        {"text": "d'fhan", "meaning": "stayed"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "cineálta", "meaning": "kind"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "heading-2",
+      "type": "heading",
+      "translation": "Chapter 2: The Royal Ball",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "2", "meaning": "two"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "An", "meaning": "the"},
+        {"text": "Cóisir", "meaning": "party"},
+        {"text": "Ríoga", "meaning": "royal"}
+      ]
+    },
+    {
+      "id": "line-15",
+      "translation": "One day, a letter arrived at the house.",
+      "words": [
+        {"text": "Lá", "meaning": "day"},
+        {"text": "amháin", "meaning": "one"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "tháinig", "meaning": "came"},
+        {"text": "litir", "meaning": "letter"},
+        {"text": "chun", "meaning": "to"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tí", "meaning": "house"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-16",
+      "translation": "The letter was from the king.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "an", "meaning": "the"},
+        {"text": "litir", "meaning": "letter"},
+        {"text": "ón", "meaning": "from the"},
+        {"text": "rí", "meaning": "king"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-17",
+      "translation": "The king invited all the young women to a ball at the palace.",
+      "words": [
+        {"text": "Thug", "meaning": "gave"},
+        {"text": "an", "meaning": "the"},
+        {"text": "rí", "meaning": "king"},
+        {"text": "cuireadh", "meaning": "invitation"},
+        {"text": "do", "meaning": "to"},
+        {"text": "na", "meaning": "the"},
+        {"text": "mná", "meaning": "women"},
+        {"text": "óga", "meaning": "young"},
+        {"text": "ar", "meaning": "to"},
+        {"text": "fad", "meaning": "all"},
+        {"text": "na", "meaning": "the"},
+        {"text": "tíre", "meaning": "country"},
+        {"text": "chuig", "meaning": "to"},
+        {"text": "cóisir", "meaning": "party"},
+        {"text": "sa", "meaning": "in the"},
+        {"text": "phálás", "meaning": "palace"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-18",
+      "translation": "The prince wanted to meet a kind young woman.",
+      "words": [
+        {"text": "Theastaigh", "meaning": "wanted"},
+        {"text": "ón", "meaning": "from the"},
+        {"text": "bprionsa", "meaning": "prince"},
+        {"text": "bualadh", "meaning": "meeting"},
+        {"text": "le", "meaning": "with"},
+        {"text": "bean", "meaning": "woman"},
+        {"text": "óg", "meaning": "young"},
+        {"text": "chineálta", "meaning": "kind"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-19",
+      "translation": "The two stepsisters were very happy.",
+      "words": [
+        {"text": "Bhí", "meaning": "were"},
+        {"text": "an", "meaning": "the"},
+        {"text": "dá", "meaning": "two"},
+        {"text": "leasdheirfiúr", "meaning": "stepsisters"},
+        {"text": "an-sásta", "meaning": "very happy"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-20",
+      "translation": "They chose beautiful dresses for the ball.",
+      "words": [
+        {"text": "Roghnaigh", "meaning": "chose"},
+        {"text": "siad", "meaning": "they"},
+        {"text": "gúnaí", "meaning": "dresses"},
+        {"text": "álainn", "meaning": "beautiful"},
+        {"text": "don", "meaning": "for the"},
+        {"text": "chóisir", "meaning": "party"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-21",
+      "translation": "Cinderella wanted to go too.",
+      "words": [
+        {"text": "Theastaigh", "meaning": "wanted"},
+        {"text": "ó", "meaning": "from"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "dul", "meaning": "to go"},
+        {"text": "ann", "meaning": "there"},
+        {"text": "freisin", "meaning": "also"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-22",
+      "translation": "But her stepmother said no.",
+      "words": [
+        {"text": "Ach", "meaning": "but"},
+        {"text": "dúirt", "meaning": "said"},
+        {"text": "a", "meaning": "her"},
+        {"text": "leasmháthair", "meaning": "stepmother"},
+        {"text": "nach", "meaning": "that not"},
+        {"text": "bhféadfadh", "meaning": "could"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "dul", "meaning": "go"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-23",
+      "translation": "You must stay here and clean the house.",
+      "words": [
+        {"text": "Caithfidh", "meaning": "must"},
+        {"text": "tú", "meaning": "you"},
+        {"text": "fanacht", "meaning": "stay"},
+        {"text": "anseo", "meaning": "here"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "an", "meaning": "the"},
+        {"text": "teach", "meaning": "house"},
+        {"text": "a", "meaning": "to"},
+        {"text": "ghlanadh", "meaning": "clean"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "heading-3",
+      "type": "heading",
+      "translation": "Chapter 3: The Fairy Godmother",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "3", "meaning": "three"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "An", "meaning": "the"},
+        {"text": "Sióg", "meaning": "fairy"},
+        {"text": "Mháthair", "meaning": "mother"}
+      ]
+    },
+    {
+      "id": "line-24",
+      "translation": "When everyone left, Cinderella sat in the garden.",
+      "words": [
+        {"text": "Nuair", "meaning": "when"},
+        {"text": "a", "meaning": "that"},
+        {"text": "d'imigh", "meaning": "left"},
+        {"text": "gach", "meaning": "every"},
+        {"text": "duine", "meaning": "person"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "shuigh", "meaning": "sat"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "sa", "meaning": "in the"},
+        {"text": "ghairdín", "meaning": "garden"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-25",
+      "translation": "She began to cry.",
+      "words": [
+        {"text": "Thosaigh", "meaning": "began"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "caoineadh", "meaning": "crying"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-26",
+      "translation": "Suddenly, an old woman appeared.",
+      "words": [
+        {"text": "Go", "meaning": "suddenly"},
+        {"text": "tobann", "meaning": "sudden"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "tháinig", "meaning": "came"},
+        {"text": "seanbhean", "meaning": "old woman"},
+        {"text": "os", "meaning": "above"},
+        {"text": "comhair", "meaning": "in front of"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-27",
+      "translation": "She was a fairy godmother.",
+      "words": [
+        {"text": "Sióg", "meaning": "fairy"},
+        {"text": "mháthair", "meaning": "godmother"},
+        {"text": "a", "meaning": "that"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "inti", "meaning": "in her"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-28",
+      "translation": "Do not cry, my child.",
+      "words": [
+        {"text": "Ná", "meaning": "do not"},
+        {"text": "caoin", "meaning": "cry"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "a", "meaning": "my"},
+        {"text": "pháiste", "meaning": "child"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-29",
+      "translation": "I can help you go to the ball.",
+      "words": [
+        {"text": "Is", "meaning": "am"},
+        {"text": "féidir", "meaning": "possible"},
+        {"text": "liom", "meaning": "for me"},
+        {"text": "cabhrú", "meaning": "help"},
+        {"text": "leat", "meaning": "with you"},
+        {"text": "dul", "meaning": "to go"},
+        {"text": "chuig", "meaning": "to"},
+        {"text": "an", "meaning": "the"},
+        {"text": "gcóisir", "meaning": "party"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-30",
+      "translation": "The fairy godmother saw a large pumpkin.",
+      "words": [
+        {"text": "Chonaic", "meaning": "saw"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tsióg", "meaning": "fairy"},
+        {"text": "máthair", "meaning": "godmother"},
+        {"text": "puimcín", "meaning": "pumpkin"},
+        {"text": "mór", "meaning": "large"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-31",
+      "translation": "She touched it with her magic wand.",
+      "words": [
+        {"text": "Bhain", "meaning": "touched"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "leis", "meaning": "with it"},
+        {"text": "lena", "meaning": "with her"},
+        {"text": "slat", "meaning": "wand"},
+        {"text": "draíochta", "meaning": "magical"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-32",
+      "translation": "The pumpkin became a beautiful carriage.",
+      "words": [
+        {"text": "D'éirigh", "meaning": "became"},
+        {"text": "an", "meaning": "the"},
+        {"text": "puimcín", "meaning": "pumpkin"},
+        {"text": "ina", "meaning": "into a"},
+        {"text": "chóiste", "meaning": "carriage"},
+        {"text": "álainn", "meaning": "beautiful"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-33",
+      "translation": "The mice became horses.",
+      "words": [
+        {"text": "D'éirigh", "meaning": "became"},
+        {"text": "na", "meaning": "the"},
+        {"text": "lucha", "meaning": "mice"},
+        {"text": "ina", "meaning": "into"},
+        {"text": "gcapall", "meaning": "horses"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-34",
+      "translation": "The fairy godmother gave Cinderella a beautiful dress.",
+      "words": [
+        {"text": "Thug", "meaning": "gave"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tsióg", "meaning": "fairy"},
+        {"text": "máthair", "meaning": "godmother"},
+        {"text": "gúna", "meaning": "dress"},
+        {"text": "álainn", "meaning": "beautiful"},
+        {"text": "do", "meaning": "to"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-35",
+      "translation": "She also gave her glass slippers.",
+      "words": [
+        {"text": "Thug", "meaning": "gave"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "bróga", "meaning": "shoes"},
+        {"text": "gloine", "meaning": "glass"},
+        {"text": "di", "meaning": "to her"},
+        {"text": "freisin", "meaning": "also"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-36",
+      "translation": "Cinderella looked beautiful.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "go", "meaning": "very"},
+        {"text": "hálainn", "meaning": "beautiful"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-37",
+      "translation": "But the fairy godmother gave her one warning.",
+      "words": [
+        {"text": "Ach", "meaning": "but"},
+        {"text": "thug", "meaning": "gave"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tsióg", "meaning": "fairy"},
+        {"text": "máthair", "meaning": "godmother"},
+        {"text": "rabhadh", "meaning": "warning"},
+        {"text": "amháin", "meaning": "one"},
+        {"text": "di", "meaning": "to her"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-38",
+      "translation": "You must come home before midnight.",
+      "words": [
+        {"text": "Caithfidh", "meaning": "must"},
+        {"text": "tú", "meaning": "you"},
+        {"text": "teacht", "meaning": "come"},
+        {"text": "abhaile", "meaning": "home"},
+        {"text": "roimh", "meaning": "before"},
+        {"text": "meán", "meaning": "middle"},
+        {"text": "oíche", "meaning": "night"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "heading-4",
+      "type": "heading",
+      "translation": "Chapter 4: The Palace",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "4", "meaning": "four"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "An", "meaning": "the"},
+        {"text": "Pálás", "meaning": "palace"}
+      ]
+    },
+    {
+      "id": "line-39",
+      "translation": "Cinderella travelled to the palace in the carriage.",
+      "words": [
+        {"text": "Chuaigh", "meaning": "went"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "chuig", "meaning": "to"},
+        {"text": "an", "meaning": "the"},
+        {"text": "pálás", "meaning": "palace"},
+        {"text": "sa", "meaning": "in the"},
+        {"text": "chóiste", "meaning": "carriage"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-40",
+      "translation": "Everyone looked at her.",
+      "words": [
+        {"text": "D'fhéach", "meaning": "looked"},
+        {"text": "gach", "meaning": "every"},
+        {"text": "duine", "meaning": "person"},
+        {"text": "uirthi", "meaning": "at her"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-41",
+      "translation": "The prince saw her and smiled.",
+      "words": [
+        {"text": "Chonaic", "meaning": "saw"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "í", "meaning": "her"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "rinne", "meaning": "made"},
+        {"text": "sé", "meaning": "he"},
+        {"text": "gáire", "meaning": "smile"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-42",
+      "translation": "He asked her to dance.",
+      "words": [
+        {"text": "D'iarr", "meaning": "asked"},
+        {"text": "sé", "meaning": "he"},
+        {"text": "uirthi", "meaning": "on her"},
+        {"text": "damhsa", "meaning": "dance"},
+        {"text": "a", "meaning": "to"},
+        {"text": "dhéanamh", "meaning": "do"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-43",
+      "translation": "Cinderella was happy to dance with him.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "sásta", "meaning": "happy"},
+        {"text": "damhsa", "meaning": "dancing"},
+        {"text": "leis", "meaning": "with him"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-44",
+      "translation": "They danced together all evening.",
+      "words": [
+        {"text": "Rinne", "meaning": "did"},
+        {"text": "siad", "meaning": "they"},
+        {"text": "damhsa", "meaning": "dancing"},
+        {"text": "le", "meaning": "with"},
+        {"text": "chéile", "meaning": "each other"},
+        {"text": "ar", "meaning": "for"},
+        {"text": "feadh", "meaning": "through"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tráthnóna", "meaning": "evening"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-45",
+      "translation": "The prince did not know her name.",
+      "words": [
+        {"text": "Ní", "meaning": "not"},
+        {"text": "raibh", "meaning": "was"},
+        {"text": "ainm", "meaning": "name"},
+        {"text": "uirthi", "meaning": "on her"},
+        {"text": "ar", "meaning": "at"},
+        {"text": "eolas", "meaning": "knowledge"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bprionsa", "meaning": "prince"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-46",
+      "translation": "Suddenly, the clock began to strike midnight.",
+      "words": [
+        {"text": "Go", "meaning": "suddenly"},
+        {"text": "tobann", "meaning": "sudden"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "thosaigh", "meaning": "began"},
+        {"text": "an", "meaning": "the"},
+        {"text": "clog", "meaning": "clock"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "bualadh", "meaning": "striking"},
+        {"text": "meán", "meaning": "middle"},
+        {"text": "oíche", "meaning": "night"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-47",
+      "translation": "Cinderella remembered the fairy godmother's warning.",
+      "words": [
+        {"text": "Chuimhnigh", "meaning": "remembered"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "rabhadh", "meaning": "warning"},
+        {"text": "na", "meaning": "of the"},
+        {"text": "síomhaithre", "meaning": "fairy godmother"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-48",
+      "translation": "She ran out of the palace.",
+      "words": [
+        {"text": "Rith", "meaning": "ran"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "amach", "meaning": "out"},
+        {"text": "as", "meaning": "from"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bpálás", "meaning": "palace"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-49",
+      "translation": "One glass slipper fell from her foot.",
+      "words": [
+        {"text": "Thit", "meaning": "fell"},
+        {"text": "bróg", "meaning": "shoe"},
+        {"text": "ghloine", "meaning": "glass"},
+        {"text": "amháin", "meaning": "one"},
+        {"text": "óna", "meaning": "from her"},
+        {"text": "cos", "meaning": "foot"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-50",
+      "translation": "The prince picked up the slipper.",
+      "words": [
+        {"text": "Phioc", "meaning": "picked"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "suas", "meaning": "up"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhróg", "meaning": "shoe"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "heading-5",
+      "type": "heading",
+      "translation": "Chapter 5: The Glass Slipper",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "5", "meaning": "five"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "An", "meaning": "the"},
+        {"text": "Bróg", "meaning": "shoe"},
+        {"text": "Gloine", "meaning": "glass"}
+      ]
+    },
+    {
+      "id": "line-51",
+      "translation": "The next morning, the prince visited every house in the kingdom.",
+      "words": [
+        {"text": "An", "meaning": "the"},
+        {"text": "mhaidin", "meaning": "morning"},
+        {"text": "dár", "meaning": "of the"},
+        {"text": "gcionn", "meaning": "following"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "thug", "meaning": "gave"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "cuairt", "meaning": "visit"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "gach", "meaning": "every"},
+        {"text": "teach", "meaning": "house"},
+        {"text": "sa", "meaning": "in the"},
+        {"text": "ríocht", "meaning": "kingdom"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-52",
+      "translation": "He wanted to find the girl who had lost the slipper.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "sé", "meaning": "he"},
+        {"text": "ag", "meaning": "at"},
+        {"text": "iarraidh", "meaning": "wanting"},
+        {"text": "an", "meaning": "the"},
+        {"text": "cailín", "meaning": "girl"},
+        {"text": "a", "meaning": "who"},
+        {"text": "chaill", "meaning": "lost"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhróg", "meaning": "shoe"},
+        {"text": "a", "meaning": "the"},
+        {"text": "fháil", "meaning": "to find"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-53",
+      "translation": "First, the two stepsisters tried the slipper.",
+      "words": [
+        {"text": "Ar", "meaning": "on"},
+        {"text": "dtús", "meaning": "first"},
+        {"text": ",", "meaning": "comma"},
+        {"text": "bhain", "meaning": "tried"},
+        {"text": "an", "meaning": "the"},
+        {"text": "dá", "meaning": "two"},
+        {"text": "leasdheirfiúr", "meaning": "stepsisters"},
+        {"text": "triail", "meaning": "a try"},
+        {"text": "as", "meaning": "from"},
+        {"text": "an", "meaning": "the"},
+        {"text": "mbróg", "meaning": "shoe"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-54",
+      "translation": "But the slipper was too small for them.",
+      "words": [
+        {"text": "Ach", "meaning": "but"},
+        {"text": "bhí", "meaning": "was"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhróg", "meaning": "shoe"},
+        {"text": "ró", "meaning": "too"},
+        {"text": "bheag", "meaning": "small"},
+        {"text": "dóibh", "meaning": "for them"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-55",
+      "translation": "Then Cinderella came into the room.",
+      "words": [
+        {"text": "Ansin", "meaning": "then"},
+        {"text": "tháinig", "meaning": "came"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "isteach", "meaning": "inside"},
+        {"text": "sa", "meaning": "into the"},
+        {"text": "seomra", "meaning": "room"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-56",
+      "translation": "Her stepmother laughed at her.",
+      "words": [
+        {"text": "Rinne", "meaning": "made"},
+        {"text": "a", "meaning": "her"},
+        {"text": "leasmháthair", "meaning": "stepmother"},
+        {"text": "gáire", "meaning": "laughter"},
+        {"text": "fúithi", "meaning": "about her"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-57",
+      "translation": "The prince asked Cinderella to try the slipper.",
+      "words": [
+        {"text": "D'iarr", "meaning": "asked"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhróg", "meaning": "shoe"},
+        {"text": "a", "meaning": "to"},
+        {"text": "thriail", "meaning": "try"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-58",
+      "translation": "The slipper fitted her foot perfectly.",
+      "words": [
+        {"text": "D'oir", "meaning": "fitted"},
+        {"text": "an", "meaning": "the"},
+        {"text": "bhróg", "meaning": "shoe"},
+        {"text": "go", "meaning": "very"},
+        {"text": "maith", "meaning": "well"},
+        {"text": "dá", "meaning": "to her"},
+        {"text": "cos", "meaning": "foot"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-59",
+      "translation": "It was the right girl.",
+      "words": [
+        {"text": "Ba", "meaning": "was"},
+        {"text": "í", "meaning": "she"},
+        {"text": "an", "meaning": "the"},
+        {"text": "cailín", "meaning": "girl"},
+        {"text": "ceart", "meaning": "right"},
+        {"text": "í", "meaning": "she"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-60",
+      "translation": "The prince was very happy.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "an-sásta", "meaning": "very happy"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-61",
+      "translation": "He recognised Cinderella as the girl from the ball.",
+      "words": [
+        {"text": "D'aithin", "meaning": "recognised"},
+        {"text": "sé", "meaning": "he"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "mar", "meaning": "as"},
+        {"text": "an", "meaning": "the"},
+        {"text": "gcailín", "meaning": "girl"},
+        {"text": "ón", "meaning": "from the"},
+        {"text": "gcóisir", "meaning": "party"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-62",
+      "translation": "The fairy godmother appeared and gave Cinderella her beautiful clothes again.",
+      "words": [
+        {"text": "Tháinig", "meaning": "came"},
+        {"text": "an", "meaning": "the"},
+        {"text": "tsióg", "meaning": "fairy"},
+        {"text": "máthair", "meaning": "godmother"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "thug", "meaning": "gave"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "a", "meaning": "her"},
+        {"text": "héadaí", "meaning": "clothes"},
+        {"text": "álainn", "meaning": "beautiful"},
+        {"text": "arís", "meaning": "again"},
+        {"text": "do", "meaning": "to"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "heading-6",
+      "type": "heading",
+      "translation": "Chapter 6: A Happy Ending",
+      "words": [
+        {"text": "Caibidil", "meaning": "chapter"},
+        {"text": "6", "meaning": "six"},
+        {"text": ":", "meaning": "punctuation"},
+        {"text": "Deireadh", "meaning": "ending"},
+        {"text": "Sona", "meaning": "happy"}
+      ]
+    },
+    {
+      "id": "line-63",
+      "translation": "The prince asked Cinderella to marry him.",
+      "words": [
+        {"text": "D'iarr", "meaning": "asked"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "ar", "meaning": "on"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "é", "meaning": "him"},
+        {"text": "a", "meaning": "to"},
+        {"text": "phósadh", "meaning": "marry"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-64",
+      "translation": "Cinderella said yes.",
+      "words": [
+        {"text": "Dúirt", "meaning": "said"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "go", "meaning": "that"},
+        {"text": "raibh", "meaning": "was"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "sásta", "meaning": "happy"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-65",
+      "translation": "They had a beautiful wedding.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "bainis", "meaning": "wedding"},
+        {"text": "álainn", "meaning": "beautiful"},
+        {"text": "acu", "meaning": "they had"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-66",
+      "translation": "Cinderella became a princess.",
+      "words": [
+        {"text": "Tháinig", "meaning": "became"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "ina", "meaning": "a"},
+        {"text": "banphrionsa", "meaning": "princess"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-67",
+      "translation": "She was kind to everyone.",
+      "words": [
+        {"text": "Bhí", "meaning": "was"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "cineálta", "meaning": "kind"},
+        {"text": "le", "meaning": "to"},
+        {"text": "gach", "meaning": "every"},
+        {"text": "duine", "meaning": "person"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-68",
+      "translation": "She also forgave her stepsisters.",
+      "words": [
+        {"text": "Thug", "meaning": "gave"},
+        {"text": "sí", "meaning": "she"},
+        {"text": "maithiúnas", "meaning": "forgiveness"},
+        {"text": "dá", "meaning": "to her"},
+        {"text": "leasdheirfiúracha", "meaning": "stepsisters"},
+        {"text": "freisin", "meaning": "also"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-69",
+      "translation": "The prince and Cinderella lived happily together.",
+      "words": [
+        {"text": "Bhí", "meaning": "were"},
+        {"text": "an", "meaning": "the"},
+        {"text": "prionsa", "meaning": "prince"},
+        {"text": "agus", "meaning": "and"},
+        {"text": "Luaithríona", "meaning": "Cinderella"},
+        {"text": "ina", "meaning": "in their"},
+        {"text": "gcónaí", "meaning": "living"},
+        {"text": "le", "meaning": "with"},
+        {"text": "chéile", "meaning": "each other"},
+        {"text": "go", "meaning": "very"},
+        {"text": "sona", "meaning": "happy"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    },
+    {
+      "id": "line-70",
+      "translation": "And they lived happily ever after.",
+      "words": [
+        {"text": "Agus", "meaning": "and"},
+        {"text": "mhair", "meaning": "lived"},
+        {"text": "siad", "meaning": "they"},
+        {"text": "go", "meaning": "very"},
+        {"text": "sona", "meaning": "happy"},
+        {"text": "go", "meaning": "until"},
+        {"text": "deo", "meaning": "forever"},
+        {"text": ".", "meaning": "full stop"}
+      ]
+    }
+  ]
+}

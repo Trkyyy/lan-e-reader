@@ -1,0 +1,1287 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.2",
+  "id": "salmon-of-knowledge-zh-hans",
+  "language": "zh-Hans",
+  "languageLabel": "Simplified Chinese",
+  "hasPinyin": true,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "知识鲑鱼",
+  "englishTitle": "The Salmon of Knowledge",
+  "description": "一个关于芬恩、魔法鲑鱼和知识的爱尔兰传说。",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A beginner-friendly retelling of the traditional Irish tale of the Salmon of Knowledge, featuring Finn and the poet Finegas.",
+    "review": "Unreviewed draft. Chinese text, pinyin, annotations, and A1 suitability have not been independently validated."
+  },
+  "characters": {
+    "知": [
+      "zhī",
+      "know; knowledge"
+    ],
+    "识": [
+      "shi",
+      "knowledge; in 知识"
+    ],
+    "鲑": [
+      "guī",
+      "salmon"
+    ],
+    "鱼": [
+      "yú",
+      "fish"
+    ],
+    "很": [
+      "hěn",
+      "very"
+    ],
+    "久": [
+      "jiǔ",
+      "long time"
+    ],
+    "以": [
+      "yǐ",
+      "by; from"
+    ],
+    "前": [
+      "qián",
+      "before"
+    ],
+    "有": [
+      "yǒu",
+      "there is; have"
+    ],
+    "一": [
+      "yī",
+      "one"
+    ],
+    "个": [
+      "gè",
+      "general measure word"
+    ],
+    "诗": [
+      "shī",
+      "poem"
+    ],
+    "人": [
+      "rén",
+      "person"
+    ],
+    "叫": [
+      "jiào",
+      "to be called"
+    ],
+    "芬": [
+      "fēn",
+      "sound in Finn's name"
+    ],
+    "尼": [
+      "ní",
+      "sound in Finegas's name"
+    ],
+    "亚": [
+      "yà",
+      "sound in Finegas's name"
+    ],
+    "斯": [
+      "sī",
+      "sound in Finegas's name"
+    ],
+    "他": [
+      "tā",
+      "he"
+    ],
+    "住": [
+      "zhù",
+      "to live"
+    ],
+    "在": [
+      "zài",
+      "at; in"
+    ],
+    "河": [
+      "hé",
+      "river"
+    ],
+    "边": [
+      "biān",
+      "side"
+    ],
+    "每": [
+      "měi",
+      "every"
+    ],
+    "天": [
+      "tiān",
+      "day"
+    ],
+    "都": [
+      "dōu",
+      "all; always"
+    ],
+    "去": [
+      "qù",
+      "to go"
+    ],
+    "看": [
+      "kàn",
+      "to look; watch"
+    ],
+    "水": [
+      "shuǐ",
+      "water"
+    ],
+    "想": [
+      "xiǎng",
+      "to want; think"
+    ],
+    "吃": [
+      "chī",
+      "to eat"
+    ],
+    "那": [
+      "nà",
+      "that"
+    ],
+    "条": [
+      "tiáo",
+      "measure word for long things"
+    ],
+    "神": [
+      "shén",
+      "magical; spirit"
+    ],
+    "奇": [
+      "qí",
+      "strange; wondrous"
+    ],
+    "的": [
+      "de",
+      "descriptive particle"
+    ],
+    "因": [
+      "yīn",
+      "because"
+    ],
+    "为": [
+      "wèi",
+      "because of"
+    ],
+    "说": [
+      "shuō",
+      "to say"
+    ],
+    "这": [
+      "zhè",
+      "this"
+    ],
+    "会": [
+      "huì",
+      "will; can"
+    ],
+    "带": [
+      "dài",
+      "to bring"
+    ],
+    "来": [
+      "lái",
+      "to come"
+    ],
+    "明": [
+      "míng",
+      "bright; clever"
+    ],
+    "和": [
+      "hé",
+      "and"
+    ],
+    "到": [
+      "dào",
+      "to reach; manage to"
+    ],
+    "帮": [
+      "bāng",
+      "to help"
+    ],
+    "做": [
+      "zuò",
+      "to do; make"
+    ],
+    "饭": [
+      "fàn",
+      "food; meal"
+    ],
+    "让": [
+      "ràng",
+      "to let; ask someone to"
+    ],
+    "忙": [
+      "máng",
+      "busy; help in 帮忙"
+    ],
+    "抓": [
+      "zhuā",
+      "to catch"
+    ],
+    "了": [
+      "le",
+      "completed-action or change particle"
+    ],
+    "大": [
+      "dà",
+      "big"
+    ],
+    "煮": [
+      "zhǔ",
+      "to cook; boil"
+    ],
+    "不": [
+      "bù",
+      "not"
+    ],
+    "小": [
+      "xiǎo",
+      "small"
+    ],
+    "心": [
+      "xīn",
+      "heart; mind"
+    ],
+    "碰": [
+      "pèng",
+      "to touch"
+    ],
+    "热": [
+      "rè",
+      "hot"
+    ],
+    "锅": [
+      "guō",
+      "pot"
+    ],
+    "手": [
+      "shǒu",
+      "hand"
+    ],
+    "指": [
+      "zhǐ",
+      "finger"
+    ],
+    "疼": [
+      "téng",
+      "to hurt"
+    ],
+    "把": [
+      "bǎ",
+      "object-marking particle"
+    ],
+    "放": [
+      "fàng",
+      "to put"
+    ],
+    "进": [
+      "jìn",
+      "into"
+    ],
+    "嘴": [
+      "zuǐ",
+      "mouth"
+    ],
+    "里": [
+      "lǐ",
+      "inside"
+    ],
+    "尝": [
+      "cháng",
+      "to taste"
+    ],
+    "点": [
+      "diǎn",
+      "a little"
+    ],
+    "从": [
+      "cóng",
+      "from"
+    ],
+    "时": [
+      "shí",
+      "time"
+    ],
+    "起": [
+      "qǐ",
+      "start; from"
+    ],
+    "就": [
+      "jiù",
+      "then"
+    ],
+    "能": [
+      "néng",
+      "can"
+    ],
+    "道": [
+      "dào",
+      "way; know in 知道"
+    ],
+    "多": [
+      "duō",
+      "many"
+    ],
+    "事": [
+      "shì",
+      "things; matters"
+    ],
+    "着": [
+      "zhe",
+      "ongoing-action particle"
+    ],
+    "你": [
+      "nǐ",
+      "you"
+    ],
+    "吧": [
+      "ba",
+      "suggestion particle"
+    ],
+    "可": [
+      "kě",
+      "but; can"
+    ],
+    "是": [
+      "shì",
+      "to be"
+    ],
+    "已": [
+      "yǐ",
+      "already"
+    ],
+    "经": [
+      "jīng",
+      "already; through"
+    ],
+    "于": [
+      "yú",
+      "at; in; therefore in 于是"
+    ],
+    "笑": [
+      "xiào",
+      "to smile; laugh"
+    ],
+    "后": [
+      "hòu",
+      "after"
+    ],
+    "完": [
+      "wán",
+      "to finish"
+    ],
+    "整": [
+      "zhěng",
+      "whole; complete"
+    ],
+    "新": [
+      "xīn",
+      "new"
+    ],
+    "回": [
+      "huí",
+      "to answer; return"
+    ],
+    "答": [
+      "dá",
+      "to answer"
+    ],
+    "问": [
+      "wèn",
+      "to ask"
+    ],
+    "题": [
+      "tí",
+      "question"
+    ],
+    "也": [
+      "yě",
+      "also"
+    ],
+    "助": [
+      "zhù",
+      "to help"
+    ],
+    "别": [
+      "bié",
+      "other"
+    ],
+    "没": [
+      "méi",
+      "not; have not"
+    ],
+    "忘": [
+      "wàng",
+      "to forget"
+    ],
+    "记": [
+      "jì",
+      "to remember"
+    ],
+    "们": [
+      "men",
+      "plural marker for people"
+    ],
+    "恩": [
+      "ēn",
+      "grace; favor"
+    ],
+    "过": [
+      "guò",
+      "to pass; to cross"
+    ]
+  },
+  "lines": [
+    {
+      "id": "salmon-heading-1",
+      "type": "heading",
+      "text": "河边的诗人",
+      "translation": "The Poet by the River",
+      "words": [
+        {
+          "text": "河边",
+          "pinyin": "hébiān",
+          "meaning": "by the river"
+        },
+        {
+          "prefix": "",
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "prefix": "",
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "poet"
+        }
+      ]
+    },
+    {
+      "id": "salmon-1",
+      "text": "很久以前，有一个诗人叫芬尼亚斯。",
+      "translation": "Long ago, there was a poet named Finegas.",
+      "words": [
+        {
+          "text": "很久以前",
+          "pinyin": "hěn jiǔ yǐqián",
+          "meaning": "long ago"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "有",
+          "pinyin": "yǒu",
+          "meaning": "there was"
+        },
+        {
+          "text": "一个",
+          "pinyin": "yí ge",
+          "meaning": "a; one"
+        },
+        {
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "poet"
+        },
+        {
+          "text": "叫",
+          "pinyin": "jiào",
+          "meaning": "named"
+        },
+        {
+          "text": "芬尼亚斯",
+          "pinyin": "Fēnníyàsī",
+          "meaning": "Finegas"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-2",
+      "text": "他住在河边，每天都去看水。",
+      "translation": "He lived by a river and went to look at the water every day.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "住在",
+          "pinyin": "zhùzài",
+          "meaning": "lived at"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hébiān",
+          "meaning": "riverbank"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "每天",
+          "pinyin": "měitiān",
+          "meaning": "every day"
+        },
+        {
+          "prefix": "",
+          "text": "都",
+          "pinyin": "dōu",
+          "meaning": "always"
+        },
+        {
+          "prefix": "",
+          "text": "去",
+          "pinyin": "qù",
+          "meaning": "went"
+        },
+        {
+          "text": "看",
+          "pinyin": "kàn",
+          "meaning": "look at"
+        },
+        {
+          "text": "水",
+          "pinyin": "shuǐ",
+          "meaning": "water"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-3",
+      "text": "他想吃那条神奇的鲑鱼，因为人们说，这条鱼会带来知识。",
+      "translation": "He wanted to eat the magical salmon because people said it could bring knowledge.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "meaning": "to eat"
+        },
+        {
+          "text": "那条",
+          "pinyin": "nà tiáo",
+          "meaning": "that"
+        },
+        {
+          "text": "神奇",
+          "pinyin": "shénqí",
+          "meaning": "magical"
+        },
+        {
+          "prefix": "",
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "prefix": "",
+          "text": "鲑鱼",
+          "pinyin": "guīyú",
+          "meaning": "salmon"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "因为",
+          "pinyin": "yīnwèi",
+          "meaning": "because"
+        },
+        {
+          "text": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people"
+        },
+        {
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "这条鱼",
+          "pinyin": "zhè tiáo yú",
+          "meaning": "this fish"
+        },
+        {
+          "prefix": "",
+          "text": "会",
+          "pinyin": "huì",
+          "meaning": "could"
+        },
+        {
+          "text": "带来",
+          "pinyin": "dàilái",
+          "meaning": "bring"
+        },
+        {
+          "text": "知识",
+          "pinyin": "zhīshi",
+          "meaning": "knowledge"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-heading-2",
+      "type": "heading",
+      "text": "芬恩和鲑鱼",
+      "translation": "Finn and the Salmon",
+      "words": [
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "和",
+          "pinyin": "hé",
+          "meaning": "and"
+        },
+        {
+          "text": "鲑鱼",
+          "pinyin": "guīyú",
+          "meaning": "salmon"
+        }
+      ]
+    },
+    {
+      "id": "salmon-4",
+      "text": "一天，芬恩来到河边，想帮诗人做饭。",
+      "translation": "One day, Finn came to the river and wanted to help the poet cook.",
+      "words": [
+        {
+          "text": "一天",
+          "pinyin": "yì tiān",
+          "meaning": "one day"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "来到",
+          "pinyin": "láidào",
+          "meaning": "came to"
+        },
+        {
+          "text": "河边",
+          "pinyin": "hébiān",
+          "meaning": "riverbank"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "想",
+          "pinyin": "xiǎng",
+          "meaning": "wanted"
+        },
+        {
+          "text": "帮",
+          "pinyin": "bāng",
+          "meaning": "help"
+        },
+        {
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "the poet"
+        },
+        {
+          "text": "做饭",
+          "pinyin": "zuòfàn",
+          "meaning": "cook"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-5",
+      "text": "诗人抓到了一条大鲑鱼，让芬恩帮忙煮鱼。",
+      "translation": "The poet caught a big salmon and asked Finn to help cook it.",
+      "words": [
+        {
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "the poet"
+        },
+        {
+          "text": "抓到",
+          "pinyin": "zhuādào",
+          "meaning": "caught"
+        },
+        {
+          "prefix": "",
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一条",
+          "pinyin": "yì tiáo",
+          "meaning": "one"
+        },
+        {
+          "text": "大",
+          "pinyin": "dà",
+          "meaning": "big"
+        },
+        {
+          "text": "鲑鱼",
+          "pinyin": "guīyú",
+          "meaning": "salmon"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "asked"
+        },
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "帮忙",
+          "pinyin": "bāngmáng",
+          "meaning": "help"
+        },
+        {
+          "text": "煮鱼",
+          "pinyin": "zhǔyú",
+          "meaning": "cook the fish"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-6",
+      "text": "芬恩不小心碰到了热锅，手指很疼。",
+      "translation": "Finn accidentally touched the hot pot, and his finger hurt.",
+      "words": [
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "不小心",
+          "pinyin": "bù xiǎoxīn",
+          "meaning": "accidentally"
+        },
+        {
+          "text": "碰到",
+          "pinyin": "pèngdào",
+          "meaning": "touched"
+        },
+        {
+          "prefix": "",
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "热锅",
+          "pinyin": "règuō",
+          "meaning": "hot pot"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "手指",
+          "pinyin": "shǒuzhǐ",
+          "meaning": "finger"
+        },
+        {
+          "text": "很疼",
+          "pinyin": "hěn téng",
+          "meaning": "hurt a lot"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-7",
+      "text": "他把手指放进嘴里，尝了一点鱼。",
+      "translation": "He put his finger in his mouth and tasted a little fish.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "把",
+          "pinyin": "bǎ",
+          "meaning": "object-marking particle"
+        },
+        {
+          "text": "手指",
+          "pinyin": "shǒuzhǐ",
+          "meaning": "finger"
+        },
+        {
+          "text": "放进",
+          "pinyin": "fàngjìn",
+          "meaning": "put into"
+        },
+        {
+          "text": "嘴里",
+          "pinyin": "zuǐli",
+          "meaning": "mouth"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "尝",
+          "pinyin": "cháng",
+          "meaning": "tasted"
+        },
+        {
+          "prefix": "",
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "一点",
+          "pinyin": "yìdiǎn",
+          "meaning": "a little"
+        },
+        {
+          "text": "鱼",
+          "pinyin": "yú",
+          "meaning": "fish"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-heading-3",
+      "type": "heading",
+      "text": "新的知识",
+      "translation": "New Knowledge",
+      "words": [
+        {
+          "text": "新的",
+          "pinyin": "xīn de",
+          "meaning": "new"
+        },
+        {
+          "text": "知识",
+          "pinyin": "zhīshi",
+          "meaning": "knowledge"
+        }
+      ]
+    },
+    {
+      "id": "salmon-8",
+      "text": "从那时起，芬恩就能知道很多事。",
+      "translation": "From that moment on, Finn could know many things.",
+      "words": [
+        {
+          "text": "从",
+          "pinyin": "cóng",
+          "meaning": "from"
+        },
+        {
+          "text": "那时起",
+          "pinyin": "nà shí qǐ",
+          "meaning": "from that moment"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "就",
+          "pinyin": "jiù",
+          "meaning": "then"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "meaning": "could"
+        },
+        {
+          "text": "知道",
+          "pinyin": "zhīdào",
+          "meaning": "know"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "事",
+          "pinyin": "shì",
+          "meaning": "things"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-9",
+      "text": "诗人看着芬恩，说：“你吃鲑鱼吧！”",
+      "translation": "The poet looked at Finn and said, “You eat the salmon!”",
+      "words": [
+        {
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "the poet"
+        },
+        {
+          "text": "看着",
+          "pinyin": "kànzhe",
+          "meaning": "looked at"
+        },
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "说",
+          "pinyin": "shuō",
+          "meaning": "said"
+        },
+        {
+          "text": "："
+        },
+        {
+          "text": "“"
+        },
+        {
+          "text": "你",
+          "pinyin": "nǐ",
+          "meaning": "you"
+        },
+        {
+          "text": "吃",
+          "pinyin": "chī",
+          "meaning": "eat"
+        },
+        {
+          "text": "鲑鱼",
+          "pinyin": "guīyú",
+          "meaning": "salmon"
+        },
+        {
+          "text": "吧",
+          "pinyin": "ba",
+          "meaning": "suggestion particle"
+        },
+        {
+          "text": "！"
+        },
+        {
+          "text": "”"
+        }
+      ]
+    },
+    {
+      "id": "salmon-10",
+      "text": "可是芬恩已经尝过鱼了。",
+      "translation": "But Finn had already tasted the fish.",
+      "words": [
+        {
+          "text": "可是",
+          "pinyin": "kěshì",
+          "meaning": "but"
+        },
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐjīng",
+          "meaning": "already"
+        },
+        {
+          "text": "尝过",
+          "pinyin": "chángguò",
+          "meaning": "had tasted"
+        },
+        {
+          "text": "鱼",
+          "pinyin": "yú",
+          "meaning": "fish"
+        },
+        {
+          "prefix": "",
+          "text": "了",
+          "pinyin": "le",
+          "meaning": "completed-action particle"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-11",
+      "text": "于是，诗人笑了，让芬恩吃完整条鱼。",
+      "translation": "So the poet smiled and let Finn eat the whole fish.",
+      "words": [
+        {
+          "text": "于是",
+          "pinyin": "yúshì",
+          "meaning": "so; therefore"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "诗人",
+          "pinyin": "shīrén",
+          "meaning": "the poet"
+        },
+        {
+          "text": "笑了",
+          "pinyin": "xiàole",
+          "meaning": "smiled"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "让",
+          "pinyin": "ràng",
+          "meaning": "let"
+        },
+        {
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "吃完",
+          "pinyin": "chīwán",
+          "meaning": "finish eating"
+        },
+        {
+          "text": "整条鱼",
+          "pinyin": "zhěng tiáo yú",
+          "meaning": "the whole fish"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-12",
+      "text": "从那以后，芬恩有了新的知识。",
+      "translation": "From then on, Finn had new knowledge.",
+      "words": [
+        {
+          "text": "从那以后",
+          "pinyin": "cóng nà yǐhòu",
+          "meaning": "from then on"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "芬恩",
+          "pinyin": "Fēn'ēn",
+          "meaning": "Finn"
+        },
+        {
+          "text": "有了",
+          "pinyin": "yǒule",
+          "meaning": "came to have"
+        },
+        {
+          "text": "新的",
+          "pinyin": "xīn de",
+          "meaning": "new"
+        },
+        {
+          "text": "知识",
+          "pinyin": "zhīshi",
+          "meaning": "knowledge"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-13",
+      "text": "他能回答很多问题，也能帮助别人。",
+      "translation": "He could answer many questions and help other people.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "meaning": "could"
+        },
+        {
+          "text": "回答",
+          "pinyin": "huídá",
+          "meaning": "answer"
+        },
+        {
+          "text": "很多",
+          "pinyin": "hěn duō",
+          "meaning": "many"
+        },
+        {
+          "text": "问题",
+          "pinyin": "wèntí",
+          "meaning": "questions"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "prefix": "",
+          "text": "也",
+          "pinyin": "yě",
+          "meaning": "also"
+        },
+        {
+          "text": "能",
+          "pinyin": "néng",
+          "meaning": "could"
+        },
+        {
+          "text": "帮助",
+          "pinyin": "bāngzhù",
+          "meaning": "help"
+        },
+        {
+          "text": "别人",
+          "pinyin": "biérén",
+          "meaning": "other people"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    },
+    {
+      "id": "salmon-14",
+      "text": "他没有忘记那条神奇的鲑鱼。",
+      "translation": "He never forgot the magical salmon.",
+      "words": [
+        {
+          "text": "他",
+          "pinyin": "tā",
+          "meaning": "he"
+        },
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "meaning": "did not"
+        },
+        {
+          "text": "忘记",
+          "pinyin": "wàngjì",
+          "meaning": "forget"
+        },
+        {
+          "text": "那条",
+          "pinyin": "nà tiáo",
+          "meaning": "that"
+        },
+        {
+          "text": "神奇",
+          "pinyin": "shénqí",
+          "meaning": "magical"
+        },
+        {
+          "text": "的",
+          "pinyin": "de",
+          "meaning": "descriptive particle"
+        },
+        {
+          "text": "鲑鱼",
+          "pinyin": "guīyú",
+          "meaning": "salmon"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    }
+  ]
+}

@@ -81,6 +81,33 @@
       "languageLabel": "Irish",
       "title": "Luaithríona",
       "englishTitle": "Cinderella"
+    },
+    {
+      "id": "an-cat-i-mbroga",
+      "version": "1.0.0",
+      "file": "books/an-cat-i-mbroga/v1.0.0.json",
+      "language": "ga",
+      "languageLabel": "Irish",
+      "title": "An Cat i mBróga",
+      "englishTitle": "Puss in Boots"
+    },
+    {
+      "id": "gormfhear",
+      "version": "1.0.0",
+      "file": "books/gormfhear/v1.0.0.json",
+      "language": "ga",
+      "languageLabel": "Irish",
+      "title": "An Fear Gorm",
+      "englishTitle": "Bluebeard"
+    },
+    {
+      "id": "salmon-of-knowledge-zh-hans",
+      "version": "1.0.2",
+      "file": "books/salmon-of-knowledge-zh-hans/v1.0.2.json",
+      "language": "zh-Hans",
+      "languageLabel": "Simplified Chinese",
+      "title": "知识鲑鱼",
+      "englishTitle": "The Salmon of Knowledge"
     }
   ]
 }

@@ -1,0 +1,1178 @@
+
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "gormfhear-bluebeard",
+  "language": "ga",
+  "languageLabel": "Irish",
+  "hasPinyin": false,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "An Fear Gorm",
+  "englishTitle": "Bluebeard",
+  "description": "Scéal traidisiúnta faoi fhear saibhir a bhfuil féasóg ghorm air. Pósann sé bean óg agus tugann sé eochracha uile a thí di. Ach tá seomra amháin ann nach bhfuil cead aici dul isteach ann. Nuair a osclaíonn sí an doras, aimsíonn sí rún uafásach.",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "Original simplified Irish retelling of the traditional Bluebeard fairy tale, based on the version by Charles Perrault published in 1697.",
+    "review": "The Irish text, English translations, word segmentation and word meanings are unreviewed. The A1 target level is unvalidated. This draft requires review by a qualified Irish-language editor before publication."
+  },
+  "lines": [
+    {
+      "id": "heading-1",
+      "type": "heading",
+      "translation": "Chapter 1: The Rich Man",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"1","meaning":"one"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Saibhir","meaning":"rich"}
+      ]
+    },
+    {
+      "id": "line-1",
+      "translation": "Once upon a time, there was a very rich man.",
+      "words": [
+        {"prefix":"","text":"Fadó","meaning":"long ago"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"an-saibhir","meaning":"very rich"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-2",
+      "translation": "He had a large house.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"prefix":" ","text":"mór","meaning":"large"},
+        {"prefix":" ","text":"aige","meaning":"he had"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-3",
+      "translation": "He also had beautiful gardens.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"gairdíní","meaning":"gardens"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"prefix":" ","text":"aige","meaning":"he had"},
+        {"prefix":" ","text":"freisin","meaning":"also"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-4",
+      "translation": "But the man had a strange blue beard.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"féasóg","meaning":"beard"},
+        {"prefix":" ","text":"ghorm","meaning":"blue"},
+        {"prefix":" ","text":"aisteach","meaning":"strange"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhfear","meaning":"man"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-5",
+      "translation": "People called him Bluebeard.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"daoine","meaning":"people"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"blue"},
+        {"prefix":" ","text":"air","meaning":"on him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-6",
+      "translation": "He had been married before.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"pósta","meaning":"married"},
+        {"prefix":" ","text":"roimhe","meaning":"before"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-7",
+      "translation": "But nobody knew what had happened to his first wives.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"ní","meaning":"not"},
+        {"prefix":" ","text":"raibh","meaning":"was"},
+        {"prefix":" ","text":"aon","meaning":"any"},
+        {"prefix":" ","text":"duine","meaning":"person"},
+        {"prefix":" ","text":"ar","meaning":"who"},
+        {"prefix":" ","text":"eolas","meaning":"knowledge"},
+        {"prefix":" ","text":"faoi","meaning":"about"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"chéad","meaning":"first"},
+        {"prefix":" ","text":"mhná","meaning":"wives"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-2",
+      "type": "heading",
+      "translation": "Chapter 2: The Young Woman",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"2","meaning":"two"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Bean","meaning":"woman"},
+        {"prefix":" ","text":"Óg","meaning":"young"}
+      ]
+    },
+    {
+      "id": "line-8",
+      "translation": "One day, Bluebeard visited a family.",
+      "words": [
+        {"prefix":"","text":"Lá","meaning":"day"},
+        {"prefix":" ","text":"amháin","meaning":"one"},
+        {"text":","},
+        {"prefix":" ","text":"thug","meaning":"made"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"blue"},
+        {"prefix":" ","text":"cuairt","meaning":"visit"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"theaghlach","meaning":"family"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-9",
+      "translation": "There were two young daughters in the family.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"beirt","meaning":"two people"},
+        {"prefix":" ","text":"iníonacha","meaning":"daughters"},
+        {"prefix":" ","text":"óga","meaning":"young"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"teaghlach","meaning":"family"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-10",
+      "translation": "Bluebeard liked the older daughter.",
+      "words": [
+        {"prefix":"","text":"Thaitin","meaning":"pleased"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"iníon","meaning":"daughter"},
+        {"prefix":" ","text":"ba","meaning":"most"},
+        {"prefix":" ","text":"shine","meaning":"older"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-11",
+      "translation": "He wanted to marry her.",
+      "words": [
+        {"prefix":"","text":"Theastaigh","meaning":"wanted"},
+        {"prefix":" ","text":"uaidh","meaning":"from him"},
+        {"prefix":" ","text":"í","meaning":"her"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"phósadh","meaning":"marry"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-12",
+      "translation": "The young woman was not sure.",
+      "words": [
+        {"prefix":"","text":"Ní","meaning":"not"},
+        {"prefix":" ","text":"raibh","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"cinnte","meaning":"sure"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-13",
+      "translation": "She was afraid of his strange beard.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"eagla","meaning":"fear"},
+        {"prefix":" ","text":"uirthi","meaning":"on her"},
+        {"prefix":" ","text":"roimh","meaning":"of"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"fhéasóg","meaning":"beard"},
+        {"prefix":" ","text":"aisteach","meaning":"strange"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-14",
+      "translation": "But Bluebeard was very rich.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"an-saibhir","meaning":"very rich"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-15",
+      "translation": "He gave her family many beautiful presents.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"go leor","meaning":"many"},
+        {"prefix":" ","text":"bronntanas","meaning":"presents"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"prefix":" ","text":"dá","meaning":"to her"},
+        {"prefix":" ","text":"teaghlach","meaning":"family"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-16",
+      "translation": "At last, the young woman agreed to marry him.",
+      "words": [
+        {"prefix":"","text":"Faoi","meaning":"at"},
+        {"prefix":" ","text":"dheireadh","meaning":"last"},
+        {"text":","},
+        {"prefix":" ","text":"d'aontaigh","meaning":"agreed"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"é","meaning":"him"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"phósadh","meaning":"marry"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-3",
+      "type": "heading",
+      "translation": "Chapter 3: The New House",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"3","meaning":"three"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Teach","meaning":"house"},
+        {"prefix":" ","text":"Nua","meaning":"new"}
+      ]
+    },
+    {
+      "id": "line-17",
+      "translation": "The young woman went to live in Bluebeard's house.",
+      "words": [
+        {"prefix":"","text":"Chuaigh","meaning":"went"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"chun","meaning":"to"},
+        {"prefix":" ","text":"cónaí","meaning":"living"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"dhéanamh","meaning":"do"},
+        {"prefix":" ","text":"i","meaning":"in"},
+        {"prefix":" ","text":"dteach","meaning":"house"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fhir","meaning":"man's"},
+        {"prefix":" ","text":"Ghoirm","meaning":"Bluebeard's"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-18",
+      "translation": "The house was very large.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"prefix":" ","text":"an-mhór","meaning":"very large"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-19",
+      "translation": "It had many rooms.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"go leor","meaning":"many"},
+        {"prefix":" ","text":"seomraí","meaning":"rooms"},
+        {"prefix":" ","text":"ann","meaning":"there"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-20",
+      "translation": "There were beautiful paintings on the walls.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"pictiúir","meaning":"pictures"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"ballaí","meaning":"walls"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-21",
+      "translation": "There were also many servants.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"go leor","meaning":"many"},
+        {"prefix":" ","text":"seirbhísigh","meaning":"servants"},
+        {"prefix":" ","text":"ann","meaning":"there"},
+        {"prefix":" ","text":"freisin","meaning":"also"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-22",
+      "translation": "One morning, Bluebeard had to travel.",
+      "words": [
+        {"prefix":"","text":"Maidin","meaning":"morning"},
+        {"prefix":" ","text":"amháin","meaning":"one"},
+        {"text":","},
+        {"prefix":" ","text":"b'éigean","meaning":"had to"},
+        {"prefix":" ","text":"do","meaning":"to"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"taisteal","meaning":"travel"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-23",
+      "translation": "He gave his wife a ring of keys.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"fáinne","meaning":"ring"},
+        {"prefix":" ","text":"eochracha","meaning":"keys"},
+        {"prefix":" ","text":"dá","meaning":"to his"},
+        {"prefix":" ","text":"bhean","meaning":"wife"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-24",
+      "translation": "These keys opened every room in the house.",
+      "words": [
+        {"prefix":"","text":"D'oscail","meaning":"opened"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"heochracha","meaning":"keys"},
+        {"prefix":" ","text":"seo","meaning":"these"},
+        {"prefix":" ","text":"gach","meaning":"every"},
+        {"prefix":" ","text":"seomra","meaning":"room"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-25",
+      "translation": "But one small key was different.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"prefix":" ","text":"amháin","meaning":"one"},
+        {"prefix":" ","text":"difriúil","meaning":"different"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-26",
+      "translation": "It opened a small room at the end of a dark passage.",
+      "words": [
+        {"prefix":"","text":"D'oscail","meaning":"opened"},
+        {"prefix":" ","text":"sí","meaning":"it"},
+        {"prefix":" ","text":"seomra","meaning":"room"},
+        {"prefix":" ","text":"beag","meaning":"small"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"deireadh","meaning":"end"},
+        {"prefix":" ","text":"pasáiste","meaning":"passage"},
+        {"prefix":" ","text":"dorcha","meaning":"dark"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-27",
+      "translation": "Bluebeard told his wife not to open that door.",
+      "words": [
+        {"prefix":"","text":"Dúirt","meaning":"said"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"lena","meaning":"to his"},
+        {"prefix":" ","text":"bhean","meaning":"wife"},
+        {"prefix":" ","text":"gan","meaning":"not to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"prefix":" ","text":"sin","meaning":"that"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"oscailt","meaning":"open"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-28",
+      "translation": "You must never go into that room.",
+      "words": [
+        {"prefix":"","text":"Ní","meaning":"not"},
+        {"prefix":" ","text":"cead","meaning":"permission"},
+        {"prefix":" ","text":"duit","meaning":"for you"},
+        {"prefix":" ","text":"dul","meaning":"to go"},
+        {"prefix":" ","text":"isteach","meaning":"inside"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"seomra","meaning":"room"},
+        {"prefix":" ","text":"sin","meaning":"that"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-29",
+      "translation": "His wife promised to obey him.",
+      "words": [
+        {"prefix":"","text":"Gheall","meaning":"promised"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"bhean","meaning":"wife"},
+        {"prefix":" ","text":"géilleadh","meaning":"obeying"},
+        {"prefix":" ","text":"dó","meaning":"to him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-4",
+      "type": "heading",
+      "translation": "Chapter 4: The Forbidden Room",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"4","meaning":"four"},
+        {"text":":"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Seomra","meaning":"room"},
+        {"prefix":" ","text":"Toirmiscthe","meaning":"forbidden"}
+      ]
+    },
+    {
+      "id": "line-30",
+      "translation": "After Bluebeard left, the house was very quiet.",
+      "words": [
+        {"prefix":"","text":"Tar","meaning":"after"},
+        {"prefix":" ","text":"éis","meaning":"after"},
+        {"prefix":" ","text":"do","meaning":"of"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"imeacht","meaning":"leaving"},
+        {"text":","},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"prefix":" ","text":"an-chiúin","meaning":"very quiet"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-31",
+      "translation": "The young woman walked through the rooms.",
+      "words": [
+        {"prefix":"","text":"Shiúil","meaning":"walked"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"trí","meaning":"through"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"seomraí","meaning":"rooms"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-32",
+      "translation": "She looked at the beautiful furniture.",
+      "words": [
+        {"prefix":"","text":"D'fhéach","meaning":"looked"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"ar","meaning":"at"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"troscán","meaning":"furniture"},
+        {"prefix":" ","text":"álainn","meaning":"beautiful"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-33",
+      "translation": "She thought about the little key.",
+      "words": [
+        {"prefix":"","text":"Smaoinigh","meaning":"thought"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"ar","meaning":"about"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-34",
+      "translation": "She wanted to know what was behind the door.",
+      "words": [
+        {"prefix":"","text":"Theastaigh","meaning":"wanted"},
+        {"prefix":" ","text":"uaithi","meaning":"from her"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"fháil","meaning":"get"},
+        {"prefix":" ","text":"amach","meaning":"out"},
+        {"prefix":" ","text":"cad","meaning":"what"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"taobh","meaning":"side"},
+        {"prefix":" ","text":"thiar","meaning":"behind"},
+        {"prefix":" ","text":"den","meaning":"of the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-35",
+      "translation": "At last, she went to the little door.",
+      "words": [
+        {"prefix":"","text":"Faoi","meaning":"at"},
+        {"prefix":" ","text":"dheireadh","meaning":"last"},
+        {"text":","},
+        {"prefix":" ","text":"chuaigh","meaning":"went"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"chuig","meaning":"to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"prefix":" ","text":"beag","meaning":"small"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-36",
+      "translation": "She put the little key into the lock.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"put"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"nglas","meaning":"lock"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-37",
+      "translation": "The door opened slowly.",
+      "words": [
+        {"prefix":"","text":"D'oscail","meaning":"opened"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"prefix":" ","text":"go","meaning":"very"},
+        {"prefix":" ","text":"mall","meaning":"slowly"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-38",
+      "translation": "Inside, she found a terrible secret.",
+      "words": [
+        {"prefix":"","text":"Istigh","meaning":"inside"},
+        {"text":","},
+        {"prefix":" ","text":"fuair","meaning":"found"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"rún","meaning":"secret"},
+        {"prefix":" ","text":"uafásach","meaning":"terrible"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-39",
+      "translation": "She saw the bodies of Bluebeard's former wives.",
+      "words": [
+        {"prefix":"","text":"Chonaic","meaning":"saw"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"coirp","meaning":"bodies"},
+        {"prefix":" ","text":"a","meaning":"of his"},
+        {"prefix":" ","text":"iar-mhná","meaning":"former wives"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fhir","meaning":"man's"},
+        {"prefix":" ","text":"Ghoirm","meaning":"Bluebeard's"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-40",
+      "translation": "She understood that Bluebeard was a dangerous man.",
+      "words": [
+        {"prefix":"","text":"Thuig","meaning":"understood"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"fear","meaning":"man"},
+        {"prefix":" ","text":"contúirteach","meaning":"dangerous"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-41",
+      "translation": "She was very frightened.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an-eagla","meaning":"great fear"},
+        {"prefix":" ","text":"uirthi","meaning":"on her"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-42",
+      "translation": "She closed the door and ran away.",
+      "words": [
+        {"prefix":"","text":"Dhún","meaning":"closed"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"rith","meaning":"ran"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"uaidh","meaning":"away from it"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-43",
+      "translation": "But the key had a little mark on it.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"bhí","meaning":"was"},
+        {"prefix":" ","text":"marc","meaning":"mark"},
+        {"prefix":" ","text":"beag","meaning":"small"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-44",
+      "translation": "She could not remove the mark.",
+      "words": [
+        {"prefix":"","text":"Ní","meaning":"not"},
+        {"prefix":" ","text":"raibh","meaning":"was"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"in","meaning":"able"},
+        {"prefix":" ","text":"ann","meaning":"in it"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"marc","meaning":"mark"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"bhaint","meaning":"remove"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-5",
+      "type": "heading",
+      "translation": "Chapter 5: Bluebeard Returns",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"5","meaning":"five"},
+        {"text":":"},
+        {"prefix":" ","text":"Filleann","meaning":"returns"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"}
+      ]
+    },
+    {
+      "id": "line-45",
+      "translation": "The next day, Bluebeard returned home.",
+      "words": [
+        {"prefix":"","text":"An","meaning":"the"},
+        {"prefix":" ","text":"lá","meaning":"day"},
+        {"prefix":" ","text":"dár","meaning":"of the"},
+        {"prefix":" ","text":"gcionn","meaning":"following"},
+        {"text":","},
+        {"prefix":" ","text":"tháinig","meaning":"came"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"abhaile","meaning":"home"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-46",
+      "translation": "His wife welcomed him.",
+      "words": [
+        {"prefix":"","text":"Chuir","meaning":"gave"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"bhean","meaning":"wife"},
+        {"prefix":" ","text":"fáilte","meaning":"welcome"},
+        {"prefix":" ","text":"roimhe","meaning":"before him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-47",
+      "translation": "But Bluebeard asked for all the keys.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"d'iarr","meaning":"asked"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"heochracha","meaning":"keys"},
+        {"prefix":" ","text":"uile","meaning":"all"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-48",
+      "translation": "She gave him the keys.",
+      "words": [
+        {"prefix":"","text":"Thug","meaning":"gave"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"heochracha","meaning":"keys"},
+        {"prefix":" ","text":"dó","meaning":"to him"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-49",
+      "translation": "He saw the mark on the little key.",
+      "words": [
+        {"prefix":"","text":"Chonaic","meaning":"saw"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"marc","meaning":"mark"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-50",
+      "translation": "He knew that she had opened the forbidden room.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"kinnte"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"fhios","meaning":"knowledge"},
+        {"prefix":" ","text":"aige","meaning":"he had"},
+        {"prefix":" ","text":"gur","meaning":"that"},
+        {"prefix":" ","text":"oscail","meaning":"opened"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"seomra","meaning":"room"},
+        {"prefix":" ","text":"toirmiscthe","meaning":"forbidden"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-51",
+      "translation": "He became very angry.",
+      "words": [
+        {"prefix":"","text":"D'éirigh","meaning":"became"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"an-fheargach","meaning":"very angry"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-52",
+      "translation": "You opened the door.",
+      "words": [
+        {"prefix":"","text":"D'oscail","meaning":"opened"},
+        {"prefix":" ","text":"tú","meaning":"you"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"doras","meaning":"door"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-53",
+      "translation": "You did not listen to me.",
+      "words": [
+        {"prefix":"","text":"Ní","meaning":"not"},
+        {"prefix":" ","text":"oradh","meaning":"listened"},
+        {"prefix":" ","text":"tú","meaning":"you"},
+        {"prefix":" ","text":"liom","meaning":"to me"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-54",
+      "translation": "The young woman was very afraid.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an-bheagán","meaning":"very little"},
+        {"prefix":" ","text":"misnigh","meaning":"courage"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"mbean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-55",
+      "translation": "She asked him to give her a little time.",
+      "words": [
+        {"prefix":"","text":"D'iarr","meaning":"asked"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"air","meaning":"on him"},
+        {"prefix":" ","text":"beagán","meaning":"a little"},
+        {"prefix":" ","text":"ama","meaning":"time"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"thabhairt","meaning":"give"},
+        {"prefix":" ","text":"di","meaning":"to her"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-6",
+      "type": "heading",
+      "translation": "Chapter 6: Help Arrives",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"6","meaning":"six"},
+        {"text":":"},
+        {"prefix":" ","text":"Tagann","meaning":"comes"},
+        {"prefix":" ","text":"Cabhair","meaning":"help"}
+      ]
+    },
+    {
+      "id": "line-56",
+      "translation": "The young woman went upstairs.",
+      "words": [
+        {"prefix":"","text":"Chuaigh","meaning":"went"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"suas","meaning":"up"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"staighre","meaning":"stairs"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-57",
+      "translation": "She called to her sister.",
+      "words": [
+        {"prefix":"","text":"Ghlaoigh","meaning":"called"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"ar","meaning":"to"},
+        {"prefix":" ","text":"a","meaning":"her"},
+        {"prefix":" ","text":"deirfiúr","meaning":"sister"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-58",
+      "translation": "Her sister was visiting that day.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"a","meaning":"her"},
+        {"prefix":" ","text":"deirfiúr","meaning":"sister"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"cuairt","meaning":"visit"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"lá","meaning":"day"},
+        {"prefix":" ","text":"sin","meaning":"that"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-59",
+      "translation": "She asked her sister to look outside.",
+      "words": [
+        {"prefix":"","text":"D'iarr","meaning":"asked"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"ar","meaning":"on"},
+        {"prefix":" ","text":"a","meaning":"her"},
+        {"prefix":" ","text":"deirfiúr","meaning":"sister"},
+        {"prefix":" ","text":"féachaint","meaning":"looking"},
+        {"prefix":" ","text":"amach","meaning":"outside"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-60",
+      "translation": "Look, can you see our brothers?",
+      "words": [
+        {"prefix":"","text":"Féach","meaning":"look"},
+        {"text":","},
+        {"prefix":" ","text":"an","meaning":"can"},
+        {"prefix":" ","text":"bhfuil","meaning":"are"},
+        {"prefix":" ","text":"ár","meaning":"our"},
+        {"prefix":" ","text":"ndeartháireacha","meaning":"brothers"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"feiceáil","meaning":"seeing"},
+        {"text":"?"}
+      ]
+    },
+    {
+      "id": "line-61",
+      "translation": "They were soldiers and they were coming to the house.",
+      "words": [
+        {"prefix":"","text":"Saighdiúirí","meaning":"soldiers"},
+        {"prefix":" ","text":"a","meaning":"that"},
+        {"prefix":" ","text":"bhí","meaning":"were"},
+        {"prefix":" ","text":"iontu","meaning":"they were"},
+        {"text":","},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"bhí","meaning":"were"},
+        {"prefix":" ","text":"siad","meaning":"they"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"teacht","meaning":"coming"},
+        {"prefix":" ","text":"chun","meaning":"to"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"tí","meaning":"house"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-62",
+      "translation": "The sister saw the soldiers in the distance.",
+      "words": [
+        {"prefix":"","text":"Chonaic","meaning":"saw"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"deirfiúr","meaning":"sister"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"saighdiúirí","meaning":"soldiers"},
+        {"prefix":" ","text":"i","meaning":"in"},
+        {"prefix":" ","text":"gcéin","meaning":"distance"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-63",
+      "translation": "They were coming to help them.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"were"},
+        {"prefix":" ","text":"siad","meaning":"they"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"teacht","meaning":"coming"},
+        {"prefix":" ","text":"chun","meaning":"to"},
+        {"prefix":" ","text":"cabhrú","meaning":"help"},
+        {"prefix":" ","text":"leo","meaning":"with them"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-64",
+      "translation": "Bluebeard heard the soldiers outside.",
+      "words": [
+        {"prefix":"","text":"Chuala","meaning":"heard"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"saighdiúirí","meaning":"soldiers"},
+        {"prefix":" ","text":"taobh","meaning":"side"},
+        {"prefix":" ","text":"amuigh","meaning":"outside"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-65",
+      "translation": "He became afraid and tried to leave.",
+      "words": [
+        {"prefix":"","text":"D'éirigh","meaning":"became"},
+        {"prefix":" ","text":"eagla","meaning":"fear"},
+        {"prefix":" ","text":"air","meaning":"on him"},
+        {"text":","},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"rinne","meaning":"made"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"iarracht","meaning":"attempt"},
+        {"prefix":" ","text":"imeacht","meaning":"leaving"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-66",
+      "translation": "But the soldiers entered the house.",
+      "words": [
+        {"prefix":"","text":"Ach","meaning":"but"},
+        {"prefix":" ","text":"tháinig","meaning":"came"},
+        {"prefix":" ","text":"na","meaning":"the"},
+        {"prefix":" ","text":"saighdiúirí","meaning":"soldiers"},
+        {"prefix":" ","text":"isteach","meaning":"inside"},
+        {"prefix":" ","text":"sa","meaning":"in the"},
+        {"prefix":" ","text":"teach","meaning":"house"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-67",
+      "translation": "They stopped Bluebeard.",
+      "words": [
+        {"prefix":"","text":"Stop","meaning":"stopped"},
+        {"prefix":" ","text":"siad","meaning":"they"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-68",
+      "translation": "He could not hurt his wife.",
+      "words": [
+        {"prefix":"","text":"Ní","meaning":"not"},
+        {"prefix":" ","text":"fhéadfadh","meaning":"could"},
+        {"prefix":" ","text":"sé","meaning":"he"},
+        {"prefix":" ","text":"dochar","meaning":"harm"},
+        {"prefix":" ","text":"a","meaning":"to"},
+        {"prefix":" ","text":"dhéanamh","meaning":"do"},
+        {"prefix":" ","text":"dá","meaning":"to his"},
+        {"prefix":" ","text":"bhean","meaning":"wife"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "heading-7",
+      "type": "heading",
+      "translation": "Chapter 7: A New Beginning",
+      "words": [
+        {"prefix":"","text":"Caibidil","meaning":"chapter"},
+        {"prefix":" ","text":"7","meaning":"seven"},
+        {"text":":"},
+        {"prefix":" ","text":"Tús","meaning":"beginning"},
+        {"prefix":" ","text":"Nua","meaning":"new"}
+      ]
+    },
+    {
+      "id": "line-69",
+      "translation": "Bluebeard was punished for his terrible actions.",
+      "words": [
+        {"prefix":"","text":"Fuair","meaning":"received"},
+        {"prefix":" ","text":"An","meaning":"the"},
+        {"prefix":" ","text":"Fear","meaning":"man"},
+        {"prefix":" ","text":"Gorm","meaning":"Bluebeard"},
+        {"prefix":" ","text":"pionós","meaning":"punishment"},
+        {"prefix":" ","text":"as","meaning":"for"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"ghníomhartha","meaning":"actions"},
+        {"prefix":" ","text":"uafásacha","meaning":"terrible"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-70",
+      "translation": "The young woman was now safe.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"bhean","meaning":"woman"},
+        {"prefix":" ","text":"óg","meaning":"young"},
+        {"prefix":" ","text":"sábháilte","meaning":"safe"},
+        {"prefix":" ","text":"anois","meaning":"now"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-71",
+      "translation": "She received his house and money.",
+      "words": [
+        {"prefix":"","text":"Fuair","meaning":"received"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"theach","meaning":"house"},
+        {"prefix":" ","text":"agus","meaning":"and"},
+        {"prefix":" ","text":"a","meaning":"his"},
+        {"prefix":" ","text":"airgead","meaning":"money"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-72",
+      "translation": "She used the money to help her family.",
+      "words": [
+        {"prefix":"","text":"D'úsáid","meaning":"used"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"t-airgead","meaning":"money"},
+        {"prefix":" ","text":"chun","meaning":"to"},
+        {"prefix":" ","text":"cabhrú","meaning":"help"},
+        {"prefix":" ","text":"lena","meaning":"with her"},
+        {"prefix":" ","text":"teaghlach","meaning":"family"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-73",
+      "translation": "She also helped people who needed help.",
+      "words": [
+        {"prefix":"","text":"Chabhraigh","meaning":"helped"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"le","meaning":"with"},
+        {"prefix":" ","text":"daoine","meaning":"people"},
+        {"prefix":" ","text":"a","meaning":"who"},
+        {"prefix":" ","text":"bhí","meaning":"were"},
+        {"prefix":" ","text":"cabhair","meaning":"help"},
+        {"prefix":" ","text":"ag","meaning":"at"},
+        {"prefix":" ","text":"teastáil","meaning":"needing"},
+        {"prefix":" ","text":"uathu","meaning":"from them"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-74",
+      "translation": "She lived a happy and peaceful life.",
+      "words": [
+        {"prefix":"","text":"Bhí","meaning":"was"},
+        {"prefix":" ","text":"saol","meaning":"life"},
+        {"prefix":" ","text":"sona","meaning":"happy"},
+        {"prefix":" ","text":"síochánta","meaning":"peaceful"},
+        {"prefix":" ","text":"aici","meaning":"she had"},
+        {"text":"."}
+      ]
+    },
+    {
+      "id": "line-75",
+      "translation": "And she never forgot the little key.",
+      "words": [
+        {"prefix":"","text":"Agus","meaning":"and"},
+        {"prefix":" ","text":"níor","meaning":"did not"},
+        {"prefix":" ","text":"dhearmad","meaning":"forget"},
+        {"prefix":" ","text":"sí","meaning":"she"},
+        {"prefix":" ","text":"an","meaning":"the"},
+        {"prefix":" ","text":"eochair","meaning":"key"},
+        {"prefix":" ","text":"bheag","meaning":"small"},
+        {"prefix":" ","text":"riamh","meaning":"ever"},
+        {"text":"."}
+      ]
+    }
+  ]
+}

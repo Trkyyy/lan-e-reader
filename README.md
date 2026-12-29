@@ -64,6 +64,33 @@ input files and is not included in the published-book validation.
 `npm run validate` checks the catalog and every versioned book file, including
 historical versions, but cannot establish linguistic accuracy.
 
+### Import a book
+
+Put a reader-format `book.json` and its single-entry `catalog.json` in a source
+directory, then run:
+
+```powershell
+node scripts\import-book.js path\to\source
+```
+
+For an invalid or unwanted source ID, explicitly choose an ASCII slug:
+
+```powershell
+node scripts\import-book.js path\to\source --id my-story
+```
+
+Run `node scripts\import-book.js --help` for usage. The importer supports `ga`
+and `zh-Hans`, checks metadata, annotations and collisions, and adds a new
+book and catalog entry without modifying the source. It does not repair
+spacing, punctuation or annotations: correct invalid input before retrying.
+Existing books and IDs cannot be replaced by this command. Review and level
+labels are retained as supplied; structural validation does not establish
+linguistic accuracy or proficiency.
+
+Do not edit the catalog while an import is running. An interrupted process can
+leave a `content/.import-book.lock` or temporary files; inspect the catalog and
+book directory before removing them or retrying.
+
 The last-read story, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device
 and browser. Private browsing or blocked storage may prevent them from
