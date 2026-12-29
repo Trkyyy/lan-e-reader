@@ -72,6 +72,15 @@
       "languageLabel": "Simplified Chinese",
       "title": "穿靴子的猫",
       "englishTitle": "Puss in Boots"
+    },
+    {
+      "id": "luaithriona-cinderella",
+      "version": "1.0.0",
+      "file": "books/luaithriona-cinderella/v1.0.0.json",
+      "language": "ga",
+      "languageLabel": "Irish",
+      "title": "Luaithríona",
+      "englishTitle": "Cinderella"
     }
   ]
 }

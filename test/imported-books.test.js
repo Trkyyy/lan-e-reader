@@ -29,6 +29,45 @@ const expected = {
 const hash = text => createHash('sha256').update(text).digest('hex');
 const load = entry => JSON.parse(readFileSync(new URL(entry.file, catalogUrl), 'utf8'));
 
+test('Irish Cinderella preserves the supplied text and annotations with readable spacing', () => {
+  const entry = catalog.books.find(item => item.id === 'luaithriona-cinderella');
+  assert.deepEqual(entry, {
+    id: 'luaithriona-cinderella', version: '1.0.0',
+    file: 'books/luaithriona-cinderella/v1.0.0.json',
+    language: 'ga', languageLabel: 'Irish', title: 'Luaithríona', englishTitle: 'Cinderella'
+  });
+  const book = load(entry);
+  const metadata = structuredClone(book);
+  delete metadata.lines;
+  assert.equal(hash(JSON.stringify(metadata)), 'c261ed44ca19ba55ab570908e616f3c9e84732dd3bb47d7044e60dec0bb3cba1');
+  assert.equal(book.hasPinyin, false);
+  assert.equal(book.characters, undefined);
+  assert.equal(book.reviewStatus, 'unreviewed-draft');
+  assert.match(book.levelLabel, /not validated/i);
+  assert.equal(book.lines.length, 76);
+
+  const sourceLines = book.lines.map(line => [
+    line.id, line.type ?? null, line.translation,
+    line.words.map(word => [word.text, /^[\p{P}\p{S}]+$/u.test(word.text) ? null : word.meaning])
+  ]);
+  assert.equal(hash(JSON.stringify(sourceLines)), '62e1557263d6c25a26ae65248ea6d3007590a9374bc6f241965e726f0eb6c3f2');
+  assert.equal(hash(JSON.stringify(book.lines.map(line => sentenceText(line.words)))), '4726330c4925c67dc4f742a6cc96f6f1274d41ba214069342527203cc008d360');
+  for (const line of book.lines) {
+    for (const [index, word] of line.words.entries()) {
+      const punctuation = /^[\p{P}\p{S}]+$/u.test(word.text);
+      assert.equal(word.prefix, index && !punctuation ? ' ' : undefined, `${line.id}: ${word.text}`);
+      if (punctuation) assert.equal(word.meaning, undefined, `${line.id}: ${word.text}`);
+    }
+    if (line.type !== 'heading') {
+      assert.equal((sentenceText(line.words).match(/[.!?]/g) || []).length, 1, line.id);
+      assert.equal((line.translation.match(/[.!?]/g) || []).length, 1, line.id);
+    }
+  }
+  assert.equal(sentenceText(book.lines[0].words), 'Caibidil 1: An Cailín Cineálta');
+  assert.equal(sentenceText(book.lines.find(line => line.id === 'line-28').words), 'Ná caoin, a pháiste.');
+  assert.equal(sentenceText(book.lines.find(line => line.id === 'line-40').words), "D'fhéach gach duine uirthi.");
+});
+
 test('imported books preserve the supplied text, translations, and word annotations', () => {
   for (const [id, fingerprints] of Object.entries(expected)) {
     const entry = catalog.books.find(item => item.id === id);
