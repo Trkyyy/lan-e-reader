@@ -1,0 +1,2451 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "id": "salmon-of-knowledge-ir",
+  "language": "ga",
+  "languageLabel": "Irish",
+  "hasPinyin": false,
+  "reviewStatus": "unreviewed-draft",
+  "levelLabel": "A1 TARGET — LEVEL NOT VALIDATED",
+  "title": "Bradán Feasa",
+  "englishTitle": "The Salmon of Knowledge",
+  "description": "Scéal faoi Fhionn, iasc draíochta, agus an eagna a thagann ó bhia beag.",
+  "endMessage": "",
+  "endTranslation": "",
+  "provenance": {
+    "source": "A simplified retelling of the traditional Irish story of the Salmon of Knowledge and Fionn mac Cumhaill.",
+    "review": "The Irish text, English translations, word meanings, and sentence segmentation are unreviewed. The A1 level is a target only and has not been validated by an Irish-language educator."
+  },
+  "lines": [
+    {
+      "id": "line-001",
+      "translation": "Long ago, there was a boy named Fionn.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Fadó",
+          "meaning": "long ago"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "buachaill",
+          "meaning": "boy"
+        },
+        {
+          "prefix": " ",
+          "text": "ann",
+          "meaning": "there"
+        },
+        {
+          "prefix": " ",
+          "text": "darbh",
+          "meaning": "whose"
+        },
+        {
+          "prefix": " ",
+          "text": "ainm",
+          "meaning": "name"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-002",
+      "translation": "Fionn lived with his teacher, a wise poet named Finnegas.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "ina",
+          "meaning": "in his"
+        },
+        {
+          "prefix": " ",
+          "text": "chónaí",
+          "meaning": "living"
+        },
+        {
+          "prefix": " ",
+          "text": "lena",
+          "meaning": "with his"
+        },
+        {
+          "prefix": " ",
+          "text": "mhúinteoir",
+          "meaning": "teacher"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "file",
+          "meaning": "poet"
+        },
+        {
+          "prefix": " ",
+          "text": "ciallmhar",
+          "meaning": "wise"
+        },
+        {
+          "prefix": " ",
+          "text": "darbh",
+          "meaning": "whose"
+        },
+        {
+          "prefix": " ",
+          "text": "ainm",
+          "meaning": "name"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-003",
+      "translation": "They lived near a beautiful river.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "were"
+        },
+        {
+          "prefix": " ",
+          "text": "siad",
+          "meaning": "they"
+        },
+        {
+          "prefix": " ",
+          "text": "ina",
+          "meaning": "in their"
+        },
+        {
+          "prefix": " ",
+          "text": "gcónaí",
+          "meaning": "living"
+        },
+        {
+          "prefix": " ",
+          "text": "in",
+          "meaning": "in"
+        },
+        {
+          "prefix": " ",
+          "text": "aice",
+          "meaning": "near"
+        },
+        {
+          "prefix": " ",
+          "text": "le",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "abhainn",
+          "meaning": "river"
+        },
+        {
+          "prefix": " ",
+          "text": "álainn",
+          "meaning": "beautiful"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-004",
+      "translation": "Finnegas loved to fish.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ba",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "bhreá",
+          "meaning": "fond"
+        },
+        {
+          "prefix": " ",
+          "text": "le",
+          "meaning": "with"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "iascaireacht",
+          "meaning": "fishing"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-005",
+      "translation": "Every day, he went to the river.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Gach",
+          "meaning": "every"
+        },
+        {
+          "prefix": " ",
+          "text": "lá",
+          "meaning": "day"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "chuaigh",
+          "meaning": "went"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "dtí",
+          "meaning": "as far as"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "abhainn",
+          "meaning": "river"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-006",
+      "translation": "One day, Finnegas caught a big fish.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Lá",
+          "meaning": "day"
+        },
+        {
+          "prefix": " ",
+          "text": "amháin",
+          "meaning": "one"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "rug",
+          "meaning": "caught"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "iasc",
+          "meaning": "fish"
+        },
+        {
+          "prefix": " ",
+          "text": "mór",
+          "meaning": "big"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-007",
+      "translation": "It was a beautiful salmon.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": " ",
+          "text": "álainn",
+          "meaning": "beautiful"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "ann",
+          "meaning": "there"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-008",
+      "translation": "Finnegas was very happy.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "an-sásta",
+          "meaning": "very happy"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-009",
+      "translation": "He knew that the salmon was special.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "fhios",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "aige",
+          "meaning": "at him"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "raibh",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "rud",
+          "meaning": "thing"
+        },
+        {
+          "prefix": " ",
+          "text": "speisialta",
+          "meaning": "special"
+        },
+        {
+          "prefix": " ",
+          "text": "sa",
+          "meaning": "in the"
+        },
+        {
+          "prefix": " ",
+          "text": "bhradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-010",
+      "translation": "The salmon had eaten nine hazelnuts.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "had"
+        },
+        {
+          "prefix": " ",
+          "text": "naoi",
+          "meaning": "nine"
+        },
+        {
+          "prefix": " ",
+          "text": "gcnó",
+          "meaning": "nuts"
+        },
+        {
+          "prefix": " ",
+          "text": "coill",
+          "meaning": "hazel"
+        },
+        {
+          "prefix": " ",
+          "text": "ite",
+          "meaning": "eaten"
+        },
+        {
+          "prefix": " ",
+          "text": "ag",
+          "meaning": "by"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "mbradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-011",
+      "translation": "The nuts had fallen into a magic well.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "were"
+        },
+        {
+          "prefix": " ",
+          "text": "na",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "cnónna",
+          "meaning": "nuts"
+        },
+        {
+          "prefix": " ",
+          "text": "tar éis",
+          "meaning": "after"
+        },
+        {
+          "prefix": " ",
+          "text": "titim",
+          "meaning": "falling"
+        },
+        {
+          "prefix": " ",
+          "text": "isteach",
+          "meaning": "inside"
+        },
+        {
+          "prefix": " ",
+          "text": "i",
+          "meaning": "in"
+        },
+        {
+          "prefix": " ",
+          "text": "dtobar",
+          "meaning": "well"
+        },
+        {
+          "prefix": " ",
+          "text": "draíochta",
+          "meaning": "magical"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-012",
+      "translation": "A special tree grew beside the well.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "D'fhás",
+          "meaning": "grew"
+        },
+        {
+          "prefix": " ",
+          "text": "crann",
+          "meaning": "tree"
+        },
+        {
+          "prefix": " ",
+          "text": "speisialta",
+          "meaning": "special"
+        },
+        {
+          "prefix": " ",
+          "text": "in",
+          "meaning": "in"
+        },
+        {
+          "prefix": " ",
+          "text": "aice",
+          "meaning": "near"
+        },
+        {
+          "prefix": " ",
+          "text": "leis",
+          "meaning": "it"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "tobar",
+          "meaning": "well"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-013",
+      "translation": "The salmon had eaten the nuts from the tree.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "had"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "bradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": " ",
+          "text": "tar éis",
+          "meaning": "after"
+        },
+        {
+          "prefix": " ",
+          "text": "na",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "cnónna",
+          "meaning": "nuts"
+        },
+        {
+          "prefix": " ",
+          "text": "ón",
+          "meaning": "from the"
+        },
+        {
+          "prefix": " ",
+          "text": "gcrann",
+          "meaning": "tree"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "ithe",
+          "meaning": "eating"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-014",
+      "translation": "The salmon had great knowledge.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "eolas",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "mór",
+          "meaning": "great"
+        },
+        {
+          "prefix": " ",
+          "text": "ag",
+          "meaning": "at"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "mbradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-015",
+      "translation": "Finnegas wanted to taste the salmon.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "ag",
+          "meaning": "at"
+        },
+        {
+          "prefix": " ",
+          "text": "iarraidh",
+          "meaning": "wanting"
+        },
+        {
+          "prefix": " ",
+          "text": "blas",
+          "meaning": "taste"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "fháil",
+          "meaning": "get"
+        },
+        {
+          "prefix": " ",
+          "text": "den",
+          "meaning": "of the"
+        },
+        {
+          "prefix": " ",
+          "text": "bhradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-016",
+      "translation": "He wanted to eat it and gain its knowledge.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Theastaigh",
+          "meaning": "wanted"
+        },
+        {
+          "prefix": " ",
+          "text": "uaidh",
+          "meaning": "from him"
+        },
+        {
+          "prefix": " ",
+          "text": "é",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "ithe",
+          "meaning": "eat"
+        },
+        {
+          "prefix": " ",
+          "text": "agus",
+          "meaning": "and"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "eagna",
+          "meaning": "wisdom"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "its"
+        },
+        {
+          "prefix": " ",
+          "text": "fháil",
+          "meaning": "get"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-017",
+      "translation": "But he was afraid of burning his hands.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ach",
+          "meaning": "but"
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "eagla",
+          "meaning": "fear"
+        },
+        {
+          "prefix": " ",
+          "text": "air",
+          "meaning": "on him"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "ndófadh",
+          "meaning": "would burn"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "lámha",
+          "meaning": "hands"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-018",
+      "translation": "So he asked Fionn to help him.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Mar",
+          "meaning": "as"
+        },
+        {
+          "prefix": " ",
+          "text": "sin",
+          "meaning": "that"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "d'iarr",
+          "meaning": "asked"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "cabhair",
+          "meaning": "help"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "thabhairt",
+          "meaning": "give"
+        },
+        {
+          "prefix": " ",
+          "text": "dó",
+          "meaning": "to him"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-019",
+      "translation": "“Fionn, please help me,” he said.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "A",
+          "meaning": "O"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "cabhraigh",
+          "meaning": "help"
+        },
+        {
+          "prefix": " ",
+          "text": "liom",
+          "meaning": "with me"
+        },
+        {
+          "prefix": "",
+          "text": ",”"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "said"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-020",
+      "translation": "“Watch the fish while I cook it,” he said.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "Coinnigh",
+          "meaning": "keep"
+        },
+        {
+          "prefix": " ",
+          "text": "súil",
+          "meaning": "an eye"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "iasc",
+          "meaning": "fish"
+        },
+        {
+          "prefix": " ",
+          "text": "agus",
+          "meaning": "while"
+        },
+        {
+          "prefix": " ",
+          "text": "mé",
+          "meaning": "I"
+        },
+        {
+          "prefix": " ",
+          "text": "á",
+          "meaning": "it"
+        },
+        {
+          "prefix": " ",
+          "text": "chócaráil",
+          "meaning": "cooking"
+        },
+        {
+          "prefix": "",
+          "text": ",”"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "said"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-021",
+      "translation": "Fionn sat beside the fire.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Shuigh",
+          "meaning": "sat"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "in",
+          "meaning": "in"
+        },
+        {
+          "prefix": " ",
+          "text": "aice",
+          "meaning": "beside"
+        },
+        {
+          "prefix": " ",
+          "text": "na",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "tine",
+          "meaning": "fire"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-022",
+      "translation": "The salmon was cooking on the fire.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "bradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": " ",
+          "text": "ag",
+          "meaning": "at"
+        },
+        {
+          "prefix": " ",
+          "text": "cócaireacht",
+          "meaning": "cooking"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "tine",
+          "meaning": "fire"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-023",
+      "translation": "Fionn watched it carefully.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhreathnaigh",
+          "meaning": "watched"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "air",
+          "meaning": "at it"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "with"
+        },
+        {
+          "prefix": " ",
+          "text": "cúramach",
+          "meaning": "careful"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-024",
+      "translation": "The fish smelled very good.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "boladh",
+          "meaning": "smell"
+        },
+        {
+          "prefix": " ",
+          "text": "an-mhaith",
+          "meaning": "very good"
+        },
+        {
+          "prefix": " ",
+          "text": "ón",
+          "meaning": "from the"
+        },
+        {
+          "prefix": " ",
+          "text": "iasc",
+          "meaning": "fish"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-025",
+      "translation": "Fionn was hungry.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "ocras",
+          "meaning": "hunger"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-026",
+      "translation": "He touched the salmon with his finger.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Chuir",
+          "meaning": "put"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "mhéar",
+          "meaning": "finger"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "mbradán",
+          "meaning": "salmon"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-027",
+      "translation": "The fish was very hot.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "t-iasc",
+          "meaning": "fish"
+        },
+        {
+          "prefix": " ",
+          "text": "an-te",
+          "meaning": "very hot"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-028",
+      "translation": "Fionn burned his finger.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Dódh",
+          "meaning": "was burned"
+        },
+        {
+          "prefix": " ",
+          "text": "méar",
+          "meaning": "finger"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhinn",
+          "meaning": "Fionn's"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-029",
+      "translation": "He quickly put his finger in his mouth.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Chuir",
+          "meaning": "put"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "mhéar",
+          "meaning": "finger"
+        },
+        {
+          "prefix": " ",
+          "text": "ina",
+          "meaning": "in his"
+        },
+        {
+          "prefix": " ",
+          "text": "bhéal",
+          "meaning": "mouth"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "with"
+        },
+        {
+          "prefix": " ",
+          "text": "tapa",
+          "meaning": "quickness"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-030",
+      "translation": "Then something strange happened.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ansin",
+          "meaning": "then"
+        },
+        {
+          "prefix": " ",
+          "text": "tharla",
+          "meaning": "happened"
+        },
+        {
+          "prefix": " ",
+          "text": "rud",
+          "meaning": "thing"
+        },
+        {
+          "prefix": " ",
+          "text": "aisteach",
+          "meaning": "strange"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-031",
+      "translation": "Fionn suddenly knew many things.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Go",
+          "meaning": "with"
+        },
+        {
+          "prefix": " ",
+          "text": "tobann",
+          "meaning": "suddenly"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "were"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "at his"
+        },
+        {
+          "prefix": " ",
+          "text": "lán",
+          "meaning": "many"
+        },
+        {
+          "prefix": " ",
+          "text": "rudaí",
+          "meaning": "things"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "eolas",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "aige",
+          "meaning": "at him"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-032",
+      "translation": "He knew the past and the future.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "at his"
+        },
+        {
+          "prefix": " ",
+          "text": "fhios",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "aige",
+          "meaning": "at him"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "about"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "am atá caite",
+          "meaning": "past"
+        },
+        {
+          "prefix": " ",
+          "text": "agus",
+          "meaning": "and"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "todhchaí",
+          "meaning": "future"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-033",
+      "translation": "He could understand many secrets.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "D'fhéadfadh",
+          "meaning": "could"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "go leor",
+          "meaning": "many"
+        },
+        {
+          "prefix": " ",
+          "text": "rúin",
+          "meaning": "secrets"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "thuiscint",
+          "meaning": "understand"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-034",
+      "translation": "Finnegas saw that Fionn had changed.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Chonaic",
+          "meaning": "saw"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "go",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "raibh",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "athrú",
+          "meaning": "change"
+        },
+        {
+          "prefix": " ",
+          "text": "tagtha",
+          "meaning": "come"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-035",
+      "translation": "“What happened, Fionn?” he asked.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "Cad",
+          "meaning": "what"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "tharla",
+          "meaning": "happened"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "O"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "?”"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "asked"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-036",
+      "translation": "Fionn told him about his finger.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "D'inis",
+          "meaning": "told"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "dó",
+          "meaning": "to him"
+        },
+        {
+          "prefix": " ",
+          "text": "faoi",
+          "meaning": "about"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "mhéar",
+          "meaning": "finger"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-037",
+      "translation": "Finnegas understood at once.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Thuig",
+          "meaning": "understood"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": " ",
+          "text": "láithreach",
+          "meaning": "at once"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-038",
+      "translation": "“You have tasted the Salmon of Knowledge!”",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "Tá",
+          "meaning": "are"
+        },
+        {
+          "prefix": " ",
+          "text": "blas",
+          "meaning": "taste"
+        },
+        {
+          "prefix": " ",
+          "text": "faighte",
+          "meaning": "got"
+        },
+        {
+          "prefix": " ",
+          "text": "agat",
+          "meaning": "by you"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "of"
+        },
+        {
+          "prefix": " ",
+          "text": "Bhradán",
+          "meaning": "Salmon"
+        },
+        {
+          "prefix": " ",
+          "text": "Feasa",
+          "meaning": "of Knowledge"
+        },
+        {
+          "prefix": "",
+          "text": "!”"
+        }
+      ]
+    },
+    {
+      "id": "line-039",
+      "translation": "Finnegas was not angry.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ní",
+          "meaning": "not"
+        },
+        {
+          "prefix": " ",
+          "text": "raibh",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "fearg",
+          "meaning": "anger"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "Finnegas",
+          "meaning": "Finnegas"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-040",
+      "translation": "He was happy for Fionn.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "áthas",
+          "meaning": "happiness"
+        },
+        {
+          "prefix": " ",
+          "text": "air",
+          "meaning": "on him"
+        },
+        {
+          "prefix": " ",
+          "text": "do",
+          "meaning": "for"
+        },
+        {
+          "prefix": " ",
+          "text": "Fhionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-041",
+      "translation": "“The knowledge is yours now,” he said.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "Is",
+          "meaning": "is"
+        },
+        {
+          "prefix": " ",
+          "text": "leatsa",
+          "meaning": "yours"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "t-eolas",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "anois",
+          "meaning": "now"
+        },
+        {
+          "prefix": "",
+          "text": ",”"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "said"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-042",
+      "translation": "“Use it to help people.”",
+      "words": [
+        {
+          "prefix": "",
+          "text": "“"
+        },
+        {
+          "prefix": "",
+          "text": "Bain",
+          "meaning": "make"
+        },
+        {
+          "prefix": " ",
+          "text": "úsáid",
+          "meaning": "use"
+        },
+        {
+          "prefix": " ",
+          "text": "as",
+          "meaning": "of it"
+        },
+        {
+          "prefix": " ",
+          "text": "chun",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "cabhair",
+          "meaning": "help"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "thabhairt",
+          "meaning": "give"
+        },
+        {
+          "prefix": " ",
+          "text": "do",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "dhaoine",
+          "meaning": "people"
+        },
+        {
+          "prefix": "",
+          "text": ".”"
+        }
+      ]
+    },
+    {
+      "id": "line-043",
+      "translation": "From that day on, Fionn had a special gift.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ó",
+          "meaning": "from"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "lá",
+          "meaning": "day"
+        },
+        {
+          "prefix": " ",
+          "text": "sin",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "amach",
+          "meaning": "onward"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "bronntanas",
+          "meaning": "gift"
+        },
+        {
+          "prefix": " ",
+          "text": "speisialta",
+          "meaning": "special"
+        },
+        {
+          "prefix": " ",
+          "text": "ag",
+          "meaning": "at"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-044",
+      "translation": "When he needed an answer, he tasted his thumb.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Nuair",
+          "meaning": "when"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "that"
+        },
+        {
+          "prefix": " ",
+          "text": "bhí",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "freagra",
+          "meaning": "answer"
+        },
+        {
+          "prefix": " ",
+          "text": "de",
+          "meaning": "of"
+        },
+        {
+          "prefix": " ",
+          "text": "dhíth",
+          "meaning": "need"
+        },
+        {
+          "prefix": " ",
+          "text": "air",
+          "meaning": "on him"
+        },
+        {
+          "prefix": "",
+          "text": ","
+        },
+        {
+          "prefix": " ",
+          "text": "bhlaiseadh",
+          "meaning": "would taste"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "ordóg",
+          "meaning": "thumb"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-045",
+      "translation": "Then he knew what to do.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Ansin",
+          "meaning": "then"
+        },
+        {
+          "prefix": " ",
+          "text": "bhíodh",
+          "meaning": "would be"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "at his"
+        },
+        {
+          "prefix": " ",
+          "text": "fhios",
+          "meaning": "knowledge"
+        },
+        {
+          "prefix": " ",
+          "text": "aige",
+          "meaning": "at him"
+        },
+        {
+          "prefix": " ",
+          "text": "cad",
+          "meaning": "what"
+        },
+        {
+          "prefix": " ",
+          "text": "ba",
+          "meaning": "was"
+        },
+        {
+          "prefix": " ",
+          "text": "cheart",
+          "meaning": "right"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "dhéanamh",
+          "meaning": "do"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-046",
+      "translation": "Fionn became a great leader.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "D'éirigh",
+          "meaning": "became"
+        },
+        {
+          "prefix": " ",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "ina",
+          "meaning": "a"
+        },
+        {
+          "prefix": " ",
+          "text": "cheannaire",
+          "meaning": "leader"
+        },
+        {
+          "prefix": " ",
+          "text": "mór",
+          "meaning": "great"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-047",
+      "translation": "He helped many people.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Thug",
+          "meaning": "gave"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "cabhair",
+          "meaning": "help"
+        },
+        {
+          "prefix": " ",
+          "text": "do",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "go leor",
+          "meaning": "many"
+        },
+        {
+          "prefix": " ",
+          "text": "daoine",
+          "meaning": "people"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-048",
+      "translation": "He used his wisdom to protect Ireland.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "D'úsáid",
+          "meaning": "used"
+        },
+        {
+          "prefix": " ",
+          "text": "sé",
+          "meaning": "he"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "eagna",
+          "meaning": "wisdom"
+        },
+        {
+          "prefix": " ",
+          "text": "chun",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "Éire",
+          "meaning": "Ireland"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "to"
+        },
+        {
+          "prefix": " ",
+          "text": "chosaint",
+          "meaning": "protect"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-049",
+      "translation": "And people remembered his name.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Agus",
+          "meaning": "and"
+        },
+        {
+          "prefix": " ",
+          "text": "chuimhnigh",
+          "meaning": "remembered"
+        },
+        {
+          "prefix": " ",
+          "text": "daoine",
+          "meaning": "people"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "his"
+        },
+        {
+          "prefix": " ",
+          "text": "ainm",
+          "meaning": "name"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-050",
+      "translation": "They called him Fionn mac Cumhaill.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Fionn",
+          "meaning": "Fionn"
+        },
+        {
+          "prefix": " ",
+          "text": "mac",
+          "meaning": "son"
+        },
+        {
+          "prefix": " ",
+          "text": "Cumhaill",
+          "meaning": "of Cumhall"
+        },
+        {
+          "prefix": " ",
+          "text": "a",
+          "meaning": "him"
+        },
+        {
+          "prefix": " ",
+          "text": "thug",
+          "meaning": "gave"
+        },
+        {
+          "prefix": " ",
+          "text": "siad",
+          "meaning": "they"
+        },
+        {
+          "prefix": " ",
+          "text": "air",
+          "meaning": "on him"
+        },
+        {
+          "prefix": " ",
+          "text": "mar",
+          "meaning": "as"
+        },
+        {
+          "prefix": " ",
+          "text": "ainm",
+          "meaning": "name"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "id": "line-051",
+      "translation": "And the story of the salmon lived on.",
+      "words": [
+        {
+          "prefix": "",
+          "text": "Agus",
+          "meaning": "and"
+        },
+        {
+          "prefix": " ",
+          "text": "mhair",
+          "meaning": "lived"
+        },
+        {
+          "prefix": " ",
+          "text": "scéal",
+          "meaning": "story"
+        },
+        {
+          "prefix": " ",
+          "text": "an",
+          "meaning": "the"
+        },
+        {
+          "prefix": " ",
+          "text": "bhradáin",
+          "meaning": "salmon's"
+        },
+        {
+          "prefix": " ",
+          "text": "ar",
+          "meaning": "on"
+        },
+        {
+          "prefix": "",
+          "text": "."
+        }
+      ]
+    }
+  ]
+}

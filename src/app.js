@@ -1,4 +1,5 @@
 import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js?v=2';
+import { applyCover } from './covers.js';
 import { loadBook, loadCatalog } from './library.js';
 
 const $ = selector => document.querySelector(selector);
@@ -413,6 +414,7 @@ function renderDetails() {
   $('#details-cover-title').textContent = story.title;
   $('#details-cover-title').lang = story.language;
   $('.details-cover').dataset.tone = String(catalog.books.findIndex(book => book.id === story.id) % 8);
+  applyCover($('.details-cover'), story);
   $('#details-title').textContent = story.title;
   $('#details-title').lang = story.language;
   $('#details-subtitle').textContent = story.englishTitle;
@@ -463,6 +465,7 @@ function createBookCard(entry, continued = false) {
   coverTitle.lang = entry.language;
   coverTitle.textContent = entry.title;
   cover.append(coverTitle);
+  applyCover(cover, entry);
   const details = document.createElement('span');
   details.className = 'card-details';
   const title = document.createElement('strong');

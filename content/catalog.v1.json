@@ -108,6 +108,15 @@
       "languageLabel": "Simplified Chinese",
       "title": "知识鲑鱼",
       "englishTitle": "The Salmon of Knowledge"
+    },
+    {
+      "id": "salmon-of-knowledge-ir",
+      "version": "1.0.0",
+      "file": "books/salmon-of-knowledge-ir/v1.0.0.json",
+      "language": "ga",
+      "languageLabel": "Irish",
+      "title": "Bradán Feasa",
+      "englishTitle": "The Salmon of Knowledge"
     }
   ]
 }

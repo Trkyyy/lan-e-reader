@@ -91,6 +91,13 @@ Do not edit the catalog while an import is running. An interrupted process can
 leave a `content/.import-book.lock` or temporary files; inspect the catalog and
 book directory before removing them or retrying.
 
+### Cover artwork
+
+Covers are 600×900 JPEGs in `assets/covers/`, mapped by `englishTitle` in
+`src/covers.js` so language editions share them. To add one, save the image
+there and add its title to the map. Stories without artwork, or whose image
+fails to load, show a coloured title placeholder.
+
 The last-read story, each story's reading position and the Mandarin pinyin
 preference are stored in the browser's `localStorage` on the current device
 and browser. Private browsing or blocked storage may prevent them from

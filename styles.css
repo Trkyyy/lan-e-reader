@@ -255,6 +255,8 @@ button:focus-visible, a:focus-visible, input:focus-visible + span { outline: 3px
 .book-cover::before { width: 80%; aspect-ratio: 1; bottom: -16%; right: -14%; background: #ffffff20; }
 .book-cover::after { width: 50%; aspect-ratio: 1; bottom: 6%; left: -12%; background: #11182725; }
 .book-cover > span { position: relative; z-index: 1; }
+.book-cover { aspect-ratio: 2 / 3; align-self: flex-start; }
+.book-cover > img { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .book-cover[data-tone="1"] { background: #20546d; }
 .book-cover[data-tone="2"] { background: #9a5d00; }
 .book-cover[data-tone="3"] { background: #3349b8; }

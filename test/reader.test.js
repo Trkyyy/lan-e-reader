@@ -48,10 +48,10 @@ function storage(initial = {}) {
 test('story choices are restricted to the selected language, including an empty language', () => {
   const entries = [...catalog.books, irish];
   const chinese = catalog.books.filter(entry => entry.language === 'zh-Hans');
-  const cinderella = catalog.books.find(entry => entry.id === 'luaithriona-cinderella');
-  assert.ok(cinderella);
+  const irishBooks = catalog.books.filter(entry => entry.language === 'ga');
+  assert.ok(irishBooks.length);
   assert.deepEqual(booksForLanguage(entries, 'zh-Hans'), chinese);
-  assert.deepEqual(booksForLanguage(entries, 'ga'), [cinderella, irish]);
+  assert.deepEqual(booksForLanguage(entries, 'ga'), [...irishBooks, irish]);
   assert.deepEqual(booksForLanguage(catalog.books, 'fr'), []);
 });
 
