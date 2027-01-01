@@ -1,11 +1,13 @@
-import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js?v=2';
+import { booksForLanguage, columnPageCount, pageForPosition, paginateLines, readContinueStory, readSavedLine, readSavedOffset, readSelectedStory, readState, resolveSavedLine, saveState, sentenceReading, sentenceText, sentenceWords, wordGroups } from './core.js?v=3';
 import { applyCover } from './covers.js';
 import { loadBook, loadCatalog } from './library.js';
+import { readSavedItems, sameItem, SAVED_KEY, toggleSavedItem } from './saved.js';
 
 const $ = selector => document.querySelector(selector);
 const catalogUrl = new URL('../content/catalog.v1.json', import.meta.url);
 const storyElement = $('#story');
 const home = $('#home');
+const savedPage = $('#saved');
 const details = $('#details');
 const reader = $('#reader');
 const languageControl = $('#target-language');
@@ -49,7 +51,36 @@ let currentPage = 0;
 let pages = [];
 let resizeFrame = 0;
 let retryAction = null;
+let navigationBusy = false;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+function setNavigationBusy(busy) {
+  navigationBusy = busy;
+  document.querySelectorAll('.main-nav a').forEach(link => {
+    if (busy) link.setAttribute('aria-disabled', 'true');
+    else link.removeAttribute('aria-disabled');
+  });
+}
+
+function setCurrentNavigation(page) {
+  for (const name of ['library', 'saved']) {
+    const link = $(`#nav-${name}`);
+    if (name === page) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+}
+
+function updateSavedCount() {
+  const link = $('#nav-saved');
+  try {
+    const count = readSavedItems(storage).length;
+    $('#saved-count').textContent = String(count);
+    link.setAttribute('aria-label', `Saved, ${count} ${count === 1 ? 'item' : 'items'} across all languages`);
+  } catch {
+    $('#saved-count').textContent = '–';
+    link.setAttribute('aria-label', 'Saved, item count unavailable');
+  }
+}
 
 function persist() {
   if (!story) return;
@@ -127,6 +158,43 @@ function paragraph(className, text) {
   return element;
 }
 
+function saveButton(item) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'save-item';
+  const update = () => {
+    try {
+      const saved = readSavedItems(storage).some(entry => sameItem(entry, item));
+      button.setAttribute('aria-pressed', String(saved));
+      button.textContent = saved ? 'Saved · remove' : `Save ${item.kind}`;
+      button.setAttribute('aria-label', `${saved ? 'Remove saved' : 'Save'} ${item.kind} ${item.text}`);
+      button.disabled = false;
+    } catch (error) {
+      button.textContent = `Save ${item.kind}`;
+      button.disabled = true;
+      $('#lookup-save-error').textContent = `Saved items are unavailable: ${error.message}`;
+      $('#lookup-save-error').hidden = false;
+    }
+  };
+  button.addEventListener('click', () => {
+    try {
+      toggleSavedItem(storage, item);
+      updateSavedCount();
+      $('#lookup-save-error').hidden = true;
+      lookup.querySelectorAll('.save-item').forEach(control => control.refreshSaved());
+      lookupStatus.textContent = `${item.text} ${button.getAttribute('aria-pressed') === 'true' ? 'saved' : 'removed from saved items'}.`;
+      layoutLookup();
+    } catch (error) {
+      $('#lookup-save-error').textContent = `Could not update saved items: ${error.message}`;
+      $('#lookup-save-error').hidden = false;
+      layoutLookup();
+    }
+  });
+  button.refreshSaved = update;
+  update();
+  return button;
+}
+
 function closeLookup(restoreFocus = false) {
   const previous = selectedWord;
   lookup.hidden = true;
@@ -164,11 +232,25 @@ function openLookup(word, line, wordOffset, button, keyboardActivated = false) {
   $('#lookup-title').lang = story.language;
   $('#lookup-pinyin').textContent = word.pinyin || '';
   $('#lookup-pinyin').hidden = !story.hasPinyin;
+  $('#lookup-save-error').hidden = true;
+
+  const context = {
+    language: story.language,
+    bookId: story.id,
+    bookTitle: story.englishTitle,
+    bookVersion: story.version,
+    reviewStatus: story.reviewStatus || '',
+    lineId: line.id,
+    wordOffset,
+    sentence: sentenceText(sentenceWords(story, line)),
+    translation: line.translation
+  };
 
   const wordPanel = $('#panel-word');
   wordPanel.replaceChildren(
     paragraph('panel-label', 'MEANING IN THIS STORY'),
-    paragraph('meaning', word.meaning)
+    paragraph('meaning', word.meaning),
+    saveButton({ ...context, kind: 'word', text: word.text, pinyin: word.pinyin || '', meaning: word.meaning })
   );
   const sentencePanel = $('#panel-sentence');
   const words = sentenceWords(story, line);
@@ -196,7 +278,9 @@ function openLookup(word, line, wordOffset, button, keyboardActivated = false) {
       glyph.textContent = character;
       const details = document.createElement('div');
       details.append(paragraph('character-pinyin', pronunciation), paragraph('character-meaning', meaning));
-      row.append(glyph, details);
+      row.append(glyph, details, saveButton({
+        ...context, kind: 'character', text: character, pinyin: pronunciation, meaning
+      }));
       characterPanel.append(row);
     }
   }
@@ -296,6 +380,7 @@ toggle.addEventListener('change', () => {
 });
 languageControl.addEventListener('change', () => {
   if (!details.hidden) $('#close-details').click();
+  else if (!savedPage.hidden) renderSaved();
   else renderHome();
 });
 previousPage.addEventListener('click', () => {
@@ -349,6 +434,7 @@ $('#restart').addEventListener('click', () => {
 });
 
 function startLoading(message) {
+  setNavigationBusy(true);
   languageControl.disabled = true;
   home.querySelectorAll('.book-card').forEach(button => { button.disabled = true; });
   libraryStatus.hidden = false;
@@ -358,6 +444,7 @@ function startLoading(message) {
 }
 
 function showLibraryError(error, retry) {
+  setNavigationBusy(false);
   console.error(error);
   libraryStatus.hidden = true;
   libraryError.hidden = false;
@@ -368,11 +455,20 @@ function showLibraryError(error, retry) {
   home.querySelectorAll('.book-card').forEach(button => { button.disabled = false; });
 }
 
-async function chooseBook(entry) {
-  shelfViewportTop = bookShelf.getBoundingClientRect().top;
-  shelfScrollLeft = bookShelf.scrollLeft;
+async function chooseBook(entry, target = null) {
+  if (!target) {
+    shelfViewportTop = bookShelf.getBoundingClientRect().top;
+    shelfScrollLeft = bookShelf.scrollLeft;
+  }
   openedBookId = entry.id;
-  startLoading(`Loading ${entry.englishTitle}…`);
+  if (target) {
+    setNavigationBusy(true);
+    $('#saved-error').hidden = true;
+    savedPage.querySelectorAll('button').forEach(button => { button.disabled = true; });
+    languageControl.disabled = true;
+  } else {
+    startLoading(`Loading ${entry.englishTitle}…`);
+  }
   let nextStory = cache.get(entry.id);
   try {
     if (!nextStory) {
@@ -380,7 +476,22 @@ async function chooseBook(entry) {
       cache.set(entry.id, nextStory);
     }
   } catch (error) {
-    showLibraryError(error, () => chooseBook(entry));
+    if (target) {
+      setNavigationBusy(false);
+      savedPage.querySelectorAll('button').forEach(button => { button.disabled = false; });
+      languageControl.disabled = false;
+      $('#saved-error').textContent = error.message;
+      $('#saved-error').hidden = false;
+    } else showLibraryError(error, () => chooseBook(entry));
+    return;
+  }
+  const targetLine = target && resolveSavedLine(nextStory, target.lineId);
+  if (target && !targetLine) {
+    setNavigationBusy(false);
+    savedPage.querySelectorAll('button').forEach(button => { button.disabled = false; });
+    languageControl.disabled = false;
+    $('#saved-error').textContent = 'This source line is no longer available in the story.';
+    $('#saved-error').hidden = false;
     return;
   }
   const first = !story;
@@ -391,16 +502,31 @@ async function chooseBook(entry) {
   }
   if (!state.available) warning.hidden = false;
   story = nextStory;
+  if (target) {
+    const groups = wordGroups(story.lines.find(line => line.id === targetLine).words);
+    positions.set(story.id, {
+      lineId: targetLine,
+      wordOffset: targetLine === target.lineId && target.wordOffset < groups.length ? target.wordOffset : 0
+    });
+  }
   renderDetails();
   home.hidden = true;
+  savedPage.hidden = true;
   details.hidden = false;
+  if (target && location.hash === '#saved') history.replaceState(null, '', '#home');
   document.body.classList.add('reading-mode');
   languageControl.disabled = false;
+  setNavigationBusy(false);
   libraryStatus.hidden = true;
   libraryError.hidden = true;
   libraryRetry.hidden = true;
   window.scrollTo(0, 0);
   $('#close-details').focus({ preventScroll: true });
+  if (target) {
+    savedPage.querySelectorAll('button').forEach(button => { button.disabled = false; });
+    openReader(false);
+    persist();
+  }
 }
 
 function savedPosition() {
@@ -411,6 +537,7 @@ function savedPosition() {
 }
 
 function renderDetails() {
+  setCurrentNavigation('library');
   $('#details-cover-title').textContent = story.title;
   $('#details-cover-title').lang = story.language;
   $('.details-cover').dataset.tone = String(catalog.books.findIndex(book => book.id === story.id) % 8);
@@ -486,6 +613,7 @@ function createBookCard(entry, continued = false) {
 }
 
 function renderHome() {
+  setCurrentNavigation('library');
   const language = selectedLanguage();
   const books = booksForLanguage(catalog.books, language);
   $('#library-count').textContent = `${books.length} ${books.length === 1 ? 'story' : 'stories'} to read in ${language === 'ga' ? 'Irish' : 'Chinese'}`;
@@ -501,6 +629,143 @@ function renderHome() {
   libraryError.hidden = true;
   libraryRetry.hidden = true;
 }
+
+function renderSaved() {
+  setCurrentNavigation('saved');
+  updateSavedCount();
+  const list = $('#saved-list');
+  const error = $('#saved-error');
+  const empty = $('#saved-empty');
+  let items;
+  try {
+    items = readSavedItems(storage).filter(item => item.language === selectedLanguage()).reverse();
+  } catch (problem) {
+    list.replaceChildren();
+    empty.hidden = true;
+    error.textContent = `Saved items are unavailable: ${problem.message}`;
+    error.hidden = false;
+    return;
+  }
+  error.hidden = true;
+  empty.hidden = items.length > 0;
+  empty.textContent = `No saved items in ${selectedLanguage() === 'ga' ? 'Irish' : 'Chinese'} yet.`;
+  list.replaceChildren(...items.map(item => {
+    const card = document.createElement('article');
+    card.className = 'saved-item';
+    const heading = document.createElement('h2');
+    heading.lang = item.language;
+    heading.textContent = item.text;
+    const type = paragraph('saved-kind', item.kind === 'character' ? 'CHARACTER' : 'WORD');
+    const reading = paragraph('saved-reading', item.pinyin);
+    reading.hidden = !item.pinyin;
+    if (item.pinyin) reading.lang = 'zh-Latn-pinyin';
+    const meaning = paragraph('saved-meaning', item.meaning);
+    const sentence = paragraph('saved-sentence', item.sentence);
+    sentence.lang = item.language;
+    const translation = paragraph('saved-translation', item.translation);
+    const source = paragraph('saved-source', item.bookTitle);
+    const review = paragraph('saved-review', 'Unreviewed draft');
+    review.hidden = item.reviewStatus !== 'unreviewed-draft';
+    const actions = document.createElement('div');
+    actions.className = 'saved-actions';
+    const go = document.createElement('button');
+    go.type = 'button';
+    go.textContent = 'Go to line';
+    go.setAttribute('aria-label', `Go to ${item.text} in ${item.bookTitle}`);
+    go.addEventListener('click', () => {
+      const entry = catalog?.books.find(book => book.id === item.bookId);
+      if (!entry) {
+        error.textContent = catalog ? 'This source story is no longer in the library.' : 'The library is unavailable. Return to stories and try again.';
+        error.hidden = false;
+        return;
+      }
+      chooseBook(entry, item);
+    });
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.textContent = 'Remove';
+    remove.setAttribute('aria-label', `Remove ${item.text} from saved items`);
+    remove.addEventListener('click', () => {
+      try {
+        // Another tab may already have removed this item; never re-add it.
+        if (readSavedItems(storage).some(entry => sameItem(entry, item))) toggleSavedItem(storage, item);
+        renderSaved();
+        $('#saved-title').focus({ preventScroll: true });
+      } catch (problem) {
+        error.textContent = `Could not remove saved item: ${problem.message}`;
+        error.hidden = false;
+      }
+    });
+    actions.append(go, remove);
+    card.append(heading, type, reading, meaning, sentence, translation, source, review, actions);
+    return card;
+  }));
+}
+
+function openSaved() {
+  if (!home.hidden) {
+    shelfViewportTop = bookShelf.getBoundingClientRect().top;
+    shelfScrollLeft = bookShelf.scrollLeft;
+  }
+  home.hidden = true;
+  details.hidden = true;
+  savedPage.hidden = false;
+  document.body.classList.remove('reading-mode');
+  renderSaved();
+  window.scrollTo(0, 0);
+  $('#saved-title').focus({ preventScroll: true });
+}
+
+function closeSaved() {
+  savedPage.hidden = true;
+  home.hidden = false;
+  setCurrentNavigation('library');
+  if (catalog) renderHome();
+  $('#nav-saved').focus({ preventScroll: true });
+}
+
+$('#nav-saved').addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (!navigationBusy) {
+    history.replaceState(null, '', '#saved');
+    if (savedPage.hidden) openSaved();
+  }
+});
+$('#nav-library').addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (navigationBusy) return;
+  history.replaceState(null, '', '#home');
+  if (!savedPage.hidden) closeSaved();
+  else if (!details.hidden) $('#close-details').click();
+  $('#nav-library').focus({ preventScroll: true });
+});
+$('#close-saved').addEventListener('click', () => {
+  history.replaceState(null, '', '#home');
+  closeSaved();
+});
+window.addEventListener('hashchange', () => {
+  if (navigationBusy) return;
+  if (!reader.hidden) $('#close-reader').click();
+  if (location.hash === '#saved') {
+    if (savedPage.hidden) openSaved();
+  } else if (!savedPage.hidden) {
+    closeSaved();
+  } else if (!details.hidden) {
+    $('#close-details').click();
+  }
+});
+window.addEventListener('storage', event => {
+  if (event.key !== SAVED_KEY && event.key !== null) return;
+  updateSavedCount();
+  if (!savedPage.hidden) renderSaved();
+  if (!lookup.hidden) {
+    $('#lookup-save-error').hidden = true;
+    lookup.querySelectorAll('.save-item').forEach(button => button.refreshSaved());
+    layoutLookup();
+  }
+});
 
 $('#close-reader').addEventListener('click', () => {
   persist();
@@ -530,16 +795,20 @@ async function initializeLibrary() {
     catalog = await loadCatalog(catalogUrl);
   } catch (error) {
     showLibraryError(error, initializeLibrary);
+    if (location.hash === '#saved' && savedPage.hidden) openSaved();
     return;
   }
   languageControl.disabled = false;
+  setNavigationBusy(false);
   const language = readSelectedStory(storage, catalog.books).language;
   const input = languageInputs.find(item => item.value === language);
   if (input) input.checked = true;
   renderHome();
+  if (location.hash === '#saved' && savedPage.hidden) openSaved();
 }
 
 libraryRetry.addEventListener('click', () => {
   if (retryAction) retryAction();
 });
+updateSavedCount();
 initializeLibrary();

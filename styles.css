@@ -130,6 +130,13 @@ input:checked + .switch::after { transform: translateX(16px); }
 .character-row p { margin: 0; }
 .character-pinyin { color: #ae8262; font-size: 12px; }
 .character-meaning { color: #788a7b; font-size: 13px; margin-top: 4px !important; }
+.character-row > div { flex: 1; min-width: 0; }
+.character-row { align-items: center; break-inside: avoid; }
+.save-item { display: inline-block; padding: 6px 10px; border: 1px solid #d8dce7; border-radius: 6px; background: #fff; color: #303e56; font-size: 12px; }
+.save-item[aria-pressed="true"] { border-color: #b3291e; color: #a42119; }
+.save-item:disabled { opacity: .6; cursor: not-allowed; }
+#panel-word .save-item { margin-top: 10px; }
+.lookup-save-error { margin: 4px 20px; color: #a42119; font-size: 12px; }
 @media (max-width: 760px) {
   .topbar { height: 64px; padding: 0 5%; }
   .target-language { gap: 5px; }
@@ -229,12 +236,34 @@ input:checked + .switch::after { transform: translateX(16px); }
 }
 
 /* Modern Library */
+.saved-page { max-width: 1120px; margin: auto; padding: 0 6% 70px; }
+.saved-page h1 { margin: 8px 0; font: 700 clamp(32px, 4vw, 42px)/1.15 "Segoe UI", sans-serif; letter-spacing: -.035em; }
+.saved-intro, .saved-source { color: #68758e; font-size: 13px; }
+.saved-error { color: #a42119; font-size: 13px; }
+.saved-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 25px; }
+.saved-item { min-width: 0; padding: 20px; border: 1px solid #e1e4ed; border-radius: 10px; background: #fff; }
+.saved-item h2 { margin: 3px 0; overflow-wrap: anywhere; font: 700 25px/1.35 "Microsoft YaHei", "Segoe UI", sans-serif; }
+.saved-kind { margin: 0; color: #b3291e; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
+.saved-reading { margin: 0; color: #5865a5; font-size: 13px; }
+.saved-meaning { margin: 8px 0 16px; }
+.saved-sentence, .saved-translation { margin: 5px 0; line-height: 1.5; overflow-wrap: anywhere; }
+.saved-translation { color: #68758e; font-size: 14px; }
+.saved-source { margin: 15px 0 10px; }
+.saved-review { margin: -4px 0 10px; color: #80602e; font-size: 11px; }
+.saved-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.saved-actions button { padding: 8px 12px; border: 1px solid #d8dce7; border-radius: 6px; background: #fff; color: #303e56; font-size: 13px; }
+.saved-actions button:first-child { border-color: #c92b1b; color: #b3291e; }
 :root { color: #171d30; background: #f3f4f8; }
 button:focus-visible, a:focus-visible, input:focus-visible + span { outline: 3px solid #cb2d1c; outline-offset: 3px; }
 .topbar { height: 76px; padding: 0 max(6%, calc((100% - 1120px) / 2)); border-color: #e3e5ee; background: #fff; }
 .brand { gap: 12px; color: #171d30; font: 700 21px/1 "Segoe UI", "Microsoft YaHei", sans-serif; }
 .brand-mark { display: block; width: 44px; height: 44px; border-radius: 0; background: transparent; }
 .brand small { margin-top: 5px; color: #67748c; font: 500 12px/1 "Segoe UI", sans-serif; letter-spacing: 0; }
+.main-nav { display: flex; align-self: stretch; gap: 24px; margin-left: auto; }
+.main-nav a { display: flex; align-items: center; gap: 6px; border-bottom: 2px solid transparent; color: #5e6d87; text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.main-nav a[aria-current="page"] { color: #171d30; border-color: #c92b1b; }
+.main-nav a[aria-disabled="true"] { opacity: .5; cursor: wait; }
+#saved-count { color: #68758e; font-size: 12px; font-weight: 500; }
 .target-language { gap: 0; padding: 3px; border: 1px solid #dfe3ed; border-radius: 10px; background: #f3f4f8; }
 .target-language label { position: relative; max-width: none; color: #5e6d87; font-size: 13px; font-weight: 500; letter-spacing: 0; cursor: pointer; }
 .target-language input { position: absolute; width: 1px; height: 1px; opacity: 0; }
@@ -331,4 +360,9 @@ input:checked + .switch { background: #c92b1b; }
   .details { padding: 0 5% 40px; }
   .details-card { grid-template-columns: 1fr; gap: 24px; }
   .details-cover { width: 145px; }
+}
+@media (max-width: 560px) {
+  .topbar { height: auto; min-height: 64px; flex-wrap: wrap; column-gap: 12px; row-gap: 0; padding-top: 10px; }
+  .target-language { order: 1; margin-left: auto; }
+  .main-nav { order: 2; flex-basis: 100%; height: 42px; margin-left: 0; }
 }

@@ -7,6 +7,11 @@ and optional pinyin in the story and sentence notes. Use the page controls to
 move through a story. A book's details offer a choice to resume its saved
 position or start again; close the reader to return to those details and then
 back to the shelf.
+Save a word from its Word tab or a Chinese character from its Characters tab.
+Open **Saved** in the top bar to review the saved
+meaning, sentence and draft status, remove an item, or return to its source line. The selected
+language filters the list; the top-bar count covers all languages. Saving the same word or character again keeps its
+original context until it is removed.
 
 ## Run locally
 
@@ -98,8 +103,8 @@ Covers are 600×900 JPEGs in `assets/covers/`, mapped by `englishTitle` in
 there and add its title to the map. Stories without artwork, or whose image
 fails to load, show a coloured title placeholder.
 
-The last-read story, each story's reading position and the Mandarin pinyin
-preference are stored in the browser's `localStorage` on the current device
+The last-read story, each story's reading position, saved words and characters,
+and the Mandarin pinyin preference are stored in the browser's `localStorage` on the current device
 and browser. Private browsing or blocked storage may prevent them from
 persisting. The site needs a network connection; it does not provide offline
 support or cross-device sync.
@@ -107,4 +112,3 @@ support or cross-device sync.
 ## To do
 
 - Add pronunciation playback to word notes.
-- Add a way to save word notes.

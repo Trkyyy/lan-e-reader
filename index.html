@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f3f4f8">
   <meta name="description" content="A gentle language reader for beginners.">
   <title>中阅 / Middle reader</title>
-  <link rel="stylesheet" href="./styles.css?v=4">
-  <script type="module" src="./src/app.js?v=4"></script>
+  <link rel="stylesheet" href="./styles.css?v=6">
+  <script type="module" src="./src/app.js?v=6"></script>
 </head>
 <body>
   <header class="topbar">
@@ -15,6 +15,10 @@
       <img class="brand-mark" src="./assets/middle-reader-mark.png" alt="">
       <span><span lang="zh-Hans">中阅</span><small>Middle reader</small></span>
     </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a id="nav-library" href="#home" aria-current="page">Library</a>
+      <a id="nav-saved" href="#saved">Saved <span id="saved-count" aria-hidden="true">–</span></a>
+    </nav>
     <fieldset id="target-language" class="target-language" disabled>
       <legend class="visually-hidden">Target language</legend>
       <label><input type="radio" name="target-language" value="zh-Hans" checked><span lang="zh-Hans">中文</span></label>
@@ -43,6 +47,17 @@
         <div id="book-shelf" class="book-shelf"></div>
         <p id="no-other-books" class="empty-message" hidden>No other stories yet.</p>
       </section>
+    </section>
+
+    <section id="saved" class="saved-page" aria-labelledby="saved-title" hidden>
+      <div class="reader-toolbar">
+        <button id="close-saved" class="close-reader" type="button">← <span>Stories</span></button>
+      </div>
+      <h1 id="saved-title" tabindex="-1">Saved</h1>
+      <p class="saved-intro">Words and characters saved on this device.</p>
+      <p id="saved-error" class="saved-error" role="alert" hidden></p>
+      <p id="saved-empty" class="empty-message" hidden></p>
+      <div id="saved-list" class="saved-list"></div>
     </section>
 
     <section id="details" class="details" aria-labelledby="details-title" hidden>
@@ -102,6 +117,7 @@
       <button id="tab-sentence" type="button" role="tab" aria-selected="false" aria-controls="panel-sentence" tabindex="-1">Sentence</button>
       <button id="tab-characters" type="button" role="tab" aria-selected="false" aria-controls="panel-characters" tabindex="-1">Characters</button>
     </div>
+    <p id="lookup-save-error" class="lookup-save-error" role="alert" hidden></p>
     <div id="panel-word" role="tabpanel" aria-labelledby="tab-word" tabindex="0"></div>
     <div id="panel-sentence" role="tabpanel" aria-labelledby="tab-sentence" tabindex="0" hidden></div>
     <div id="panel-characters" role="tabpanel" aria-labelledby="tab-characters" tabindex="0" hidden></div>

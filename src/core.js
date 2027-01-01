@@ -111,7 +111,7 @@ export function readContinueStory(storage, stories) {
   }
 }
 
-function resolveSavedLine(story, position) {
+export function resolveSavedLine(story, position) {
   if (typeof position !== 'string') return null;
   const alias = story.lineIdAliases && Object.prototype.hasOwnProperty.call(story.lineIdAliases, position)
     ? story.lineIdAliases[position] : position;
